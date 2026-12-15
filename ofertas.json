@@ -1,0 +1,32 @@
+[
+  {
+    "titulo": "Auriculares OPPO Enco Air5 Pro ANC 55dB Hi-Res",
+    "precio": 49.5,
+    "precio_anterior": 79.0,
+    "descuento": 37.3,
+    "tienda": "Amazon",
+    "fecha": "15/12/2026",
+    "imagen": "https://images-na.ssl-images-amazon.com/images/P/B0GXW3VSR2.01._SCLZZZZZZZ_.jpg",
+    "enlace": "https://t.me/bitdrop_es/211"
+  },
+  {
+    "titulo": "Robot Aspirador Roborock Q7 TF Blanco",
+    "precio": 138.46,
+    "precio_anterior": 276.01,
+    "descuento": 49.8,
+    "tienda": "PcComponentes",
+    "fecha": "13/12/2026",
+    "imagen": "",
+    "enlace": "https://t.me/bitdrop_es/210"
+  },
+  {
+    "titulo": "Edifier W800BT Pro Auriculares Diadema ANC",
+    "precio": 36.99,
+    "precio_anterior": 54.99,
+    "descuento": 32.7,
+    "tienda": "Amazon",
+    "fecha": "13/12/2026",
+    "imagen": "",
+    "enlace": "https://t.me/bitdrop_es/209"
+  }
+]

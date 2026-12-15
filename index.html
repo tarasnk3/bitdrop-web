@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>bitDrop | Chollos Tech en España — ofertas de tecnología y gaming</title>
+<meta name="description" content="bitDrop selecciona chollos de tecnología y gaming en España con descuento demostrado y foto de producto. Únete gratis al canal de Telegram y recibe pocas ofertas al día, sin ruido.">
+<meta property="og:title" content="bitDrop | Chollos Tech 🇪🇸">
+<meta property="og:description" content="Ofertas de tecnología y gaming en España con descuento demostrado. Pocas al día, sin ruido.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://tarasnk3.github.io/bitdrop-web/">
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--card:#131c2e;--text:#eef3fb;--muted:#a9b7cc;--accent:#ffb020;--accent2:#2dd4bf}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#1d3a5f,transparent),var(--bg);color:var(--text)}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 18px 56px}
+.hero{padding:42px 0 26px}.logo{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);font-weight:700}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.05;margin:12px 0}
+.lead{font-size:19px;color:var(--muted);max-width:680px;line-height:1.55}
+.cta{display:inline-block;margin-top:22px;background:var(--accent);color:#1a1200;font-weight:800;padding:15px 24px;border-radius:999px;text-decoration:none}
+.cta.secondary{background:transparent;color:var(--text);border:1px solid #35507a;margin-left:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:28px}
+.card{background:var(--card);border:1px solid #22365a;border-radius:18px;padding:20px}
+.card h3{margin:0 0 8px}.card p{color:var(--muted);line-height:1.5;margin:0}
+.deal img{width:100%;height:190px;object-fit:contain;background:#fff;border-radius:12px}
+.price{font-size:26px;font-weight:800}.old{color:var(--muted);text-decoration:line-through;margin-left:8px}
+.badge{display:inline-block;background:#3a2a00;color:var(--accent);font-weight:800;border-radius:999px;padding:4px 10px;margin-bottom:10px}
+footer{color:var(--muted);margin-top:42px;line-height:1.6;font-size:14px}
+a{color:var(--accent2)}
+</style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","name":"bitDrop | Chollos Tech","url":"https://tarasnk3.github.io/bitdrop-web/","inLanguage":"es-ES","sameAs":["https://t.me/bitdrop_es","https://bsky.app/profile/bitdrop.bsky.social"]}
+</script>
+</head>
+<body>
+<main class="wrap">
+<section class="hero">
+<div class="logo">bitDrop · Chollos Tech 🇪🇸</div>
+<h1>Ofertas de tecnología con descuento de verdad.</h1>
+<p class="lead">Seleccionamos chollos de tecnología y gaming en España solo cuando el descuento está demostrado y hay foto real del producto. Pocas publicaciones al día, sin ruido y sin falsos descuentos.</p>
+<a class="cta" href="https://t.me/bitdrop_es">Unirme gratis en Telegram</a>
+<a class="cta secondary" href="https://bsky.app/profile/bitdrop.bsky.social">Seguir en Bluesky</a>
+</section>
+
+<section>
+<h2>Últimos chollos publicados</h2>
+<div class="grid" id="ofertas"><p>Cargando ofertas…</p></div>
+</section>
+
+<section class="grid">
+<article class="card"><h3>Descuento demostrado</h3><p>Publicamos precio actual, precio anterior y ahorro. Si no se puede demostrar, no sale.</p></article>
+<article class="card"><h3>Foto siempre</h3><p>Ningún anuncio va sin foto válida del producto. Si la imagen falla, la oferta se descarta.</p></article>
+<article class="card"><h3>Sin spam</h3><p>Espaciamos las publicaciones y no repetimos el mismo producto. Tu móvil no es un tablón de anuncios.</p></article>
+</section>
+
+<footer>
+<p>Algunos enlaces son de afiliado: si compras a través de ellos, bitDrop puede recibir una comisión sin coste extra para ti. Los precios pueden cambiar; comprueba siempre el precio final en la tienda.</p>
+<p>Canal de Telegram: <a href="https://t.me/bitdrop_es">@bitdrop_es</a> · Bluesky: <a href="https://bsky.app/profile/bitdrop.bsky.social">@bitdrop.bsky.social</a></p>
+</footer>
+</main>
+<script>
+fetch('ofertas.json').then(r=>r.json()).then(ofertas=>{
+  const box=document.getElementById('ofertas');
+  if(!ofertas.length){box.innerHTML='<p>Pronto publicaremos aquí los últimos chollos. Mientras tanto, únete al canal de Telegram.</p>';return;}
+  box.innerHTML=ofertas.map(o=>`<article class="card deal">
+    ${o.imagen?`<img src="${o.imagen}" alt="${o.titulo}" loading="lazy">`:''}
+    <p><span class="badge">-${Math.round(o.descuento)}%</span></p>
+    <h3>${o.titulo}</h3>
+    <p><span class="price">${o.precio.toFixed(2).replace('.',',')} €</span><span class="old">${o.precio_anterior.toFixed(2).replace('.',',')} €</span></p>
+    <p>${o.tienda} · ${o.fecha}</p>
+    <p style="margin-top:14px"><a class="cta" href="${o.enlace || 'https://t.me/bitdrop_es'}">Ver oferta</a></p>
+  </article>`).join('');
+}).catch(()=>{document.getElementById('ofertas').innerHTML='<p>Únete al canal de Telegram para ver los últimos chollos.</p>';});
+</script>
+</body>
+</html>

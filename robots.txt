@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tarasnk3.github.io/bitdrop-web/sitemap.xml
