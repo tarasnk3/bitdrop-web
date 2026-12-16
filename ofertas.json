@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Auriculares Creative Zen Air Plus",
+    "precio": 19.99,
+    "precio_anterior": 41.63,
+    "descuento": 52.0,
+    "tienda": "Amazon",
+    "fecha": "16/12/2026",
+    "imagen": "https://images-na.ssl-images-amazon.com/images/P/B0CP3Q4LWS.01._SCLZZZZZZZ_.jpg",
+    "enlace": "https://www.amazon.es/dp/B0CP3Q4LWS?tag=bitdrop-21"
+  },
+  {
     "titulo": "Auriculares OPPO Enco Air5 Pro ANC 55dB Hi-Res",
     "precio": 49.5,
     "precio_anterior": 79.0,
