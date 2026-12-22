@@ -1,6 +1,30 @@
 {
- "generado": "2026-12-22T10:13:44.655607+00:00",
+ "generado": "2026-12-22T10:17:01.864815+00:00",
  "productos": [
+  {
+   "producto": "Celeste",
+   "tienda": "PlayStation Store",
+   "url": "https://www.chollometro.com/ofertas/celeste-2126782",
+   "precio_actual": 4.99,
+   "minimo": 4.99,
+   "maximo": 4.99,
+   "media": 4.99,
+   "muestras": 1,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 10:17:01"
+  },
+  {
+   "producto": "Cougar MX600 Air Black - Caja e-ATX, Incluye 4 Ventiladores ARGB (3x140mm, 1x120mm), Cristal Templado, 3 Filtros AntiPolvo, USB 3.0, Negro",
+   "tienda": "Neobyte",
+   "url": "https://www.chollometro.com/ofertas/cougar-mx600-air-black-caja-e-atx-incluye-4-ventiladores-argb-3x140mm-1x120mm-cristal-templado-3-filtros-antipolvo-usb-30-negro-2126781",
+   "precio_actual": 54.9,
+   "minimo": 54.9,
+   "maximo": 54.9,
+   "media": 54.9,
+   "muestras": 1,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 10:17:01"
+  },
   {
    "producto": "System Shock 2 Remastered PS5",
    "tienda": "PcComponentes",
