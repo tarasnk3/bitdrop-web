@@ -254,6 +254,8 @@ def generar_comparador(con):
             "maximo": maximo,
             "media": media,
             "muestras": len(precios),
+            "historial": precios[-30:],
+            "puntuacion": max(0, min(100, round(50 + ((media - actual) / media * 200 if media else 0) + (15 if len(precios) >= 3 and actual <= minimo else 0)))),
             "es_minimo_historico": len(precios) >= 3 and actual <= minimo,
             "ahorro_vs_media_pct": round((media - actual) / media * 100, 1) if media else 0,
             "veredicto": veredicto(actual, minimo, media, len(precios)),

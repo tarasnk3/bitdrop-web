@@ -136,6 +136,13 @@ const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,
 const ahorro=p=>p.media>0?Math.round((1-p.precio_actual/p.media)*100):0;
 function asinDe(texto){const m=texto.match(/\/dp\/([A-Z0-9]{10})/i)||texto.match(/\/gp\/product\/([A-Z0-9]{10})/i);return m?m[1].toUpperCase():null;}
 function claseVeredicto(v){return v.startsWith('espera')?' wait':(v.startsWith('pocos')?' few':'');}
+function grafica(p){
+  const h=(p.historial||[]).filter(x=>Number(x)>0);
+  if(h.length<2)return '';
+  const min=Math.min(...h),max=Math.max(...h),r=(max-min)||1;
+  const pts=h.map((v,i)=>`${(i/(h.length-1)*100).toFixed(1)},${(34-((v-min)/r*30)).toFixed(1)}`).join(' ');
+  return `<svg viewBox="0 0 100 38" width="100%" height="44" role="img" aria-label="Gráfico del historial de precios" style="display:block;margin:8px 0"><polyline points="${pts}" fill="none" stroke="var(--accent2)" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+}
 function tarjeta(p){
   const a=ahorro(p);
   return `<article class="card">
@@ -143,7 +150,8 @@ function tarjeta(p){
   <h3>${esc(p.producto)}</h3>
   <p><span class="price">${eur(p.precio_actual)}</span> en ${esc(p.tienda||'tienda')}</p>
   <p>Mínimo visto: <strong>${eur(p.minimo)}</strong> · Media: ${eur(p.media)} · Máximo: ${eur(p.maximo)}</p>
-  <p>${p.muestras} precios guardados${a>0?` · <span class="saving">${a}% por debajo de su media</span>`:''}</p>
+  ${grafica(p)}
+  <p>${p.muestras} precios guardados${a>0?` · <span class="saving">${a}% por debajo de su media</span>`:''}${p.puntuacion!=null?` · <strong>Puntuación bitDrop: ${p.puntuacion}/100</strong>`:''}</p>
   <p style="margin-top:14px"><a class="cta" href="${urlSegura(p.url)}" rel="nofollow sponsored noopener">Ver oferta</a></p>
   <button class="copy" type="button" data-copiar="${esc(p.producto)}" aria-label="Copiar enlace compartible de ${esc(p.producto)}">Copiar enlace</button></article>`;
 }
