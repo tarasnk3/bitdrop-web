@@ -31,6 +31,16 @@ a{color:var(--accent2)}
 <p class="lead">Nuestro motor guarda el historial de precios de cada producto que publicamos. Aquí ves su precio actual frente a su mínimo y su media reales, con veredicto: comprar o esperar. Sin descuentos inventados.</p>
 <a class="cta" href="https://t.me/bitdrop_es">Recibir los chollos en Telegram</a>
 
+<section class="card" style="margin-top:28px">
+<h2 style="margin-top:0">Pega un enlace o busca un producto</h2>
+<p>Pega el enlace de Amazon o PcComponentes, o escribe el nombre. Lo cruzamos con nuestro historial de precios y te decimos si es buen precio y dónde lo hemos visto más barato.</p>
+<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:14px">
+<input id="busqueda" type="text" placeholder="Ej.: https://www.amazon.es/dp/… o «auriculares Sony»" style="flex:1;min-width:240px;padding:14px 16px;border-radius:999px;border:1px solid #35507a;background:#0b1220;color:var(--text);font-size:16px">
+<button id="buscar" class="cta" style="margin-top:0;border:0;cursor:pointer;font-size:16px">Comprobar precio</button>
+</div>
+<div id="resultado" style="margin-top:16px"></div>
+</section>
+
 <section>
 <h2>Productos con historial</h2>
 <div class="grid" id="productos"><p>Cargando historial…</p></div>
@@ -43,7 +53,43 @@ a{color:var(--accent2)}
 </main>
 <script>
 const eur=n=>n.toFixed(2).replace('.',',')+' €';
+let catalogo=[];
+const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function asinDe(texto){const m=texto.match(/\/dp\/([A-Z0-9]{10})/i)||texto.match(/\/gp\/product\/([A-Z0-9]{10})/i);return m?m[1].toUpperCase():null;}
+function tarjeta(p){return `<article class="card" style="margin-top:12px">
+  <p><span class="verdict${p.veredicto.startsWith('espera')?' wait':''}">${p.veredicto}</span></p>
+  <h3>${p.producto}</h3>
+  <p><span class="price">${eur(p.precio_actual)}</span> en ${p.tienda||'tienda'}</p>
+  <p>Mínimo visto: <strong>${eur(p.minimo)}</strong> · Media: ${eur(p.media)} · Máximo: ${eur(p.maximo)} · ${p.muestras} precios guardados</p>
+  <p style="margin-top:14px"><a class="cta" href="${p.url||'https://t.me/bitdrop_es'}">Ver oferta</a></p></article>`;}
+function buscar(){
+  const q=document.getElementById('busqueda').value.trim();
+  const box=document.getElementById('resultado');
+  if(!q){box.innerHTML='<p>Escribe un producto o pega un enlace.</p>';return;}
+  const asin=asinDe(q);
+  let encontrados=[];
+  if(asin){encontrados=catalogo.filter(p=>(p.url||'').toUpperCase().includes(asin));}
+  if(!encontrados.length){
+    const palabras=norm(q).split(/[^a-z0-9]+/).filter(w=>w.length>2);
+    encontrados=catalogo.filter(p=>{const t=norm(p.producto);return palabras.length&&palabras.every(w=>t.includes(w));});
+    if(!encontrados.length&&palabras.length){
+      encontrados=catalogo.map(p=>({p,n:palabras.filter(w=>norm(p.producto).includes(w)).length}))
+        .filter(x=>x.n>0).sort((a,b)=>b.n-a.n).slice(0,3).map(x=>x.p);
+    }
+  }
+  if(encontrados.length){
+    box.innerHTML='<p><strong>Esto es lo que sabemos de ese producto:</strong></p>'+encontrados.map(tarjeta).join('');
+  }else{
+    const asunto=encodeURIComponent('Vigilar precio: '+q.slice(0,120));
+    box.innerHTML=`<p>Todavía no tenemos historial de ese producto. Nuestro motor vigila precios cada hora; pide que lo añada y aparecerá aquí con su mínimo y su media en cuanto lo veamos en oferta.</p>
+    <p style="margin-top:12px"><a class="cta" href="https://t.me/bitdrop_es">Pedirlo en el canal de Telegram</a>
+    <a class="cta" style="background:transparent;color:var(--text);border:1px solid #35507a" href="mailto:?subject=${asunto}">Guardar la petición</a></p>`;
+  }
+}
+document.getElementById('buscar').addEventListener('click',buscar);
+document.getElementById('busqueda').addEventListener('keydown',e=>{if(e.key==='Enter')buscar();});
 fetch('comparador.json').then(r=>r.json()).then(datos=>{
+  catalogo=datos.productos||[];
   const box=document.getElementById('productos');
   const lista=datos.productos||[];
   if(!lista.length){box.innerHTML='<p>El motor acaba de arrancar y está reuniendo historial. Vuelve en unos días.</p>';return;}

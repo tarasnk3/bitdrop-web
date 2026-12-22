@@ -13,21 +13,57 @@ El bot de GitHub sigue publicando; la Pi solo observa y recuerda.
 import base64
 import json
 import os
+import re
 import sqlite3
 import statistics
 import urllib.request
+import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 BASE = os.path.expanduser("~/bitdrop-motor")
 DB = os.path.join(BASE, "datos", "precios.db")
 SALIDA = os.path.join(BASE, "datos", "comparador.json")
 FUENTE = "https://tarasnk3.github.io/bitdrop-web/ofertas.json"
+FEED = "https://www.chollometro.com/rss/nuevos"
+CATEGORIAS = ("gaming", "electr", "inform", "tecnolog", "audio", "móvil", "movil")
 
 
 def descargar_ofertas():
     req = urllib.request.Request(FUENTE, headers={"User-Agent": "bitDrop-motor/1.0"})
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.loads(r.read().decode("utf-8"))
+
+
+def descargar_feed():
+    """Precios tech/gaming del feed publico de Chollometro (tienda y precio)."""
+    req = urllib.request.Request(FEED, headers={"User-Agent": "Mozilla/5.0 bitDrop-motor/1.0"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        raiz = ET.fromstring(r.read())
+    ns = {"pepper": "http://www.pepper.com/rss"}
+    ofertas = []
+    for item in raiz.iter("item"):
+        categoria = (item.findtext("category") or "").lower()
+        if not any(c in categoria for c in CATEGORIAS):
+            continue
+        mercader = item.find("pepper:merchant", ns)
+        if mercader is None:
+            continue
+        precio_txt = (mercader.get("price") or "").replace("€", "").strip()
+        precio_txt = precio_txt.replace(".", "").replace(",", ".")
+        try:
+            precio = float(precio_txt)
+        except ValueError:
+            continue
+        titulo = (item.findtext("title") or "").strip()
+        enlace = (item.findtext("link") or "").split("?")[0]
+        if titulo and precio > 0:
+            ofertas.append({
+                "titulo": titulo,
+                "precio": precio,
+                "tienda": mercader.get("name", ""),
+                "enlace": enlace,
+            })
+    return ofertas
 
 
 def guardar(con, ofertas):
@@ -167,6 +203,10 @@ def main():
         "visto_en TEXT NOT NULL DEFAULT (datetime('now')))"
     )
     ofertas = descargar_ofertas()
+    try:
+        ofertas = ofertas + descargar_feed()
+    except Exception as e:
+        print(f"feed no disponible: {e}")
     nuevos = guardar(con, ofertas)
     total = generar_comparador(con)
     con.close()
