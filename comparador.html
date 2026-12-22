@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>¿Es buen precio? | Comparador bitDrop — historial real de precios</title>
-<meta name="description" content="Comprueba si una oferta tech es buen precio de verdad: pega un enlace o busca un producto y lo cruzamos con nuestro historial de precios, con mínimo, media y veredicto de compra.">
+<meta name="description" id="meta-descripcion" content="Comprueba si una oferta tech es buen precio de verdad: pega un enlace o busca un producto y lo cruzamos con nuestro historial de precios, con mínimo, media y veredicto de compra.">
 <meta name="theme-color" content="#0b1220">
 <meta property="og:title" content="¿Es buen precio? | Comparador bitDrop">
 <meta property="og:description" content="Historial real de precios tech en España: mínimo, media y veredicto de comprar o esperar, sin descuentos inventados.">
@@ -51,11 +51,26 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 .toolbar label{color:var(--muted)}
 .toolbar select{padding:10px 14px;border-radius:999px;border:1px solid #35507a;background:#0b1220;color:var(--text);font-size:15px;font-family:inherit}
 footer{color:var(--muted);margin-top:42px;line-height:1.6;font-size:14px}
+.copy{margin-top:10px;background:transparent;color:var(--accent2);border:1px solid #35507a;font-weight:700;padding:10px 16px;border-radius:999px;cursor:pointer;font-family:inherit;font-size:14px}
+.copy:hover{border-color:var(--accent2)}
+.faq{margin-top:40px}
+.faq details{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 20px;margin-top:12px}
+.faq summary{font-weight:800;cursor:pointer}
+.faq p{color:var(--muted);line-height:1.6}
 a{color:var(--accent2)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Comparador bitDrop ¿Es buen precio?","url":"https://tarasnk3.github.io/bitdrop-web/comparador.html","inLanguage":"es-ES","applicationCategory":"ShoppingApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"isPartOf":{"@type":"WebSite","name":"bitDrop | Chollos Tech","url":"https://tarasnk3.github.io/bitdrop-web/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"¿Cómo sé si un precio es bueno de verdad?","acceptedAnswer":{"@type":"Answer","text":"Comparamos el precio actual con el mínimo y la media reales que hemos guardado de ese producto. Si está cerca de su mínimo, es buen precio; si está por encima de su media, suele compensar esperar."}},
+{"@type":"Question","name":"¿De dónde salen los datos del comparador bitDrop?","acceptedAnswer":{"@type":"Answer","text":"De nuestro propio motor, que guarda cada hora los precios de las ofertas tech y gaming que detectamos en tiendas de España como Amazon y PcComponentes. Solo guardamos precios vistos, nunca precios inventados."}},
+{"@type":"Question","name":"¿Cada cuánto se actualiza el historial de precios?","acceptedAnswer":{"@type":"Answer","text":"El motor se ejecuta cada hora y guarda solo los cambios de precio, así que el historial crece con el tiempo y el veredicto es cada vez más fiable."}},
+{"@type":"Question","name":"¿Los enlaces del comparador son de afiliado?","acceptedAnswer":{"@type":"Answer","text":"Algunos sí: si compras a través de ellos, bitDrop puede recibir una comisión sin coste extra para ti. El precio que pagas es el mismo y el veredicto no depende de la comisión."}},
+{"@type":"Question","name":"¿Qué pasa si mi producto no aparece en el comparador?","acceptedAnswer":{"@type":"Answer","text":"Significa que aún no tenemos historial suyo. Puedes pedir en nuestro canal de Telegram que el motor empiece a vigilarlo y aparecerá en cuanto lo veamos en oferta."}}
+]}
 </script>
 </head>
 <body>
@@ -98,6 +113,15 @@ a{color:var(--accent2)}
 <div class="grid" id="productos"><p>Cargando historial…</p></div>
 </section>
 
+<section class="faq" aria-labelledby="faq-titulo">
+<h2 id="faq-titulo">Preguntas frecuentes</h2>
+<details><summary>¿Cómo sé si un precio es bueno de verdad?</summary><p>Comparamos el precio actual con el mínimo y la media reales que hemos guardado de ese producto. Si está cerca de su mínimo, es buen precio; si está por encima de su media, suele compensar esperar.</p></details>
+<details><summary>¿De dónde salen los datos del comparador?</summary><p>De nuestro propio motor, que guarda cada hora los precios de las ofertas tech y gaming que detectamos en tiendas de España como Amazon y PcComponentes. Solo guardamos precios vistos, nunca precios inventados.</p></details>
+<details><summary>¿Cada cuánto se actualiza el historial?</summary><p>El motor se ejecuta cada hora y guarda solo los cambios de precio, así que el historial crece con el tiempo y el veredicto es cada vez más fiable.</p></details>
+<details><summary>¿Los enlaces son de afiliado?</summary><p>Algunos sí: si compras a través de ellos, bitDrop puede recibir una comisión sin coste extra para ti. El precio que pagas es el mismo y el veredicto no depende de la comisión.</p></details>
+<details><summary>¿Qué pasa si mi producto no aparece?</summary><p>Significa que aún no tenemos historial suyo. Puedes pedir en nuestro <a href="https://t.me/bitdrop_es">canal de Telegram</a> que el motor empiece a vigilarlo y aparecerá en cuanto lo veamos en oferta.</p></details>
+</section>
+
 <footer>
 <p>Algunos enlaces son de afiliado: si compras a través de ellos, bitDrop puede recibir una comisión sin coste extra para ti. Los precios pueden cambiar; comprueba siempre el precio final en la tienda.</p>
 <p><a href="./">Volver a bitDrop</a> · Canal de Telegram: <a href="https://t.me/bitdrop_es">@bitdrop_es</a> · Bluesky: <a href="https://bsky.app/profile/bitdrop.bsky.social">@bitdrop.bsky.social</a></p>
@@ -120,11 +144,47 @@ function tarjeta(p){
   <p><span class="price">${eur(p.precio_actual)}</span> en ${esc(p.tienda||'tienda')}</p>
   <p>Mínimo visto: <strong>${eur(p.minimo)}</strong> · Media: ${eur(p.media)} · Máximo: ${eur(p.maximo)}</p>
   <p>${p.muestras} precios guardados${a>0?` · <span class="saving">${a}% por debajo de su media</span>`:''}</p>
-  <p style="margin-top:14px"><a class="cta" href="${urlSegura(p.url)}" rel="nofollow sponsored noopener">Ver oferta</a></p></article>`;
+  <p style="margin-top:14px"><a class="cta" href="${urlSegura(p.url)}" rel="nofollow sponsored noopener">Ver oferta</a></p>
+  <button class="copy" type="button" data-copiar="${esc(p.producto)}" aria-label="Copiar enlace compartible de ${esc(p.producto)}">Copiar enlace</button></article>`;
 }
+const TITULO_BASE=document.title;
+const DESC_BASE=document.getElementById('meta-descripcion').getAttribute('content');
+function actualizarUrlYMeta(q){
+  const url=q?location.pathname+'?q='+encodeURIComponent(q):location.pathname;
+  history.replaceState(null,'',url);
+  if(q){
+    document.title='¿Es buen precio? '+q+' | Comparador bitDrop';
+    document.getElementById('meta-descripcion').setAttribute('content','Comprueba si '+q+' está a buen precio: historial real con mínimo, media y veredicto de comprar o esperar en el comparador bitDrop.');
+  }else{
+    document.title=TITULO_BASE;
+    document.getElementById('meta-descripcion').setAttribute('content',DESC_BASE);
+  }
+}
+async function copiarEnlace(boton){
+  const enlace=location.origin+location.pathname+'?q='+encodeURIComponent(boton.dataset.copiar);
+  const original=boton.textContent;
+  try{
+    await navigator.clipboard.writeText(enlace);
+    boton.textContent='¡Enlace copiado!';
+  }catch(e){
+    const ta=document.createElement('textarea');
+    ta.value=enlace;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();
+    let ok=false;
+    try{ok=document.execCommand('copy');}catch(_){}
+    ta.remove();
+    boton.textContent=ok?'¡Enlace copiado!':enlace;
+  }
+  setTimeout(()=>{boton.textContent=original;},2500);
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-copiar]');
+  if(b)copiarEnlace(b);
+});
 function buscar(){
   const q=document.getElementById('busqueda').value.trim();
   const box=document.getElementById('resultado');
+  actualizarUrlYMeta(q);
   if(!q){box.innerHTML='';return;}
   const asin=asinDe(q);
   let encontrados=[];
@@ -163,6 +223,8 @@ document.getElementById('busqueda').addEventListener('input',()=>{
 });
 document.getElementById('busqueda').addEventListener('keydown',e=>{if(e.key==='Enter')buscar();});
 document.getElementById('orden').addEventListener('change',pintarCatalogo);
+const qInicial=new URLSearchParams(location.search).get('q');
+if(qInicial){document.getElementById('busqueda').value=qInicial;actualizarUrlYMeta(qInicial);}
 fetch('comparador.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(datos=>{
   catalogo=datos.productos||[];
   document.getElementById('stat-productos').textContent=catalogo.length;
