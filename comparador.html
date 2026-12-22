@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>¿Es buen precio? | Comparador bitDrop — historial real de precios</title>
+<meta name="description" content="Comprueba si una oferta tech es buen precio de verdad: historial de precios guardado por bitDrop, con mínimo, media y veredicto de compra.">
+<link rel="canonical" href="https://tarasnk3.github.io/bitdrop-web/comparador.html">
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--card:#131c2e;--text:#eef3fb;--muted:#a9b7cc;--accent:#ffb020;--accent2:#2dd4bf}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#1d3a5f,transparent),var(--bg);color:var(--text)}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 18px 56px}
+.logo{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);font-weight:700}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.05;margin:12px 0}
+.lead{font-size:18px;color:var(--muted);max-width:700px;line-height:1.55}
+.cta{display:inline-block;margin-top:18px;background:var(--accent);color:#1a1200;font-weight:800;padding:14px 22px;border-radius:999px;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;margin-top:28px}
+.card{background:var(--card);border:1px solid #22365a;border-radius:18px;padding:20px}
+.card h3{margin:0 0 8px}.card p{color:var(--muted);line-height:1.5;margin:4px 0}
+.price{font-size:26px;font-weight:800;color:var(--text)}
+.verdict{display:inline-block;font-weight:800;border-radius:999px;padding:4px 10px;margin-bottom:10px;background:#0f2e2a;color:var(--accent2)}
+.verdict.wait{background:#3a2a00;color:var(--accent)}
+footer{color:var(--muted);margin-top:42px;line-height:1.6;font-size:14px}
+a{color:var(--accent2)}
+</style>
+</head>
+<body>
+<main class="wrap">
+<div class="logo">bitDrop · Comparador</div>
+<h1>¿Es buen precio?</h1>
+<p class="lead">Nuestro motor guarda el historial de precios de cada producto que publicamos. Aquí ves su precio actual frente a su mínimo y su media reales, con veredicto: comprar o esperar. Sin descuentos inventados.</p>
+<a class="cta" href="https://t.me/bitdrop_es">Recibir los chollos en Telegram</a>
+
+<section>
+<h2>Productos con historial</h2>
+<div class="grid" id="productos"><p>Cargando historial…</p></div>
+</section>
+
+<footer>
+<p>Algunos enlaces son de afiliado: si compras a través de ellos, bitDrop puede recibir una comisión sin coste extra para ti. Los precios pueden cambiar; comprueba siempre el precio final en la tienda.</p>
+<p><a href="./">Volver a bitDrop</a> · Canal de Telegram: <a href="https://t.me/bitdrop_es">@bitdrop_es</a></p>
+</footer>
+</main>
+<script>
+const eur=n=>n.toFixed(2).replace('.',',')+' €';
+fetch('comparador.json').then(r=>r.json()).then(datos=>{
+  const box=document.getElementById('productos');
+  const lista=datos.productos||[];
+  if(!lista.length){box.innerHTML='<p>El motor acaba de arrancar y está reuniendo historial. Vuelve en unos días.</p>';return;}
+  box.innerHTML=lista.map(p=>`<article class="card">
+    <p><span class="verdict${p.veredicto.startsWith('espera')?' wait':''}">${p.veredicto}</span></p>
+    <h3>${p.producto}</h3>
+    <p><span class="price">${eur(p.precio_actual)}</span> en ${p.tienda||'tienda'}</p>
+    <p>Mínimo visto: <strong>${eur(p.minimo)}</strong> · Media: ${eur(p.media)} · Máximo: ${eur(p.maximo)}</p>
+    <p>${p.muestras} precios guardados</p>
+    <p style="margin-top:14px"><a class="cta" href="${p.url||'https://t.me/bitdrop_es'}">Ver oferta</a></p>
+  </article>`).join('');
+}).catch(()=>{document.getElementById('productos').innerHTML='<p>El motor acaba de arrancar y está reuniendo historial. Mientras tanto, únete al canal de Telegram.</p>';});
+</script>
+</body>
+</html>
