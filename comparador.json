@@ -1,6 +1,132 @@
 {
- "generado": "2026-12-22T21:17:02.094687+00:00",
+ "generado": "2026-12-22T22:17:01.907909+00:00",
  "productos": [
+  {
+   "producto": "Amazon Basics Cargador de Pilas para Pilas Recargables AA y AAA NiMh (Enchufe de la UE, 4 Espacios., Negro)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/amazon-basics-cargador-de-pilas-para-pilas-recargables-aa-y-aaa-nimh-enchufe-de-la-ue-4-espacios-negro-2127634",
+   "precio_actual": 10.55,
+   "minimo": 10.55,
+   "maximo": 10.55,
+   "media": 10.55,
+   "muestras": 1,
+   "historial": [
+    10.55
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 22:17:01"
+  },
+  {
+   "producto": "Barra de sonido Hisense AX5100Q",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/barra-de-sonido-hisense-ax5100q-2127629",
+   "precio_actual": 129.99,
+   "minimo": 129.99,
+   "maximo": 129.99,
+   "media": 129.99,
+   "muestras": 1,
+   "historial": [
+    129.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 22:17:01"
+  },
+  {
+   "producto": "Cámara EVIL Fujifilm X-T30 III Charcoal Silver + Objetivo XC 13-33mm f/3.5-6.3 OIS",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/x-t30-iii-charcoal-silver-13-33mm-kit-2127633",
+   "precio_actual": 938.0,
+   "minimo": 938.0,
+   "maximo": 938.0,
+   "media": 938.0,
+   "muestras": 1,
+   "historial": [
+    938.0
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 22:17:01"
+  },
+  {
+   "producto": "Darkflash Cristal Templado ATX 4 Ventiladores ARGB Blanco DS900WD Midi Tower Caja PC",
+   "tienda": "PowerPlanetOnline",
+   "url": "https://www.chollometro.com/ofertas/darkflash-cristal-templado-atx-4-ventiladores-argb-blanco-ds900wd-midi-tower-caja-pc-2127647",
+   "precio_actual": 40.95,
+   "minimo": 40.95,
+   "maximo": 40.95,
+   "media": 40.95,
+   "muestras": 1,
+   "historial": [
+    40.95
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 22:17:01"
+  },
+  {
+   "producto": "EA Sports UFC 6 Standard Edition XBOX Series X | Disco | Videojuegos | Multilingüe",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/ea-sports-ufc-6-standard-edition-xbox-series-x-disco-videojuegos-multilingue-2127632",
+   "precio_actual": 29.99,
+   "minimo": 29.99,
+   "maximo": 29.99,
+   "media": 29.99,
+   "muestras": 1,
+   "historial": [
+    29.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 22:17:01"
+  },
+  {
+   "producto": "Motorola Sound ROKR 600 Altavoz Bluetooth 30W IP67 Broadcast 6h Negro",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/motorola-sound-rokr-600-altavoz-bluetooth-30w-ip67-broadcast-6h-negro-2127635",
+   "precio_actual": 41.2,
+   "minimo": 41.2,
+   "maximo": 41.2,
+   "media": 41.2,
+   "muestras": 1,
+   "historial": [
+    41.2
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 22:17:01"
+  },
+  {
+   "producto": "TOCOL Funda para iPhone 14 Pro, Compatible con MagSafe, Transparente",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/tocol-funda-para-iphone-14-pro-compatible-con-magsafe-transparente-2127637",
+   "precio_actual": 13.29,
+   "minimo": 13.29,
+   "maximo": 13.29,
+   "media": 13.29,
+   "muestras": 1,
+   "historial": [
+    13.29
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 22:17:01"
+  },
   {
    "producto": "Brennenstuhl Temporizador Digital de Cuenta atrás Enchufe Temporizador con Pantalla LED integrada, para Interiores, 12 Niveles",
    "tienda": "Amazon",
