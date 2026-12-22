@@ -1,6 +1,151 @@
 {
- "generado": "2026-12-22T11:35:51.562367+00:00",
+ "generado": "2026-12-22T12:17:01.883715+00:00",
  "productos": [
+  {
+   "producto": "Bambu Lab A1 Mini Impresora 3D + Lámpara LED, Montaje en 20Min para Novatos",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/bambu-lab-a1-mini-impresora-3d-lampara-led-montaje-en-20min-para-novatos-2126912",
+   "precio_actual": 219.0,
+   "minimo": 219.0,
+   "maximo": 219.0,
+   "media": 219.0,
+   "muestras": 1,
+   "historial": [
+    219.0
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 12:17:01"
+  },
+  {
+   "producto": "Battlefield 6 - PlayStation 5",
+   "tienda": "PowerPlanetOnline",
+   "url": "https://www.chollometro.com/ofertas/battlefield-6-playstation-5-2126920",
+   "precio_actual": 22.95,
+   "minimo": 22.95,
+   "maximo": 22.95,
+   "media": 22.95,
+   "muestras": 1,
+   "historial": [
+    22.95
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 12:17:01"
+  },
+  {
+   "producto": "Bundle Gigante Assets Desarrollo Videojuegos Unreal Engine, Unity",
+   "tienda": "Humble Bundle",
+   "url": "https://www.chollometro.com/ofertas/bundle-gigante-assets-desarrollo-videojuegos-unreal-engine-unity-2126903",
+   "precio_actual": 28.02,
+   "minimo": 28.02,
+   "maximo": 28.02,
+   "media": 28.02,
+   "muestras": 1,
+   "historial": [
+    28.02
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 12:17:01"
+  },
+  {
+   "producto": "Cougar MX600 Air Pro - Caja ATX, Incluye 6 Ventiladores ARGB PWM (5x140mm, 1x120mm), Cristal Templado, 3 Filtros AntiPolvo, USB 3.0/C, Negra",
+   "tienda": "Neobyte",
+   "url": "https://www.chollometro.com/ofertas/cougar-mx600-air-pro-caja-atx-incluye-6-ventiladores-argb-pwm-5x140mm-1x120mm-cristal-templado-3-filtros-antipolvo-usb-30c-negra-2126931",
+   "precio_actual": 65.9,
+   "minimo": 65.9,
+   "maximo": 65.9,
+   "media": 65.9,
+   "muestras": 1,
+   "historial": [
+    65.9
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 12:17:01"
+  },
+  {
+   "producto": "Ed & Edda: Grand Prix - Racing Champions - Xbox Series X",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/ed-edda-grand-prix-racing-champions-xbox-series-x-2126909",
+   "precio_actual": 25.07,
+   "minimo": 25.07,
+   "maximo": 25.07,
+   "media": 25.07,
+   "muestras": 1,
+   "historial": [
+    25.07
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 12:17:01"
+  },
+  {
+   "producto": "Honor 400 5G 8GB/256GB Desert Gold",
+   "tienda": "Amazon",
+   "url": "https://www.amazon.es/dp/B0F8VCCFHC?tag=bitdrop-21",
+   "precio_actual": 319.0,
+   "minimo": 319.0,
+   "maximo": 499.0,
+   "media": 409.0,
+   "muestras": 2,
+   "historial": [
+    499.0,
+    319.0
+   ],
+   "puntuacion": 94,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 22.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 12:17:01"
+  },
+  {
+   "producto": "JBL Quantum 50C Auriculares Gaming In-Ear USB-C con QuantumSURROUND y Micrófono",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/jbl-quantum-50c-auriculares-gaming-in-ear-usb-c-con-quantumsurround-y-microfono-2126910",
+   "precio_actual": 19.99,
+   "minimo": 19.99,
+   "maximo": 19.99,
+   "media": 19.99,
+   "muestras": 1,
+   "historial": [
+    19.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 12:17:01"
+  },
+  {
+   "producto": "Ring Cámara exterior Plus 2K PoE (Outdoor Camera Plus, última gen.)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/ring-camara-exterior-plus-2k-poe-outdoor-camera-plus-ultima-gen-2126941",
+   "precio_actual": 64.99,
+   "minimo": 64.99,
+   "maximo": 64.99,
+   "media": 64.99,
+   "muestras": 1,
+   "historial": [
+    64.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 12:17:01"
+  },
   {
    "producto": "Barra de sonido LG S70TY",
    "tienda": "LG",
