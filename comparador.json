@@ -1,6 +1,114 @@
 {
- "generado": "2026-12-22T13:17:02.238664+00:00",
+ "generado": "2026-12-22T14:17:02.213582+00:00",
  "productos": [
+  {
+   "producto": "5 de Switch 2 a mitad en Sudáfrica: Warhammer Rogue Trader ~15,31 €, Toy Story 3 ~7,93 € y Yooka-Laylee ~7,59 €",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/5-de-switch-2-a-mitad-en-sudafrica-warhammer-rogue-trader-1531-eur-toy-story-3-793-eur-y-yooka-laylee-759-eur-2127066",
+   "precio_actual": 15.31,
+   "minimo": 15.31,
+   "maximo": 15.31,
+   "media": 15.31,
+   "muestras": 1,
+   "historial": [
+    15.31
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 14:17:02"
+  },
+  {
+   "producto": "BONAI Cargador de Batería con Pilas Recargables 2X AA y 2X AAA de 1,2 V, 2800/1100 mAh, Alta Capacidad. Carga USB",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/bonai-cargador-de-bateria-con-pilas-recargables-2x-aa-y-2x-aaa-de-12-v-28001100-mah-alta-capacidad-2127079",
+   "precio_actual": 8.35,
+   "minimo": 8.35,
+   "maximo": 8.35,
+   "media": 8.35,
+   "muestras": 1,
+   "historial": [
+    8.35
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 14:17:02"
+  },
+  {
+   "producto": "Consola Nintendo Switch 2 V2 Batería extraíble (con cupon)",
+   "tienda": "Amazon.fr",
+   "url": "https://www.chollometro.com/ofertas/consola-nintendo-switch-2-v2-bateria-extraible-con-cupon-2127052",
+   "precio_actual": 409.99,
+   "minimo": 409.99,
+   "maximo": 409.99,
+   "media": 409.99,
+   "muestras": 1,
+   "historial": [
+    409.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 14:17:02"
+  },
+  {
+   "producto": "Cougar MX230 RGB White - Caja ATX, 4 Ventiladores ARGB 120mm + Controladora, Cristal Templado, 3 Filtros AntiPolvo, USB 3.0, USB-C, Blanca",
+   "tienda": "Neobyte",
+   "url": "https://www.chollometro.com/ofertas/cougar-mx230-rgb-white-caja-atx-4-ventiladores-argb-120mm-controladora-cristal-templado-3-filtros-antipolvo-usb-30-usb-c-blanca-2127062",
+   "precio_actual": 57.9,
+   "minimo": 57.9,
+   "maximo": 57.9,
+   "media": 57.9,
+   "muestras": 1,
+   "historial": [
+    57.9
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 14:17:02"
+  },
+  {
+   "producto": "HP HyperX OMEN Ordenador Portátil Gaming 15,3\", Ryzen 7, 16GB, 512GB Pantalla 2K (1920x1200) 165Hz, AMD Ryzen 7 8745HX",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/hp-hyperx-omen-ordenador-portatil-gaming-153-ryzen-7-16gb-512gb-pantalla-2k-1920x1200-165hz-amd-ryzen-7-8745hx-2127083",
+   "precio_actual": 1439.0,
+   "minimo": 1439.0,
+   "maximo": 1439.0,
+   "media": 1439.0,
+   "muestras": 1,
+   "historial": [
+    1439.0
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 14:17:02"
+  },
+  {
+   "producto": "WONDEE Mr Wonderful Auriculares/Cascos",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/wondee-mr-wonderful-auricularescascos-2127041",
+   "precio_actual": 23.2,
+   "minimo": 23.2,
+   "maximo": 23.2,
+   "media": 23.2,
+   "muestras": 1,
+   "historial": [
+    23.2
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 14:17:02"
+  },
   {
    "producto": "Cougar DuoAir RGB White - Caja ATX, Incluye 5 Ventiladores (2x140mm, 3x120mm), Cristal Templado, 3 Filtros AntiPolvo, USB 3.2, USB-C, Blanca",
    "tienda": "Neobyte",
