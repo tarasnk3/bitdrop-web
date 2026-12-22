@@ -139,7 +139,7 @@ function claseVeredicto(v){return v.startsWith('espera')?' wait':(v.startsWith('
 function tarjeta(p){
   const a=ahorro(p);
   return `<article class="card">
-  <p><span class="verdict${claseVeredicto(p.veredicto)}">${esc(p.veredicto)}</span></p>
+  <p><span class="verdict${claseVeredicto(p.veredicto)}">${esc(p.veredicto)}</span>${p.es_minimo_historico?' <span class="verdict" style="background:#3a2a00;color:var(--accent)">🔥 mínimo histórico</span>':''}</p>
   <h3>${esc(p.producto)}</h3>
   <p><span class="price">${eur(p.precio_actual)}</span> en ${esc(p.tienda||'tienda')}</p>
   <p>Mínimo visto: <strong>${eur(p.minimo)}</strong> · Media: ${eur(p.media)} · Máximo: ${eur(p.maximo)}</p>
