@@ -1,6 +1,150 @@
 {
- "generado": "2026-12-22T16:17:02.668141+00:00",
+ "generado": "2026-12-22T17:17:02.533574+00:00",
  "productos": [
+  {
+   "producto": "5 indies Switch desde 1,69 € en Sudáfrica (2,59 € en España): Neversong, The King's Bird y Knight Squad",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/5-indies-switch-desde-169-eur-en-sudafrica-259-eur-en-espana-neversong-the-kings-bird-y-knight-squad-2127345",
+   "precio_actual": 1.69,
+   "minimo": 1.69,
+   "maximo": 1.69,
+   "media": 1.69,
+   "muestras": 1,
+   "historial": [
+    1.69
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 17:17:02"
+  },
+  {
+   "producto": "Alurin Flow All In One 24\" Regulable Intel Core i5-12400/16GB/500GB SSD/Windows 11 Home",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/alurin-flow-all-in-one-24-regulable-intel-core-i5-1240016gb500gb-ssdwindows-11-home-2127323",
+   "precio_actual": 599.99,
+   "minimo": 599.99,
+   "maximo": 599.99,
+   "media": 599.99,
+   "muestras": 1,
+   "historial": [
+    599.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 17:17:02"
+  },
+  {
+   "producto": "Apple iMac Ordenador de Mesa Todo en uno con Chip M4",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/apple-imac-ordenador-de-mesa-todo-en-uno-con-chip-m4-2127314",
+   "precio_actual": 1442.6,
+   "minimo": 1442.6,
+   "maximo": 1442.6,
+   "media": 1442.6,
+   "muestras": 1,
+   "historial": [
+    1442.6
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 17:17:02"
+  },
+  {
+   "producto": "Cougar FV150 Mini RGB – Caja para PC Micro ATX – Negro",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/cougar-fv150-mini-rgb-caja-para-pc-micro-atx-negro-2127316",
+   "precio_actual": 43.84,
+   "minimo": 43.84,
+   "maximo": 43.84,
+   "media": 43.84,
+   "muestras": 1,
+   "historial": [
+    43.84
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 17:17:02"
+  },
+  {
+   "producto": "Extensor de alcance ASUS RP-AX50 AX1500 Dual Band WiFi 6",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/extensor-de-alcance-asus-rp-ax50-ax1500-dual-band-wifi-6-2127343",
+   "precio_actual": 28.02,
+   "minimo": 28.02,
+   "maximo": 28.02,
+   "media": 28.02,
+   "muestras": 1,
+   "historial": [
+    28.02
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 17:17:02"
+  },
+  {
+   "producto": "Muvit iO Cámara con Batería Exterior WiFi FullHD 1080P + Panel Solar 3W",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/muvit-io-camara-con-bateria-exterior-wifi-fullhd-1080p-panel-solar-3w-2127338",
+   "precio_actual": 24.95,
+   "minimo": 24.95,
+   "maximo": 24.95,
+   "media": 24.95,
+   "muestras": 1,
+   "historial": [
+    24.95
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 17:17:02"
+  },
+  {
+   "producto": "TOCOL Funda para iPhone 14 (6,1\"), Compatible con MagSafe, Azul Claro",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/tocol-funda-para-iphone-14-61-compatible-con-magsafe-azul-claro-2127331",
+   "precio_actual": 13.29,
+   "minimo": 13.29,
+   "maximo": 13.29,
+   "media": 13.29,
+   "muestras": 1,
+   "historial": [
+    13.29
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 17:17:02"
+  },
+  {
+   "producto": "TP-Link TL-SG108-M2 Switch 8 Puertos",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/tp-link-tl-sg108-m2-switch-8-puertos-2127317",
+   "precio_actual": 75.19,
+   "minimo": 75.19,
+   "maximo": 75.19,
+   "media": 75.19,
+   "muestras": 1,
+   "historial": [
+    75.19
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 17:17:02"
+  },
   {
    "producto": "Canal Toys Photo Creator, cámara instantánea a color CLK115",
    "tienda": "Amazon",
