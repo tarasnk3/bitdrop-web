@@ -1,6 +1,42 @@
 {
- "generado": "2026-12-22T15:17:01.783318+00:00",
+ "generado": "2026-12-22T16:17:02.668141+00:00",
  "productos": [
+  {
+   "producto": "Canal Toys Photo Creator, cámara instantánea a color CLK115",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/canal-toys-photo-creator-camara-instantanea-a-color-clk115-2127250",
+   "precio_actual": 59.99,
+   "minimo": 59.99,
+   "maximo": 59.99,
+   "media": 59.99,
+   "muestras": 1,
+   "historial": [
+    59.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 16:17:02"
+  },
+  {
+   "producto": "Garmin Instinct 3, Reloj Inteligente con GPS, Pantalla AMOLED de 50 mm",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/garmin-instinct-3-reloj-inteligente-con-gps-pantalla-amoled-de-50-mm-2127247",
+   "precio_actual": 295.99,
+   "minimo": 295.99,
+   "maximo": 295.99,
+   "media": 295.99,
+   "muestras": 1,
+   "historial": [
+    295.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 16:17:02"
+  },
   {
    "producto": "Armored Core VI: Fires of Rubicon (PC, Steam)",
    "tienda": "driffle",
