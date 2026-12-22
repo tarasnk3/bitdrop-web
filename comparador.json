@@ -1,6 +1,114 @@
 {
- "generado": "2026-12-22T12:17:01.883715+00:00",
+ "generado": "2026-12-22T13:17:02.238664+00:00",
  "productos": [
+  {
+   "producto": "Cougar DuoAir RGB White - Caja ATX, Incluye 5 Ventiladores (2x140mm, 3x120mm), Cristal Templado, 3 Filtros AntiPolvo, USB 3.2, USB-C, Blanca",
+   "tienda": "Neobyte",
+   "url": "https://www.chollometro.com/ofertas/cougar-duoair-rgb-white-caja-atx-incluye-5-ventiladores-2x140mm-3x120mm-cristal-templado-3-filtros-antipolvo-usb-32-usb-c-blanca-2127016",
+   "precio_actual": 82.9,
+   "minimo": 82.9,
+   "maximo": 82.9,
+   "media": 82.9,
+   "muestras": 1,
+   "historial": [
+    82.9
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 13:17:02"
+  },
+  {
+   "producto": "Cougar MX600 Mini V2 Pro White - Caja Micro-ATX, 4 Ventiladores ARGB PWM 120mm, Cristal Templado, 3 Filtros AntiPolvo, USB 3.0/C, Blanca",
+   "tienda": "Neobyte",
+   "url": "https://www.chollometro.com/ofertas/cougar-mx600-mini-v2-pro-white-caja-micro-atx-4-ventiladores-argb-pwm-120mm-cristal-templado-3-filtros-antipolvo-usb-30c-blanca-2126987",
+   "precio_actual": 55.9,
+   "minimo": 55.9,
+   "maximo": 55.9,
+   "media": 55.9,
+   "muestras": 1,
+   "historial": [
+    55.9
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 13:17:02"
+  },
+  {
+   "producto": "INIU 45W Carga Rapida Tablet Power Bank, Pequeño 10000mAh Batería Externa en verde y rojo",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/iniu-45w-carga-rapida-tablet-power-bank-pequeno-10000mah-bateria-externa-en-verde-y-rojo-2126979",
+   "precio_actual": 18.85,
+   "minimo": 18.85,
+   "maximo": 18.85,
+   "media": 18.85,
+   "muestras": 1,
+   "historial": [
+    18.85
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 13:17:02"
+  },
+  {
+   "producto": "Mando Rematch Inalambrico Mario y Luigi",
+   "tienda": "Xtralife",
+   "url": "https://www.chollometro.com/ofertas/mando-rematch-inalambrico-mario-y-luigi-2126984",
+   "precio_actual": 39.95,
+   "minimo": 39.95,
+   "maximo": 39.95,
+   "media": 39.95,
+   "muestras": 1,
+   "historial": [
+    39.95
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 13:17:02"
+  },
+  {
+   "producto": "Newskill Arakne Tournament Ratón Gaming RGB 16000DPI",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/newskill-arakne-tournament-raton-gaming-rgb-16000dpi-2127000",
+   "precio_actual": 29.99,
+   "minimo": 29.99,
+   "maximo": 29.99,
+   "media": 29.99,
+   "muestras": 1,
+   "historial": [
+    29.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 13:17:02"
+  },
+  {
+   "producto": "Villion:Code - Edición Física (PS5) | Preventa con Precio Garantizado",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/villioncode-edicion-fisica-ps5-preventa-con-precio-garantizado-2127010",
+   "precio_actual": 41.99,
+   "minimo": 41.99,
+   "maximo": 41.99,
+   "media": 41.99,
+   "muestras": 1,
+   "historial": [
+    41.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 13:17:02"
+  },
   {
    "producto": "Bambu Lab A1 Mini Impresora 3D + Lámpara LED, Montaje en 20Min para Novatos",
    "tienda": "Amazon",
