@@ -1,6 +1,63 @@
 {
- "generado": "2026-12-23T12:17:01.726907+00:00",
+ "generado": "2026-12-23T12:39:51.176268+00:00",
  "productos": [
+  {
+   "producto": "Borderlands Legendary Collection",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/borderlands-legendary-collection-2128331",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 12:39:51",
+   "slug": "borderlands-legendary-collection"
+  },
+  {
+   "producto": "Tapacubos 15\" Pulse Negro, Juego de 4 Unidades, Universales, ABS de Alto Impacto, Fijación por Presión",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/tapacubos-15-pulse-negro-juego-de-4-unidades-universales-abs-de-alto-impacto-fijacion-por-presion-2128330",
+   "precio_actual": 27.95,
+   "minimo": 27.95,
+   "maximo": 27.95,
+   "media": 27.95,
+   "muestras": 1,
+   "historial": [
+    27.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 12:39:51",
+   "slug": "tapacubos-15-pulse-negro-juego-de-4-unidades-universales-abs-de-alto-impacto-fij"
+  },
+  {
+   "producto": "Teclado gaming mecánico con cable RGB K65 [Nuevos clientes ALIBABA]",
+   "tienda": "Alibaba",
+   "url": "https://www.chollometro.com/ofertas/teclado-gaming-mecanico-con-cable-rgb-k65-nuevos-clientes-alibaba-2128342",
+   "precio_actual": 18.97,
+   "minimo": 18.97,
+   "maximo": 18.97,
+   "media": 18.97,
+   "muestras": 1,
+   "historial": [
+    18.97
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 12:39:51",
+   "slug": "teclado-gaming-mecanico-con-cable-rgb-k65-nuevos-clientes-alibaba"
+  },
   {
    "producto": "Octopath Traveler Nintendo Switch 2",
    "tienda": "PcComponentes",
@@ -13,7 +70,7 @@
    "historial": [
     34.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -32,7 +89,7 @@
    "historial": [
     11.57
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -51,7 +108,7 @@
    "historial": [
     83.19
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -70,7 +127,7 @@
    "historial": [
     39.35
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -89,7 +146,7 @@
    "historial": [
     39.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -108,7 +165,7 @@
    "historial": [
     34.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -116,7 +173,7 @@
    "slug": "octopath-traveler-ii-nintendo-switch-2"
   },
   {
-   "producto": "ASUS XG27AQ-W - 27\" Fast IPS WQHD (2560x1440) 170Hz, 1ms (GtG), HDR400, HDMI 2.0, DisplayPort 1.2, VRR G-SYNC, Adaptive-sync, Blanco",
+   "producto": "ASUS XG27AQ-W - 27\" Fast IPS WQHD (2560x1440) 170Hz, 1ms (GtG), HDR400, HDMI 2.0, DisplayPort 1.2, VRR",
    "tienda": "Neobyte",
    "url": "https://www.chollometro.com/ofertas/asus-xg27aq-w-27-fast-ips-wqhd-2560x1440-170hz-1ms-gtg-hdr400-hdmi-20-displayport-12-vrr-g-sync-adaptive-sync-blanco-2128287",
    "precio_actual": 248.9,
@@ -127,7 +184,7 @@
    "historial": [
     248.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -146,7 +203,7 @@
    "historial": [
     3.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -165,7 +222,7 @@
    "historial": [
     90.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -184,7 +241,7 @@
    "historial": [
     70.91
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -203,7 +260,7 @@
    "historial": [
     14.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -222,7 +279,7 @@
    "historial": [
     26.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -241,7 +298,7 @@
    "historial": [
     26.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -260,7 +317,7 @@
    "historial": [
     25.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -279,7 +336,7 @@
    "historial": [
     22.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -298,7 +355,7 @@
    "historial": [
     45.56
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -317,7 +374,7 @@
    "historial": [
     54.05
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -336,7 +393,7 @@
    "historial": [
     44.19
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -355,7 +412,7 @@
    "historial": [
     32.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -374,7 +431,7 @@
    "historial": [
     29.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -393,7 +450,7 @@
    "historial": [
     71.7
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -412,7 +469,7 @@
    "historial": [
     226.72
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -431,7 +488,7 @@
    "historial": [
     140.49
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -450,7 +507,7 @@
    "historial": [
     19.54
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -469,7 +526,7 @@
    "historial": [
     13.04
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -488,7 +545,7 @@
    "historial": [
     25.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -507,7 +564,7 @@
    "historial": [
     245.24
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -526,7 +583,7 @@
    "historial": [
     28.49
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -545,7 +602,7 @@
    "historial": [
     12.18
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -564,7 +621,7 @@
    "historial": [
     24.49
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -583,7 +640,7 @@
    "historial": [
     50.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -591,7 +648,7 @@
    "slug": "kingdom-hearts-collection-i-iii-switch-2"
   },
   {
-   "producto": "Monitor gaming - Lenovo Legion 27U-10, 27\" UHD 4K, 160 Hz, 0.5 ms, IPS, 2x HDMI 2.1 FRL, 1x DP 1.4, Altura Ajustable",
+   "producto": "Monitor gaming - Lenovo Legion 27U-10, 27\" UHD 4K, 160 Hz, 0.5 ms, IPS, 2x HDMI 2.1 FRL, 1x DP 1.4, Altura",
    "tienda": "MediaMarkt",
    "url": "https://www.chollometro.com/ofertas/monitor-gaming-lenovo-legion-27u-10-27-uhd-4k-160-hz-05-ms-ips-2x-hdmi-21-frl-1x-dp-14-altura-ajustable-2128148",
    "precio_actual": 219.0,
@@ -602,31 +659,12 @@
    "historial": [
     219.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-23 10:17:02",
    "slug": "monitor-gaming-lenovo-legion-27u-10-27-uhd-4k-160-hz-0-5-ms-ips-2x-hdmi-2-1-frl"
-  },
-  {
-   "producto": "Pack de 2 pilas recargables Ansmann maxE Solar AA por 0,99€ en Outlet PC (-67%)",
-   "tienda": "Outlet PC",
-   "url": "https://www.chollometro.com/ofertas/pack-de-2-pilas-recargables-ansmann-maxe-solar-aa-por-099eur-en-outlet-pc-67-2128140",
-   "precio_actual": 0.99,
-   "minimo": 0.99,
-   "maximo": 0.99,
-   "media": 0.99,
-   "muestras": 1,
-   "historial": [
-    0.99
-   ],
-   "puntuacion": 50,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-23 10:17:02",
-   "slug": "pack-de-2-pilas-recargables-ansmann-maxe-solar-aa-por-0-99-en-outlet-pc-67"
   },
   {
    "producto": "Samsung HW-B400F/ZF Barra de Sonido 2.0ch 40W Bluetooth USB Surround",
@@ -640,7 +678,7 @@
    "historial": [
     73.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -659,7 +697,7 @@
    "historial": [
     15.98
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -678,7 +716,7 @@
    "historial": [
     17.93
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -697,7 +735,7 @@
    "historial": [
     14.24
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -716,7 +754,7 @@
    "historial": [
     52.72
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -724,7 +762,7 @@
    "slug": "2-controladores-pro-para-switch-2-android-ios-pc-programable"
   },
   {
-   "producto": "Base de Carga para Nintendo Switch 2. 8 en 1, Cargador rápido magnético portátil de Doble dirección para JoyCon 2 Accesorios con Cable",
+   "producto": "Base de Carga para Nintendo Switch 2. 8 en 1, Cargador rápido magnético portátil de Doble dirección para",
    "tienda": "Amazon",
    "url": "https://www.chollometro.com/ofertas/base-de-carga-para-nintendo-switch-2-8-en-1-cargador-rapido-magnetico-portatil-de-doble-direccion-para-joycon-2-accesorios-con-cable-2128071",
    "precio_actual": 17.4,
@@ -735,7 +773,7 @@
    "historial": [
     17.4
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -754,7 +792,7 @@
    "historial": [
     19.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -762,7 +800,7 @@
    "slug": "bluey-s-happy-snaps-ed-deluxe-game-key-card"
   },
   {
-   "producto": "Cougar CFV235 RGB - Caja ATX, Incluye 3 Ventiladores 120mm, Doble Cristal Templado, Filtros AntiPolvo, USB 3.2, USB-C, Negra",
+   "producto": "Cougar CFV235 RGB - Caja ATX, Incluye 3 Ventiladores 120mm, Doble Cristal Templado, Filtros AntiPolvo, USB",
    "tienda": "Neobyte",
    "url": "https://www.chollometro.com/ofertas/cougar-cfv235-rgb-caja-atx-incluye-3-ventiladores-120mm-doble-cristal-templado-filtros-antipolvo-usb-32-usb-c-negra-2128073",
    "precio_actual": 101.89,
@@ -773,7 +811,7 @@
    "historial": [
     101.89
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -781,7 +819,7 @@
    "slug": "cougar-cfv235-rgb-caja-atx-incluye-3-ventiladores-120mm-doble-cristal-templado-f"
   },
   {
-   "producto": "Fractal Design Epoch White TG RGB (Clear Tint) - Caja ATX, 3 Ventiladores 120mm, Cristal Templado, Filtro anti-polvo, USB 3.0, USB-C, Blanca",
+   "producto": "Fractal Design Epoch White TG RGB (Clear Tint) - Caja ATX, 3 Ventiladores 120mm, Cristal Templado, Filtro",
    "tienda": "Neobyte",
    "url": "https://www.chollometro.com/ofertas/fractal-design-epoch-white-tg-rgb-clear-tint-caja-atx-3-ventiladores-120mm-cristal-templado-filtro-anti-polvo-usb-30-usb-c-blanca-2128086",
    "precio_actual": 92.9,
@@ -792,7 +830,7 @@
    "historial": [
     92.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -811,7 +849,7 @@
    "historial": [
     79.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -830,7 +868,7 @@
    "historial": [
     9.49
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -849,7 +887,7 @@
    "historial": [
     13.08
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -868,7 +906,7 @@
    "historial": [
     39.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -887,7 +925,7 @@
    "historial": [
     206.6
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -906,7 +944,7 @@
    "historial": [
     4.61
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -925,7 +963,7 @@
    "historial": [
     269.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -944,7 +982,7 @@
    "historial": [
     13.29
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -963,7 +1001,7 @@
    "historial": [
     174.48
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -983,7 +1021,7 @@
     29.95,
     14.95
    ],
-   "puntuacion": 100,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 33.4,
    "veredicto": "pocos datos todavia",
@@ -1002,7 +1040,7 @@
    "historial": [
     89.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1010,7 +1048,7 @@
    "slug": "monitor-gaming-samsung-odyssey-g3-g30d-24-full-hd-180hz-1ms-freesync-ls24dg300eu"
   },
   {
-   "producto": "Adviento Sony 3 juegos ps5 por 109.99 ( Ghost Of Yotei Complete Edition /lobezno marvel/spiderman /god of war ragnarok)",
+   "producto": "Adviento Sony 3 juegos ps5 por 109.99 ( Ghost Of Yotei Complete Edition /lobezno marvel/spiderman /god of war",
    "tienda": "Game",
    "url": "https://www.chollometro.com/ofertas/adviento-sony-3-juegos-por-10999-2127961",
    "precio_actual": 109.99,
@@ -1021,7 +1059,7 @@
    "historial": [
     109.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1029,7 +1067,7 @@
    "slug": "adviento-sony-3-juegos-ps5-por-109-99-ghost-of-yotei-complete-edition-lobezno-ma"
   },
   {
-   "producto": "Auriculares gaming inalámbricos Turtle Beach Stealth 600 Gen 2 MAX Arctic Camo multiplataforma (PS5/Xbox/Switch/PC)",
+   "producto": "Auriculares gaming inalámbricos Turtle Beach Stealth 600 Gen 2 MAX Arctic Camo multiplataforma",
    "tienda": "Game",
    "url": "https://www.chollometro.com/ofertas/auriculares-gaming-inalambricos-turtle-beach-stealth-600-gen-2-max-arctic-camo-multiplataforma-ps5xboxswitchpc-2127987",
    "precio_actual": 69.99,
@@ -1040,7 +1078,7 @@
    "historial": [
     69.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1048,7 +1086,7 @@
    "slug": "auriculares-gaming-inalambricos-turtle-beach-stealth-600-gen-2-max-arctic-camo-m"
   },
   {
-   "producto": "GIGABYTE B860 AORUS Elite WIFI7 Ice Placa Base CPUs Intel Core Ultra, VRM de 14+1+2+1 Fases, hasta 9200MHz DDR5",
+   "producto": "GIGABYTE B860 AORUS Elite WIFI7 Ice Placa Base CPUs Intel Core Ultra, VRM de 14+1+2+1 Fases, hasta 9200MHz",
    "tienda": "Amazon",
    "url": "https://www.chollometro.com/ofertas/gigabyte-b860-aorus-elite-wifi7-ice-placa-base-2127971",
    "precio_actual": 124.94,
@@ -1059,7 +1097,7 @@
    "historial": [
     124.94
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1078,50 +1116,12 @@
    "historial": [
     599.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-23 08:17:02",
    "slug": "hp-omnibook-3-ryzen-5-16gb-1tb"
-  },
-  {
-   "producto": "Transceptor SFP+ StarTech SFP10GLRST 10GBase-LR fibra monomodo 10 km - 67,22€",
-   "tienda": "PcComponentes",
-   "url": "https://www.chollometro.com/ofertas/transceptor-sfp-startech-sfp10glrst-10gbase-lr-fibra-monomodo-10-km-6722eur-2127979",
-   "precio_actual": 67.22,
-   "minimo": 67.22,
-   "maximo": 67.22,
-   "media": 67.22,
-   "muestras": 1,
-   "historial": [
-    67.22
-   ],
-   "puntuacion": 50,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-23 08:17:02",
-   "slug": "transceptor-sfp-startech-sfp10glrst-10gbase-lr-fibra-monomodo-10-km-67-22"
-  },
-  {
-   "producto": "¡VUELVEN! Pilas Varta AA o AAA 18 unidades a 3,99€ | Promocion Semanal en Action | + Artículos",
-   "tienda": "Action",
-   "url": "https://www.chollometro.com/ofertas/vuelven-pilas-varta-aa-o-aaa-18-unidades-a-399eur-promocion-semanal-en-action-articulos-2127986",
-   "precio_actual": 3.99,
-   "minimo": 3.99,
-   "maximo": 3.99,
-   "media": 3.99,
-   "muestras": 1,
-   "historial": [
-    3.99
-   ],
-   "puntuacion": 50,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-23 08:17:02",
-   "slug": "vuelven-pilas-varta-aa-o-aaa-18-unidades-a-3-99-promocion-semanal-en-action-arti"
   },
   {
    "producto": "Alienware Auriculares Gaming Inalámbricos Tri-Mode - Dolby Atmos, Doble Micrófono IA",
@@ -1135,7 +1135,7 @@
    "historial": [
     134.75
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1154,7 +1154,7 @@
    "historial": [
     349.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1173,31 +1173,12 @@
    "historial": [
     784.13
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-23 07:17:02",
    "slug": "samsung-galaxy-s25-edge-512gb-telefono-movil-fino-con-ia-galaxy-ai-12gb-ram-cama"
-  },
-  {
-   "producto": "Tarjeta Prepago PSN 20€ (Devolución Nioh Collection)",
-   "tienda": "Amazon",
-   "url": "https://www.chollometro.com/ofertas/tarjeta-prepago-psn-20eur-devolucion-nioh-collection-2127916",
-   "precio_actual": 10.0,
-   "minimo": 10.0,
-   "maximo": 10.0,
-   "media": 10.0,
-   "muestras": 1,
-   "historial": [
-    10.0
-   ],
-   "puntuacion": 50,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-23 07:17:02",
-   "slug": "tarjeta-prepago-psn-20-devolucion-nioh-collection"
   },
   {
    "producto": "The Walking Dead: Streets of Survival (Nintendo Switch 2)",
@@ -1211,7 +1192,7 @@
    "historial": [
     22.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1230,7 +1211,7 @@
    "historial": [
     355.91
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1249,7 +1230,7 @@
    "historial": [
     39.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1268,7 +1249,7 @@
    "historial": [
     43.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1287,7 +1268,7 @@
    "historial": [
     9.95
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1306,7 +1287,7 @@
    "historial": [
     9.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1325,7 +1306,7 @@
    "historial": [
     9.95
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1344,31 +1325,12 @@
    "historial": [
     123.31
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-23 06:17:02",
    "slug": "microfono-usb-jbl-quantum-stream-studio-3-capsulas-14mm-4-patrones-192khz-24-bit"
-  },
-  {
-   "producto": "¡NGS WONDERDOCK8! Hub USB-C 8 en 1 con HDMI 4K, Ethernet y carga de 100 W",
-   "tienda": "tradeinn",
-   "url": "https://www.chollometro.com/ofertas/ngs-wonderdock8-hub-usb-c-8-en-1-con-hdmi-4k-ethernet-y-carga-de-100-w-2127849",
-   "precio_actual": 18.49,
-   "minimo": 18.49,
-   "maximo": 18.49,
-   "media": 18.49,
-   "muestras": 1,
-   "historial": [
-    18.49
-   ],
-   "puntuacion": 50,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-23 06:17:02",
-   "slug": "ngs-wonderdock8-hub-usb-c-8-en-1-con-hdmi-4k-ethernet-y-carga-de-100-w"
   },
   {
    "producto": "Razer Cobra Ratón Gaming con Cable 58 g 8500 DPI Chroma RGB",
@@ -1382,7 +1344,7 @@
    "historial": [
     27.93
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1401,7 +1363,7 @@
    "historial": [
     9.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1420,7 +1382,7 @@
    "historial": [
     488.79
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1439,7 +1401,7 @@
    "historial": [
     7.14
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1458,7 +1420,7 @@
    "historial": [
     9.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1477,7 +1439,7 @@
    "historial": [
     9.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1496,7 +1458,7 @@
    "historial": [
     9.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1515,7 +1477,7 @@
    "historial": [
     29.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1534,7 +1496,7 @@
    "historial": [
     246.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1553,7 +1515,7 @@
    "historial": [
     17.22
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1572,7 +1534,7 @@
    "historial": [
     21.95
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1591,7 +1553,7 @@
    "historial": [
     35.47
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1610,7 +1572,7 @@
    "historial": [
     27.95
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1629,7 +1591,7 @@
    "historial": [
     32.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1648,7 +1610,7 @@
    "historial": [
     14.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1667,7 +1629,7 @@
    "historial": [
     396.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1686,7 +1648,7 @@
    "historial": [
     36.68
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1705,7 +1667,7 @@
    "historial": [
     313.17
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1724,7 +1686,7 @@
    "historial": [
     1.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1743,7 +1705,7 @@
    "historial": [
     68.29
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1762,7 +1724,7 @@
    "historial": [
     19.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1781,7 +1743,7 @@
    "historial": [
     21.95
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1800,31 +1762,12 @@
    "historial": [
     139.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-22 23:17:01",
    "slug": "playstation-5-auriculares-de-boton-inalambricos-pulse-explore-midnight-black"
-  },
-  {
-   "producto": "Soporte TV de pie GRIFEMA GB3002 hasta 85\" y 60 kg, 2 estantes de cristal templado, VESA máx. 400x800 mm por 36,99€",
-   "tienda": "Amazon",
-   "url": "https://www.chollometro.com/ofertas/soporte-tv-de-pie-grifema-gb3002-hasta-85-y-60-kg-2-estantes-de-cristal-templado-vesa-max-400x800-mm-por-3699eur-2127719",
-   "precio_actual": 36.99,
-   "minimo": 36.99,
-   "maximo": 36.99,
-   "media": 36.99,
-   "muestras": 1,
-   "historial": [
-    36.99
-   ],
-   "puntuacion": 50,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-22 23:17:01",
-   "slug": "soporte-tv-de-pie-grifema-gb3002-hasta-85-y-60-kg-2-estantes-de-cristal-templado"
   },
   {
    "producto": "Amazon Basics Cargador de Pilas para Pilas Recargables AA y AAA NiMh (Enchufe de la UE, 4 Espacios., Negro)",
@@ -1838,7 +1781,7 @@
    "historial": [
     10.55
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1857,7 +1800,7 @@
    "historial": [
     129.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1876,7 +1819,7 @@
    "historial": [
     938.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1895,7 +1838,7 @@
    "historial": [
     40.95
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1914,7 +1857,7 @@
    "historial": [
     29.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1933,7 +1876,7 @@
    "historial": [
     41.2
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1952,7 +1895,7 @@
    "historial": [
     13.29
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1960,7 +1903,7 @@
    "slug": "tocol-funda-para-iphone-14-pro-compatible-con-magsafe-transparente"
   },
   {
-   "producto": "Brennenstuhl Temporizador Digital de Cuenta atrás Enchufe Temporizador con Pantalla LED integrada, para Interiores, 12 Niveles",
+   "producto": "Brennenstuhl Temporizador Digital de Cuenta atrás Enchufe Temporizador con Pantalla LED integrada, para",
    "tienda": "Amazon",
    "url": "https://www.chollometro.com/ofertas/brennenstuhl-temporizador-digital-de-cuenta-atras-enchufe-temporizador-con-pantalla-led-integrada-para-interiores-12-niveles-2127589",
    "precio_actual": 10.0,
@@ -1971,7 +1914,7 @@
    "historial": [
     10.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -1990,7 +1933,7 @@
    "historial": [
     6.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2009,7 +1952,7 @@
    "historial": [
     69.76
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2028,7 +1971,7 @@
    "historial": [
     138.29
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2036,7 +1979,7 @@
    "slug": "samsung-galaxy-watch7-reloj-inteligente-de-fitness-44-mm-bluetooth"
   },
   {
-   "producto": "Soporte TV con Ruedas para 26-65 Pulgadas Altura Ajustable e inclinable, con Estante, hasta 40kg, VESA máx. 400x400mm",
+   "producto": "Soporte TV con Ruedas para 26-65 Pulgadas Altura Ajustable e inclinable, con Estante, hasta 40kg, VESA máx.",
    "tienda": "Amazon",
    "url": "https://www.chollometro.com/ofertas/soporte-tv-con-ruedas-para-26-65-pulgadas-altura-ajustable-e-inclinable-con-estante-hasta-40kg-vesa-max-400x400mm-2127588",
    "precio_actual": 34.99,
@@ -2047,7 +1990,7 @@
    "historial": [
     34.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2055,7 +1998,7 @@
    "slug": "soporte-tv-con-ruedas-para-26-65-pulgadas-altura-ajustable-e-inclinable-con-esta"
   },
   {
-   "producto": "SteelSeries Aerox 9 Wireless - Ratón gaming RGB - Ultraligero resiste al agua - 18 botones - Bluetooth/2,4 GHz - Sensor TrueMove Air 18K DPI",
+   "producto": "SteelSeries Aerox 9 Wireless - Ratón gaming RGB - Ultraligero resiste al agua - 18 botones - Bluetooth/2,4",
    "tienda": "Amazon",
    "url": "https://www.chollometro.com/ofertas/steelseries-aerox-9-wireless-raton-gaming-rgb-ultraligero-resiste-al-agua-18-botones-bluetooth24-ghz-sensor-truemove-air-18k-dpi-2127578",
    "precio_actual": 75.41,
@@ -2066,7 +2009,7 @@
    "historial": [
     75.41
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2085,7 +2028,7 @@
    "historial": [
     783.67
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2104,7 +2047,7 @@
    "historial": [
     14.09
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2123,7 +2066,7 @@
    "historial": [
     44.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2142,7 +2085,7 @@
    "historial": [
     65.03
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2161,7 +2104,7 @@
    "historial": [
     186.28
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2169,7 +2112,7 @@
    "slug": "logitech-g-pro-x2-rapid-interruptores-analogicos-esp-qwerty"
   },
   {
-   "producto": "MINECUBE 360 Ultra ARGB | Refrigeración Líquida CPU AIO 360mm | Cubo con 4 Pantallas LCD 3.95” | Ventilador VRM Integrado",
+   "producto": "MINECUBE 360 Ultra ARGB | Refrigeración Líquida CPU AIO 360mm",
    "tienda": "Amazon",
    "url": "https://www.chollometro.com/ofertas/minecube-360-ultra-argb-refrigeracion-liquida-cpu-aio-360mm-cubo-con-4-pantallas-lcd-395-ventilador-vrm-integrado-2127543",
    "precio_actual": 220.82,
@@ -2180,12 +2123,12 @@
    "historial": [
     220.82
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-22 20:17:02",
-   "slug": "minecube-360-ultra-argb-refrigeracion-liquida-cpu-aio-360mm-cubo-con-4-pantallas"
+   "slug": "minecube-360-ultra-argb-refrigeracion-liquida-cpu-aio-360mm"
   },
   {
    "producto": "The Walking Dead: Streets of Survival (PlayStation 5)",
@@ -2199,7 +2142,7 @@
    "historial": [
     17.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2218,7 +2161,7 @@
    "historial": [
     1.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2237,7 +2180,7 @@
    "historial": [
     124.94
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2256,7 +2199,7 @@
    "historial": [
     29.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2275,7 +2218,7 @@
    "historial": [
     22.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2294,31 +2237,12 @@
    "historial": [
     8.11
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-22 19:17:02",
    "slug": "tocol-funda-para-iphone-15-6-1-compatible-con-magsafe-titanio-negro"
-  },
-  {
-   "producto": "Touhou Koumakyou New Classic Switch 2 a ~7,38 € en Sudáfrica (139,95 ZAR), mitad que en España (14,60 €, antes 18,25 €), en español",
-   "tienda": "Nintendo eShop",
-   "url": "https://www.chollometro.com/ofertas/touhou-koumakyou-new-classic-switch-2-a-738-eur-en-sudafrica-13995-zar-mitad-que-en-espana-1460-eur-antes-1825-eur-en-espanol-2127440",
-   "precio_actual": 7.38,
-   "minimo": 7.38,
-   "maximo": 7.38,
-   "media": 7.38,
-   "muestras": 1,
-   "historial": [
-    7.38
-   ],
-   "puntuacion": 50,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-22 19:17:02",
-   "slug": "touhou-koumakyou-new-classic-switch-2-a-7-38-en-sudafrica-139-95-zar-mitad-que-e"
   },
   {
    "producto": "Nintendo Switch 2 The Crew Motorfest (Game Key Card)",
@@ -2332,31 +2256,12 @@
    "historial": [
     25.6
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-22 18:17:02",
    "slug": "nintendo-switch-2-the-crew-motorfest-game-key-card"
-  },
-  {
-   "producto": "TMNT Arcade Switch 2 22,99€ y WWE 2K26 Switch 2 29,99€ en PcComponentes (tarjeta llave)",
-   "tienda": "PcComponentes",
-   "url": "https://www.chollometro.com/ofertas/tmnt-arcade-switch-2-2299eur-y-wwe-2k26-switch-2-2999eur-en-pccomponentes-tarjeta-llave-2127366",
-   "precio_actual": 22.99,
-   "minimo": 22.99,
-   "maximo": 22.99,
-   "media": 22.99,
-   "muestras": 1,
-   "historial": [
-    22.99
-   ],
-   "puntuacion": 50,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-22 18:17:02",
-   "slug": "tmnt-arcade-switch-2-22-99-y-wwe-2k26-switch-2-29-99-en-pccomponentes-tarjeta-ll"
   },
   {
    "producto": "Turtle Beach Afterglow Wave Cascos RGB con cable, Nintendo Switch 2",
@@ -2370,31 +2275,12 @@
    "historial": [
     20.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-22 18:17:02",
    "slug": "turtle-beach-afterglow-wave-cascos-rgb-con-cable-nintendo-switch-2"
-  },
-  {
-   "producto": "5 indies Switch desde 1,69 € en Sudáfrica (2,59 € en España): Neversong, The King's Bird y Knight Squad",
-   "tienda": "Nintendo eShop",
-   "url": "https://www.chollometro.com/ofertas/5-indies-switch-desde-169-eur-en-sudafrica-259-eur-en-espana-neversong-the-kings-bird-y-knight-squad-2127345",
-   "precio_actual": 1.69,
-   "minimo": 1.69,
-   "maximo": 1.69,
-   "media": 1.69,
-   "muestras": 1,
-   "historial": [
-    1.69
-   ],
-   "puntuacion": 50,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-22 17:17:02",
-   "slug": "5-indies-switch-desde-1-69-en-sudafrica-2-59-en-espana-neversong-the-king-s-bird"
   },
   {
    "producto": "Alurin Flow All In One 24\" Regulable Intel Core i5-12400/16GB/500GB SSD/Windows 11 Home",
@@ -2408,7 +2294,7 @@
    "historial": [
     599.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2427,7 +2313,7 @@
    "historial": [
     1442.6
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2446,7 +2332,7 @@
    "historial": [
     43.84
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2465,7 +2351,7 @@
    "historial": [
     28.02
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2484,7 +2370,7 @@
    "historial": [
     24.95
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2503,7 +2389,7 @@
    "historial": [
     13.29
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2522,7 +2408,7 @@
    "historial": [
     75.19
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2541,7 +2427,7 @@
    "historial": [
     59.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2560,7 +2446,7 @@
    "historial": [
     295.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2579,7 +2465,7 @@
    "historial": [
     18.19
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2598,7 +2484,7 @@
    "historial": [
     103.04
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2617,7 +2503,7 @@
    "historial": [
     55.6
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2636,7 +2522,7 @@
    "historial": [
     24.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2644,7 +2530,7 @@
    "slug": "gafas-4k-ai-camara-165-idiomas-chatgpt"
   },
   {
-   "producto": "Pack Gaming Lexip X Ubisoft Assassin's Creed Shadows Assassin Box (Auriculares Inalámbricos + Mando 14 Botones)",
+   "producto": "Pack Gaming Lexip X Ubisoft Assassin's Creed Shadows Assassin Box (Auriculares Inalámbricos + Mando 14",
    "tienda": "LDLC",
    "url": "https://www.chollometro.com/ofertas/pack-gaming-lexip-x-ubisoft-assassins-creed-shadows-assassin-box-auriculares-inalambricos-mando-14-botones-2127112",
    "precio_actual": 61.5,
@@ -2655,7 +2541,7 @@
    "historial": [
     61.5
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2674,7 +2560,7 @@
    "historial": [
     61.5
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2693,7 +2579,7 @@
    "historial": [
     39.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2712,7 +2598,7 @@
    "historial": [
     5.91
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2720,26 +2606,7 @@
    "slug": "teclado-iggual-ck-basic2-105t-de-membrana-100-silencioso-negro"
   },
   {
-   "producto": "5 de Switch 2 a mitad en Sudáfrica: Warhammer Rogue Trader ~15,31 €, Toy Story 3 ~7,93 € y Yooka-Laylee ~7,59 €",
-   "tienda": "Nintendo eShop",
-   "url": "https://www.chollometro.com/ofertas/5-de-switch-2-a-mitad-en-sudafrica-warhammer-rogue-trader-1531-eur-toy-story-3-793-eur-y-yooka-laylee-759-eur-2127066",
-   "precio_actual": 15.31,
-   "minimo": 15.31,
-   "maximo": 15.31,
-   "media": 15.31,
-   "muestras": 1,
-   "historial": [
-    15.31
-   ],
-   "puntuacion": 50,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-22 14:17:02",
-   "slug": "5-de-switch-2-a-mitad-en-sudafrica-warhammer-rogue-trader-15-31-toy-story-3-7-93"
-  },
-  {
-   "producto": "BONAI Cargador de Batería con Pilas Recargables 2X AA y 2X AAA de 1,2 V, 2800/1100 mAh, Alta Capacidad. Carga USB",
+   "producto": "BONAI Cargador de Batería con Pilas Recargables 2X AA y 2X AAA de 1,2 V, 2800/1100 mAh, Alta Capacidad. Carga",
    "tienda": "Amazon",
    "url": "https://www.chollometro.com/ofertas/bonai-cargador-de-bateria-con-pilas-recargables-2x-aa-y-2x-aaa-de-12-v-28001100-mah-alta-capacidad-2127079",
    "precio_actual": 8.35,
@@ -2750,7 +2617,7 @@
    "historial": [
     8.35
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2769,7 +2636,7 @@
    "historial": [
     409.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2777,7 +2644,7 @@
    "slug": "consola-nintendo-switch-2-v2-bateria-extraible-con-cupon"
   },
   {
-   "producto": "Cougar MX230 RGB White - Caja ATX, 4 Ventiladores ARGB 120mm + Controladora, Cristal Templado, 3 Filtros AntiPolvo, USB 3.0, USB-C, Blanca",
+   "producto": "Cougar MX230 RGB White - Caja ATX, 4 Ventiladores ARGB 120mm + Controladora, Cristal Templado, 3 Filtros",
    "tienda": "Neobyte",
    "url": "https://www.chollometro.com/ofertas/cougar-mx230-rgb-white-caja-atx-4-ventiladores-argb-120mm-controladora-cristal-templado-3-filtros-antipolvo-usb-30-usb-c-blanca-2127062",
    "precio_actual": 57.9,
@@ -2788,7 +2655,7 @@
    "historial": [
     57.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2796,7 +2663,7 @@
    "slug": "cougar-mx230-rgb-white-caja-atx-4-ventiladores-argb-120mm-controladora-cristal-t"
   },
   {
-   "producto": "HP HyperX OMEN Ordenador Portátil Gaming 15,3\", Ryzen 7, 16GB, 512GB Pantalla 2K (1920x1200) 165Hz, AMD Ryzen 7 8745HX",
+   "producto": "HP HyperX OMEN Ordenador Portátil Gaming 15,3\", Ryzen 7, 16GB, 512GB Pantalla 2K (1920x1200) 165Hz, AMD Ryzen",
    "tienda": "Amazon",
    "url": "https://www.chollometro.com/ofertas/hp-hyperx-omen-ordenador-portatil-gaming-153-ryzen-7-16gb-512gb-pantalla-2k-1920x1200-165hz-amd-ryzen-7-8745hx-2127083",
    "precio_actual": 1439.0,
@@ -2807,7 +2674,7 @@
    "historial": [
     1439.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2826,7 +2693,7 @@
    "historial": [
     23.2
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2834,7 +2701,7 @@
    "slug": "wondee-mr-wonderful-auriculares-cascos"
   },
   {
-   "producto": "Cougar DuoAir RGB White - Caja ATX, Incluye 5 Ventiladores (2x140mm, 3x120mm), Cristal Templado, 3 Filtros AntiPolvo, USB 3.2, USB-C, Blanca",
+   "producto": "Cougar DuoAir RGB White - Caja ATX, Incluye 5 Ventiladores (2x140mm, 3x120mm), Cristal Templado, 3 Filtros",
    "tienda": "Neobyte",
    "url": "https://www.chollometro.com/ofertas/cougar-duoair-rgb-white-caja-atx-incluye-5-ventiladores-2x140mm-3x120mm-cristal-templado-3-filtros-antipolvo-usb-32-usb-c-blanca-2127016",
    "precio_actual": 82.9,
@@ -2845,7 +2712,7 @@
    "historial": [
     82.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2853,7 +2720,7 @@
    "slug": "cougar-duoair-rgb-white-caja-atx-incluye-5-ventiladores-2x140mm-3x120mm-cristal"
   },
   {
-   "producto": "Cougar MX600 Mini V2 Pro White - Caja Micro-ATX, 4 Ventiladores ARGB PWM 120mm, Cristal Templado, 3 Filtros AntiPolvo, USB 3.0/C, Blanca",
+   "producto": "Cougar MX600 Mini V2 Pro White - Caja Micro-ATX, 4 Ventiladores ARGB PWM 120mm, Cristal Templado, 3 Filtros",
    "tienda": "Neobyte",
    "url": "https://www.chollometro.com/ofertas/cougar-mx600-mini-v2-pro-white-caja-micro-atx-4-ventiladores-argb-pwm-120mm-cristal-templado-3-filtros-antipolvo-usb-30c-blanca-2126987",
    "precio_actual": 55.9,
@@ -2864,7 +2731,7 @@
    "historial": [
     55.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2883,7 +2750,7 @@
    "historial": [
     18.85
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2902,7 +2769,7 @@
    "historial": [
     39.95
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2921,7 +2788,7 @@
    "historial": [
     29.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2940,12 +2807,32 @@
    "historial": [
     41.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-22 13:17:02",
    "slug": "villion-code-edicion-fisica-ps5-preventa-con-precio-garantizado"
+  },
+  {
+   "producto": "Honor 400 5G 8GB/256GB Desert Gold",
+   "tienda": "Amazon",
+   "url": "https://www.amazon.es/dp/B0F8VCCFHC?tag=bitdrop-21",
+   "precio_actual": 319.0,
+   "minimo": 319.0,
+   "maximo": 499.0,
+   "media": 409.0,
+   "muestras": 2,
+   "historial": [
+    499.0,
+    319.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 22.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 12:17:01",
+   "slug": "honor-400-5g-8gb-256gb-desert-gold"
   },
   {
    "producto": "Bambu Lab A1 Mini Impresora 3D + Lámpara LED, Montaje en 20Min para Novatos",
@@ -2959,7 +2846,7 @@
    "historial": [
     219.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2978,7 +2865,7 @@
    "historial": [
     22.95
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -2997,7 +2884,7 @@
    "historial": [
     28.02
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3005,7 +2892,7 @@
    "slug": "bundle-gigante-assets-desarrollo-videojuegos-unreal-engine-unity"
   },
   {
-   "producto": "Cougar MX600 Air Pro - Caja ATX, Incluye 6 Ventiladores ARGB PWM (5x140mm, 1x120mm), Cristal Templado, 3 Filtros AntiPolvo, USB 3.0/C, Negra",
+   "producto": "Cougar MX600 Air Pro - Caja ATX, Incluye 6 Ventiladores ARGB PWM (5x140mm, 1x120mm), Cristal Templado, 3",
    "tienda": "Neobyte",
    "url": "https://www.chollometro.com/ofertas/cougar-mx600-air-pro-caja-atx-incluye-6-ventiladores-argb-pwm-5x140mm-1x120mm-cristal-templado-3-filtros-antipolvo-usb-30c-negra-2126931",
    "precio_actual": 65.9,
@@ -3016,7 +2903,7 @@
    "historial": [
     65.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3035,32 +2922,12 @@
    "historial": [
     25.07
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-22 12:17:01",
    "slug": "ed-edda-grand-prix-racing-champions-xbox-series-x"
-  },
-  {
-   "producto": "Honor 400 5G 8GB/256GB Desert Gold",
-   "tienda": "Amazon",
-   "url": "https://www.amazon.es/dp/B0F8VCCFHC?tag=bitdrop-21",
-   "precio_actual": 319.0,
-   "minimo": 319.0,
-   "maximo": 499.0,
-   "media": 409.0,
-   "muestras": 2,
-   "historial": [
-    499.0,
-    319.0
-   ],
-   "puntuacion": 94,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 22.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-22 12:17:01",
-   "slug": "honor-400-5g-8gb-256gb-desert-gold"
   },
   {
    "producto": "JBL Quantum 50C Auriculares Gaming In-Ear USB-C con QuantumSURROUND y Micrófono",
@@ -3074,7 +2941,7 @@
    "historial": [
     19.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3093,7 +2960,7 @@
    "historial": [
     64.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3112,7 +2979,7 @@
    "historial": [
     198.17
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3120,7 +2987,7 @@
    "slug": "barra-de-sonido-lg-s70ty"
   },
   {
-   "producto": "Cougar UniFace Mini - Caja Micro-ATX, Incluye 1 Ventilador 120mm, Cristal Templado, Frontal perforado, 3 Filtros AntiPolvo, USB 3.0, Negra",
+   "producto": "Cougar UniFace Mini - Caja Micro-ATX, Incluye 1 Ventilador 120mm, Cristal Templado, Frontal perforado, 3",
    "tienda": "Neobyte",
    "url": "https://www.chollometro.com/ofertas/cougar-uniface-mini-caja-micro-atx-incluye-1-ventilador-120mm-cristal-templado-frontal-perforado-3-filtros-antipolvo-usb-30-negra-2126878",
    "precio_actual": 37.9,
@@ -3131,7 +2998,7 @@
    "historial": [
     37.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3150,7 +3017,7 @@
    "historial": [
     319.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3169,7 +3036,7 @@
    "historial": [
     0.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3188,7 +3055,7 @@
    "historial": [
     62.1
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3207,7 +3074,7 @@
    "historial": [
     439.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3226,7 +3093,7 @@
    "historial": [
     129.18
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3234,7 +3101,7 @@
    "slug": "corsair-icue-link-titan-360-rx-refrigerador-liquido-rgb-para-cpu"
   },
   {
-   "producto": "Cougar MX600 Mini V2 White - Caja Micro-ATX, 4 Ventiladores ARGB, Cristal Templado, Frontal perforado, 2 Filtros AntiPolvo, USB 3.0, Blanca",
+   "producto": "Cougar MX600 Mini V2 White - Caja Micro-ATX, 4 Ventiladores ARGB, Cristal Templado, Frontal perforado, 2",
    "tienda": "Neobyte",
    "url": "https://www.chollometro.com/ofertas/cougar-mx600-mini-v2-white-caja-micro-atx-4-ventiladores-argb-cristal-templado-frontal-perforado-2-filtros-antipolvo-usb-30-blanca-2126839",
    "precio_actual": 50.9,
@@ -3245,7 +3112,7 @@
    "historial": [
     50.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3264,7 +3131,7 @@
    "historial": [
     45.59
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3283,7 +3150,7 @@
    "historial": [
     7.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3302,7 +3169,7 @@
    "historial": [
     24.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3310,7 +3177,7 @@
    "slug": "paw-patrol-mundo-dino-para-nintendo-switch"
   },
   {
-   "producto": "Philips Radiodespertador Dab+ R3505/12 (Alarma Dual, Temporizador, Diseño Compacto, Radio Digital Dab+/FM | Batería de Reserva",
+   "producto": "Philips Radiodespertador Dab+ R3505/12 (Alarma Dual, Temporizador, Diseño Compacto, Radio Digital Dab+/FM",
    "tienda": "Amazon",
    "url": "https://www.chollometro.com/ofertas/philips-radiodespertador-dab-r350512-alarma-dual-temporizador-diseno-compacto-radio-digital-dabfm-bateria-de-reserva-2126847",
    "precio_actual": 24.99,
@@ -3321,7 +3188,7 @@
    "historial": [
     24.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3340,7 +3207,7 @@
    "historial": [
     13.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3359,7 +3226,7 @@
    "historial": [
     720.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3378,7 +3245,7 @@
    "historial": [
     4.55
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3397,7 +3264,7 @@
    "historial": [
     92.95
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3416,7 +3283,7 @@
    "historial": [
     4.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3435,7 +3302,7 @@
    "historial": [
     119.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3454,7 +3321,7 @@
    "historial": [
     4.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3462,7 +3329,7 @@
    "slug": "celeste"
   },
   {
-   "producto": "Cougar MX600 Air Black - Caja e-ATX, Incluye 4 Ventiladores ARGB (3x140mm, 1x120mm), Cristal Templado, 3 Filtros AntiPolvo, USB 3.0, Negro",
+   "producto": "Cougar MX600 Air Black - Caja e-ATX, Incluye 4 Ventiladores ARGB (3x140mm, 1x120mm), Cristal Templado, 3",
    "tienda": "Neobyte",
    "url": "https://www.chollometro.com/ofertas/cougar-mx600-air-black-caja-e-atx-incluye-4-ventiladores-argb-3x140mm-1x120mm-cristal-templado-3-filtros-antipolvo-usb-30-negro-2126781",
    "precio_actual": 54.9,
@@ -3473,7 +3340,7 @@
    "historial": [
     54.9
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3492,7 +3359,7 @@
    "historial": [
     22.77
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3511,7 +3378,7 @@
    "historial": [
     5.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3530,7 +3397,7 @@
    "historial": [
     217.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3549,7 +3416,7 @@
    "historial": [
     2.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3557,26 +3424,7 @@
    "slug": "gears-of-war-2"
   },
   {
-   "producto": "Lost in Play (Steam) 2,13 €",
-   "tienda": "Steam",
-   "url": "https://www.chollometro.com/ofertas/lost-in-play-steam-213-eur-2126742",
-   "precio_actual": 2.13,
-   "minimo": 2.13,
-   "maximo": 2.13,
-   "media": 2.13,
-   "muestras": 1,
-   "historial": [
-    2.13
-   ],
-   "puntuacion": 50,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-22 10:13:41",
-   "slug": "lost-in-play-steam-2-13"
-  },
-  {
-   "producto": "Mars Gaming MGP-V3 Gamepad Inalámbrico Bluetooth ARGB Switch/Wwitch 2/PC/Android/iOS 13.0+ Blanco | PcComponentes.com",
+   "producto": "Mars Gaming MGP-V3 Gamepad Inalámbrico Bluetooth ARGB Switch/Wwitch 2/PC/Android/iOS 13.0+ Blanco",
    "tienda": "PcComponentes",
    "url": "https://www.chollometro.com/ofertas/mars-gaming-mgp-v3-gamepad-inalambrico-bluetooth-argb-switchwwitch-2pcandroidios-130-blanco-pccomponentescom-2126767",
    "precio_actual": 27.98,
@@ -3587,7 +3435,7 @@
    "historial": [
     27.98
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3606,7 +3454,7 @@
    "historial": [
     0.4
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3625,7 +3473,7 @@
    "historial": [
     24.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3644,7 +3492,7 @@
    "historial": [
     19.99
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3663,7 +3511,7 @@
    "historial": [
     17.52
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
@@ -3682,72 +3530,12 @@
    "historial": [
     239.0
    ],
-   "puntuacion": 50,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-22 10:13:41",
    "slug": "tablet-lenovo-idea-tab-11-2-5k-4gb-128gb-dimensity-6300-teclado-y-lapiz-incluido"
-  },
-  {
-   "producto": "Anima Gate of Memories I&II Remaster PS5",
-   "tienda": "Amazon",
-   "url": "https://www.amazon.es/dp/B0FF9WL9TF?tag=bitdrop-21",
-   "precio_actual": 19.99,
-   "minimo": 19.99,
-   "maximo": 34.99,
-   "media": 27.49,
-   "muestras": 2,
-   "historial": [
-    34.99,
-    19.99
-   ],
-   "puntuacion": 100,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 27.3,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-22 09:17:31",
-   "slug": "anima-gate-of-memories-i-ii-remaster-ps5"
-  },
-  {
-   "producto": "Auriculares Creative Zen Air Plus",
-   "tienda": "Amazon",
-   "url": "https://www.amazon.es/dp/B0CP3Q4LWS?tag=bitdrop-21",
-   "precio_actual": 19.99,
-   "minimo": 19.99,
-   "maximo": 41.63,
-   "media": 30.81,
-   "muestras": 2,
-   "historial": [
-    41.63,
-    19.99
-   ],
-   "puntuacion": 100,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 35.1,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-22 09:17:31",
-   "slug": "auriculares-creative-zen-air-plus"
-  },
-  {
-   "producto": "Auriculares OPPO Enco Air5 Pro ANC 55dB Hi-Res",
-   "tienda": "Amazon",
-   "url": "https://t.me/bitdrop_es/211",
-   "precio_actual": 49.5,
-   "minimo": 49.5,
-   "maximo": 79.0,
-   "media": 64.25,
-   "muestras": 2,
-   "historial": [
-    79.0,
-    49.5
-   ],
-   "puntuacion": 96,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 23.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-22 09:17:31",
-   "slug": "auriculares-oppo-enco-air5-pro-anc-55db-hi-res"
   },
   {
    "producto": "Beurer TL 85 Lámpara de luz diurna",
@@ -3762,7 +3550,7 @@
     153.8,
     88.69
    ],
-   "puntuacion": 100,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 26.9,
    "veredicto": "pocos datos todavia",
@@ -3770,44 +3558,44 @@
    "slug": "beurer-tl-85-lampara-de-luz-diurna"
   },
   {
-   "producto": "Doomixs Smartwatch Militar con GPS y Llamadas P50BK",
+   "producto": "Auriculares Creative Zen Air Plus",
    "tienda": "Amazon",
-   "url": "https://www.amazon.es/dp/B0H4ZJZNX6?tag=bitdrop-21",
-   "precio_actual": 40.41,
-   "minimo": 40.41,
-   "maximo": 69.99,
-   "media": 55.2,
+   "url": "https://www.amazon.es/dp/B0CP3Q4LWS?tag=bitdrop-21",
+   "precio_actual": 19.99,
+   "minimo": 19.99,
+   "maximo": 41.63,
+   "media": 30.81,
    "muestras": 2,
    "historial": [
-    69.99,
-    40.41
+    41.63,
+    19.99
    ],
-   "puntuacion": 100,
+   "puntuacion": null,
    "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 26.8,
+   "ahorro_vs_media_pct": 35.1,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-22 09:17:31",
-   "slug": "doomixs-smartwatch-militar-con-gps-y-llamadas-p50bk"
+   "slug": "auriculares-creative-zen-air-plus"
   },
   {
-   "producto": "Edifier W800BT Pro Auriculares Diadema ANC",
+   "producto": "Anima Gate of Memories I&II Remaster PS5",
    "tienda": "Amazon",
-   "url": "https://t.me/bitdrop_es/209",
-   "precio_actual": 36.99,
-   "minimo": 36.99,
-   "maximo": 54.99,
-   "media": 45.99,
+   "url": "https://www.amazon.es/dp/B0FF9WL9TF?tag=bitdrop-21",
+   "precio_actual": 19.99,
+   "minimo": 19.99,
+   "maximo": 34.99,
+   "media": 27.49,
    "muestras": 2,
    "historial": [
-    54.99,
-    36.99
+    34.99,
+    19.99
    ],
-   "puntuacion": 89,
+   "puntuacion": null,
    "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 19.6,
+   "ahorro_vs_media_pct": 27.3,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-22 09:17:31",
-   "slug": "edifier-w800bt-pro-auriculares-diadema-anc"
+   "slug": "anima-gate-of-memories-i-ii-remaster-ps5"
   },
   {
    "producto": "Funda silicona Apple con MagSafe para iPhone 17 Pro Max",
@@ -3822,52 +3610,12 @@
     60.0,
     29.99
    ],
-   "puntuacion": 100,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 33.3,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-22 09:17:31",
    "slug": "funda-silicona-apple-con-magsafe-para-iphone-17-pro-max"
-  },
-  {
-   "producto": "HUAWEI FreeBuds SE (5 MAX) Auriculares ANC Azul",
-   "tienda": "Amazon",
-   "url": "https://www.amazon.es/dp/B0HJWQ2627?tag=bitdrop-21",
-   "precio_actual": 36.0,
-   "minimo": 36.0,
-   "maximo": 49.0,
-   "media": 42.5,
-   "muestras": 2,
-   "historial": [
-    49.0,
-    36.0
-   ],
-   "puntuacion": 81,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 15.3,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-22 09:17:31",
-   "slug": "huawei-freebuds-se-5-max-auriculares-anc-azul"
-  },
-  {
-   "producto": "Robot Aspirador Roborock Q7 TF Blanco",
-   "tienda": "PcComponentes",
-   "url": "https://t.me/bitdrop_es/210",
-   "precio_actual": 138.46,
-   "minimo": 138.46,
-   "maximo": 276.01,
-   "media": 207.24,
-   "muestras": 2,
-   "historial": [
-    276.01,
-    138.46
-   ],
-   "puntuacion": 100,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 33.2,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-22 09:17:31",
-   "slug": "robot-aspirador-roborock-q7-tf-blanco"
   },
   {
    "producto": "Yakuza Kiwami 3 & Dark Ties PS5 Edición Física",
@@ -3882,12 +3630,112 @@
     59.99,
     27.99
    ],
-   "puntuacion": 100,
+   "puntuacion": null,
    "es_minimo_historico": false,
    "ahorro_vs_media_pct": 36.4,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-22 09:17:31",
    "slug": "yakuza-kiwami-3-dark-ties-ps5-edicion-fisica"
+  },
+  {
+   "producto": "Doomixs Smartwatch Militar con GPS y Llamadas P50BK",
+   "tienda": "Amazon",
+   "url": "https://www.amazon.es/dp/B0H4ZJZNX6?tag=bitdrop-21",
+   "precio_actual": 40.41,
+   "minimo": 40.41,
+   "maximo": 69.99,
+   "media": 55.2,
+   "muestras": 2,
+   "historial": [
+    69.99,
+    40.41
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 26.8,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 09:17:31",
+   "slug": "doomixs-smartwatch-militar-con-gps-y-llamadas-p50bk"
+  },
+  {
+   "producto": "HUAWEI FreeBuds SE (5 MAX) Auriculares ANC Azul",
+   "tienda": "Amazon",
+   "url": "https://www.amazon.es/dp/B0HJWQ2627?tag=bitdrop-21",
+   "precio_actual": 36.0,
+   "minimo": 36.0,
+   "maximo": 49.0,
+   "media": 42.5,
+   "muestras": 2,
+   "historial": [
+    49.0,
+    36.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 15.3,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 09:17:31",
+   "slug": "huawei-freebuds-se-5-max-auriculares-anc-azul"
+  },
+  {
+   "producto": "Auriculares OPPO Enco Air5 Pro ANC 55dB Hi-Res",
+   "tienda": "Amazon",
+   "url": "https://t.me/bitdrop_es/211",
+   "precio_actual": 49.5,
+   "minimo": 49.5,
+   "maximo": 79.0,
+   "media": 64.25,
+   "muestras": 2,
+   "historial": [
+    79.0,
+    49.5
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 23.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 09:17:31",
+   "slug": "auriculares-oppo-enco-air5-pro-anc-55db-hi-res"
+  },
+  {
+   "producto": "Edifier W800BT Pro Auriculares Diadema ANC",
+   "tienda": "Amazon",
+   "url": "https://t.me/bitdrop_es/209",
+   "precio_actual": 36.99,
+   "minimo": 36.99,
+   "maximo": 54.99,
+   "media": 45.99,
+   "muestras": 2,
+   "historial": [
+    54.99,
+    36.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 19.6,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 09:17:31",
+   "slug": "edifier-w800bt-pro-auriculares-diadema-anc"
+  },
+  {
+   "producto": "Robot Aspirador Roborock Q7 TF Blanco",
+   "tienda": "PcComponentes",
+   "url": "https://t.me/bitdrop_es/210",
+   "precio_actual": 138.46,
+   "minimo": 138.46,
+   "maximo": 276.01,
+   "media": 207.24,
+   "muestras": 2,
+   "historial": [
+    276.01,
+    138.46
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 33.2,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-22 09:17:31",
+   "slug": "robot-aspirador-roborock-q7-tf-blanco"
   }
  ]
 }
