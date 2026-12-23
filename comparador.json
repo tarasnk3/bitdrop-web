@@ -1,6 +1,222 @@
 {
- "generado": "2026-12-22T23:17:01.790203+00:00",
+ "generado": "2026-12-23T00:17:02.587491+00:00",
  "productos": [
+  {
+   "producto": "Auriculares de botón JVC HA-A9T-A-E True Wireless con micrófono - Azul / Negro",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/auriculares-de-boton-jvc-ha-a9t-a-e-true-wireless-con-microfono-azul-negro-2127729",
+   "precio_actual": 29.99,
+   "minimo": 29.99,
+   "maximo": 29.99,
+   "media": 29.99,
+   "muestras": 1,
+   "historial": [
+    29.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 00:17:02"
+  },
+  {
+   "producto": "Blade Carbon Racing Cockpit",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/blade-carbon-racing-cockpit-2127761",
+   "precio_actual": 246.99,
+   "minimo": 246.99,
+   "maximo": 246.99,
+   "media": 246.99,
+   "muestras": 1,
+   "historial": [
+    246.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 00:17:02"
+  },
+  {
+   "producto": "Cableguys Fall Guys Soporte Mando PS5/xbox y Movil",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/cableguys-fall-guys-soporte-mando-y-movil-2127746",
+   "precio_actual": 17.22,
+   "minimo": 17.22,
+   "maximo": 17.22,
+   "media": 17.22,
+   "muestras": 1,
+   "historial": [
+    17.22
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 00:17:02"
+  },
+  {
+   "producto": "Cartucho juego retro Evercade: Piko Interactive Collection 1",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/piko-interactive-collection-1-2127722",
+   "precio_actual": 21.95,
+   "minimo": 21.95,
+   "maximo": 21.95,
+   "media": 21.95,
+   "muestras": 1,
+   "historial": [
+    21.95
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 00:17:02"
+  },
+  {
+   "producto": "Demon's Souls [PlayStation 5]",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/demons-souls-playstation-5-2127727",
+   "precio_actual": 35.47,
+   "minimo": 35.47,
+   "maximo": 35.47,
+   "media": 35.47,
+   "muestras": 1,
+   "historial": [
+    35.47
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 00:17:02"
+  },
+  {
+   "producto": "Little Kitty: Big City - PS5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/little-kitty-big-city-ps5-2127742",
+   "precio_actual": 27.95,
+   "minimo": 27.95,
+   "maximo": 27.95,
+   "media": 27.95,
+   "muestras": 1,
+   "historial": [
+    27.95
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 00:17:02"
+  },
+  {
+   "producto": "Logitech G G305 Lightspeed Ratón Gaming Inalámbrico, Hero 12K",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/logitech-g-g305-lightspeed-raton-gaming-inalambrico-hero-12k-2127739",
+   "precio_actual": 32.99,
+   "minimo": 32.99,
+   "maximo": 32.99,
+   "media": 32.99,
+   "muestras": 1,
+   "historial": [
+    32.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 00:17:02"
+  },
+  {
+   "producto": "Lost Soul Aside PlayStation 5",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/lost-soul-aside-playstation-5-2127724",
+   "precio_actual": 14.9,
+   "minimo": 14.9,
+   "maximo": 14.9,
+   "media": 14.9,
+   "muestras": 1,
+   "historial": [
+    14.9
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 00:17:02"
+  },
+  {
+   "producto": "MSI Cubi NUC 1MG-238BEU 0.84L sized PC Negro 120U Intel SoC",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/msi-cubi-nuc-1mg-238beu-084l-sized-pc-negro-120u-intel-soc-2127752",
+   "precio_actual": 396.99,
+   "minimo": 396.99,
+   "maximo": 396.99,
+   "media": 396.99,
+   "muestras": 1,
+   "historial": [
+    396.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 00:17:02"
+  },
+  {
+   "producto": "OXIDE Room 208 Collector's Edition (PS5)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/oxide-room-208-collectors-edition-ps5-2127762",
+   "precio_actual": 36.68,
+   "minimo": 36.68,
+   "maximo": 36.68,
+   "media": 36.68,
+   "muestras": 1,
+   "historial": [
+    36.68
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 00:17:02"
+  },
+  {
+   "producto": "Samsung Galaxy A18 LTE, 256 GB, 8 GB de Memoria, Gris Diseño Fino, Circle to Search, RAM Plus, Cámara Triple",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/samsung-galaxy-a18-lte-256-gb-8-gb-de-memoria-gris-diseno-fino-circle-to-search-ram-plus-camara-triple-2127723",
+   "precio_actual": 313.17,
+   "minimo": 313.17,
+   "maximo": 313.17,
+   "media": 313.17,
+   "muestras": 1,
+   "historial": [
+    313.17
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 00:17:02"
+  },
+  {
+   "producto": "Tomb Raider: Definitive Edition ( ps4 y ps5)",
+   "tienda": "PlayStation Store",
+   "url": "https://www.chollometro.com/ofertas/tomb-raider-definitive-edition-ps4-y-ps5-2127731",
+   "precio_actual": 1.99,
+   "minimo": 1.99,
+   "maximo": 1.99,
+   "media": 1.99,
+   "muestras": 1,
+   "historial": [
+    1.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 00:17:02"
+  },
   {
    "producto": "Disgaea 7: Vows of the Virtueless – Limited Edition (Nintendo Switch)",
    "tienda": "Amazon",
