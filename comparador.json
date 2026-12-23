@@ -1,6 +1,63 @@
 {
- "generado": "2026-12-23T12:09:51.557439+00:00",
+ "generado": "2026-12-23T12:17:01.726907+00:00",
  "productos": [
+  {
+   "producto": "Octopath Traveler Nintendo Switch 2",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/octopath-traveler-nintendo-switch-2-2128314",
+   "precio_actual": 34.99,
+   "minimo": 34.99,
+   "maximo": 34.99,
+   "media": 34.99,
+   "muestras": 1,
+   "historial": [
+    34.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 12:17:01",
+   "slug": "octopath-traveler-nintendo-switch-2"
+  },
+  {
+   "producto": "Teclado Inalámbrico Plegable Portátil JOMAA con ratón 2.4Ghz + BT [NUEVOS CLIENTES ALIBABA]",
+   "tienda": "Alibaba",
+   "url": "https://www.chollometro.com/ofertas/teclado-inalambrico-plegable-portatil-jomaa-con-raton-24ghz-bt-2128332",
+   "precio_actual": 11.57,
+   "minimo": 11.57,
+   "maximo": 11.57,
+   "media": 11.57,
+   "muestras": 1,
+   "historial": [
+    11.57
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 12:17:01",
+   "slug": "teclado-inalambrico-plegable-portatil-jomaa-con-raton-2-4ghz-bt-nuevos-clientes"
+  },
+  {
+   "producto": "Thrustmaster Ferrari 458 Spider Volante para Xbox One",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/thrustmaster-ferrari-458-spider-volante-para-xbox-one-2128325",
+   "precio_actual": 83.19,
+   "minimo": 83.19,
+   "maximo": 83.19,
+   "media": 83.19,
+   "muestras": 1,
+   "historial": [
+    83.19
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 12:17:01",
+   "slug": "thrustmaster-ferrari-458-spider-volante-para-xbox-one"
+  },
   {
    "producto": "Double Dragon Revive, 1 juego de Nintendo Switch (Deluxe Edition)",
    "tienda": "Amazon",
