@@ -1,6 +1,177 @@
 {
- "generado": "2026-12-23T09:52:41.488651+00:00",
+ "generado": "2026-12-23T10:17:02.854359+00:00",
  "productos": [
+  {
+   "producto": "Auriculares Apple con cable jack 3,5 mm micrófono blancos modelo MWU53ZM/A",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/auriculares-apple-con-cable-jack-35-mm-microfono-blancos-modelo-mwu53zma-2128143",
+   "precio_actual": 12.18,
+   "minimo": 12.18,
+   "maximo": 12.18,
+   "media": 12.18,
+   "muestras": 1,
+   "historial": [
+    12.18
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 10:17:02",
+   "slug": "auriculares-apple-con-cable-jack-3-5-mm-microfono-blancos-modelo-mwu53zm-a"
+  },
+  {
+   "producto": "Energy Sistem ESG 2 Sonar",
+   "tienda": "tradeinn",
+   "url": "https://www.chollometro.com/ofertas/energy-sistem-esg-2-sonar-2128158",
+   "precio_actual": 24.49,
+   "minimo": 24.49,
+   "maximo": 24.49,
+   "media": 24.49,
+   "muestras": 1,
+   "historial": [
+    24.49
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 10:17:02",
+   "slug": "energy-sistem-esg-2-sonar"
+  },
+  {
+   "producto": "KINGDOM HEARTS Collection [I-III] (SWITCH 2)",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/kingdom-hearts-collection-i-iii-switch-2-2128121",
+   "precio_actual": 50.99,
+   "minimo": 50.99,
+   "maximo": 50.99,
+   "media": 50.99,
+   "muestras": 1,
+   "historial": [
+    50.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 10:17:02",
+   "slug": "kingdom-hearts-collection-i-iii-switch-2"
+  },
+  {
+   "producto": "Monitor gaming - Lenovo Legion 27U-10, 27\" UHD 4K, 160 Hz, 0.5 ms, IPS, 2x HDMI 2.1 FRL, 1x DP 1.4, Altura Ajustable",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/monitor-gaming-lenovo-legion-27u-10-27-uhd-4k-160-hz-05-ms-ips-2x-hdmi-21-frl-1x-dp-14-altura-ajustable-2128148",
+   "precio_actual": 219.0,
+   "minimo": 219.0,
+   "maximo": 219.0,
+   "media": 219.0,
+   "muestras": 1,
+   "historial": [
+    219.0
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 10:17:02",
+   "slug": "monitor-gaming-lenovo-legion-27u-10-27-uhd-4k-160-hz-0-5-ms-ips-2x-hdmi-2-1-frl"
+  },
+  {
+   "producto": "Pack de 2 pilas recargables Ansmann maxE Solar AA por 0,99€ en Outlet PC (-67%)",
+   "tienda": "Outlet PC",
+   "url": "https://www.chollometro.com/ofertas/pack-de-2-pilas-recargables-ansmann-maxe-solar-aa-por-099eur-en-outlet-pc-67-2128140",
+   "precio_actual": 0.99,
+   "minimo": 0.99,
+   "maximo": 0.99,
+   "media": 0.99,
+   "muestras": 1,
+   "historial": [
+    0.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 10:17:02",
+   "slug": "pack-de-2-pilas-recargables-ansmann-maxe-solar-aa-por-0-99-en-outlet-pc-67"
+  },
+  {
+   "producto": "Samsung HW-B400F/ZF Barra de Sonido 2.0ch 40W Bluetooth USB Surround",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/samsung-hw-b400fzf-barra-de-sonido-20ch-40w-bluetooth-usb-surround-2128146",
+   "precio_actual": 73.0,
+   "minimo": 73.0,
+   "maximo": 73.0,
+   "media": 73.0,
+   "muestras": 1,
+   "historial": [
+    73.0
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 10:17:02",
+   "slug": "samsung-hw-b400f-zf-barra-de-sonido-2-0ch-40w-bluetooth-usb-surround"
+  },
+  {
+   "producto": "Sony MDR-ZX310APB Auriculares Negro",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/sony-mdr-zx310apb-auriculares-negro-2128138",
+   "precio_actual": 15.98,
+   "minimo": 15.98,
+   "maximo": 15.98,
+   "media": 15.98,
+   "muestras": 1,
+   "historial": [
+    15.98
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 10:17:02",
+   "slug": "sony-mdr-zx310apb-auriculares-negro"
+  },
+  {
+   "producto": "Soundcore H30i Auriculares Inalámbricos Bluetooth Negros",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/soundcore-h30i-auriculares-inalambricos-bluetooth-negros-2128133",
+   "precio_actual": 17.93,
+   "minimo": 17.93,
+   "maximo": 17.93,
+   "media": 17.93,
+   "muestras": 1,
+   "historial": [
+    17.93
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 10:17:02",
+   "slug": "soundcore-h30i-auriculares-inalambricos-bluetooth-negros"
+  },
+  {
+   "producto": "TOCOL Funda para iPhone 17 (6,3\"), Compatible con MagSafe, Morado Oscuro",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/tocol-funda-para-iphone-17-63-compatible-con-magsafe-morado-oscuro-2128124",
+   "precio_actual": 14.24,
+   "minimo": 14.24,
+   "maximo": 14.24,
+   "media": 14.24,
+   "muestras": 1,
+   "historial": [
+    14.24
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 10:17:02",
+   "slug": "tocol-funda-para-iphone-17-6-3-compatible-con-magsafe-morado-oscuro"
+  },
   {
    "producto": "2 controladores Pro para Switch 2/Android/iOS/PC, programable",
    "tienda": "Amazon",
