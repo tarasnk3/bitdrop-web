@@ -18,7 +18,13 @@ precios que ve (ofertas del bot y feed público de Chollometro) y genera:
 - `producto/<slug>.html`: una página fija por producto, con precio de hoy,
   mínimo histórico, gráfica, veredicto y datos estructurados, para que quien
   busque ese producto en Google aterrice en bitDrop.
-- `sitemap.xml`: portada, comparador y todas las páginas de producto.
+- `sitemap.xml`: portada, comparador, guías, alertas y todas las
+  páginas de producto.
+- `feed.xml`: RSS con los 30 productos más recientes (precio, mínimo,
+  veredicto y enlace a su página), enlazado desde portada y comparador.
+- `alertas.html`: página fija que explica cómo seguir bajadas sin
+  cuentas ni correo (Telegram, RSS, favoritos). Aún no hay alertas
+  personalizadas por producto; la página lo dice claramente.
 
 La publicación sube solo los archivos cambiados (comparando el SHA de blob
 git de cada archivo con el árbol remoto) en un único commit mediante la

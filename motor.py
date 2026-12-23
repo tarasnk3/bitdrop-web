@@ -10,8 +10,9 @@ Cada ejecucion:
    mismo producto aunque el titulo cambie de capitalizacion o espacios.
 3. Genera comparador.json de forma atomica con minimo, maximo, media y
    veredicto por producto, una pagina HTML fija por producto
-   (producto/<slug>.html, para que Google indexe cada producto) y
-   sitemap.xml; publica en la web solo los archivos cambiados, en un
+   (producto/<slug>.html, para que Google indexe cada producto),
+   sitemap.xml y feed.xml (RSS con los 30 productos mas recientes);
+   publica en la web solo los archivos cambiados, en un
    unico commit, si hay clave limitada, y avisa a IndexNow (Bing y
    otros buscadores) de las URLs publicas cambiadas.
 4. Una vez por semana deja una copia de seguridad de la base de datos
@@ -56,6 +57,8 @@ GUIAS = (
     "guia/juegos-ps5-baratos.html",
     "guia/perifericos-gaming-oferta.html",
 )
+# Paginas fijas que el motor no genera ni borra, solo lista en el sitemap.
+PAGINAS_FIJAS = GUIAS + ("alertas.html",)
 REPO = "tarasnk3/bitdrop-web"
 # Clave IndexNow: publica por diseno (vive en <clave>.txt en la web),
 # no es un secreto. Sirve para avisar a Bing y otros buscadores.
@@ -533,9 +536,9 @@ def sitemap_xml(productos):
         f"  <url><loc>{SITIO}comparador.html</loc><lastmod>{ultima}</lastmod>"
         "<changefreq>daily</changefreq><priority>0.9</priority></url>",
     ]
-    for guia in GUIAS:
+    for pagina in PAGINAS_FIJAS:
         lineas.append(
-            f"  <url><loc>{SITIO}{guia}</loc><lastmod>{ultima}</lastmod>"
+            f"  <url><loc>{SITIO}{pagina}</loc><lastmod>{ultima}</lastmod>"
             "<changefreq>weekly</changefreq><priority>0.8</priority></url>"
         )
     for p in sorted(productos, key=lambda x: x["slug"]):
@@ -549,6 +552,67 @@ def sitemap_xml(productos):
     return "\n".join(lineas) + "\n"
 
 
+def _fecha_rfc822(actualizado):
+    """'2026-12-23 09:17:02' (UTC) -> fecha RFC 822 para RSS."""
+    try:
+        fecha = datetime.strptime(
+            str(actualizado)[:19], "%Y-%m-%d %H:%M:%S"
+        ).replace(tzinfo=timezone.utc)
+    except (ValueError, TypeError):
+        fecha = datetime.now(timezone.utc)
+    return fecha.strftime("%a, %d %b %Y %H:%M:%S +0000")
+
+
+def feed_xml(productos):
+    """RSS 2.0 con los 30 productos mas recientes del comparador.
+
+    Sin marcas de tiempo propias: lastBuildDate es la actualizacion del
+    producto mas reciente, asi el feed solo cambia cuando cambian los
+    datos y no fuerza commits cada hora.
+    """
+    recientes = sorted(
+        productos, key=lambda p: str(p.get("actualizado") or ""), reverse=True
+    )[:30]
+    esc = html.escape
+    ultima = recientes[0].get("actualizado") if recientes else None
+    lineas = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+        "<channel>",
+        "<title>bitDrop | Chollos Tech — precios recientes</title>",
+        f"<link>{SITIO}</link>",
+        "<description>Productos tech vigilados por bitDrop: precio actual, "
+        "mínimo histórico y veredicto de comprar o esperar, con historial "
+        "real de precios en España.</description>",
+        "<language>es-ES</language>",
+        f'<atom:link href="{SITIO}feed.xml" rel="self" '
+        'type="application/rss+xml"/>',
+        f"<lastBuildDate>{_fecha_rfc822(ultima)}</lastBuildDate>",
+    ]
+    for p in recientes:
+        nombre = titulo_visible(p.get("producto", "Producto"))
+        enlace = f"{SITIO}producto/{p['slug']}.html"
+        tienda = titulo_visible(p.get("tienda", ""))
+        descripcion = (
+            f"{formato_eur(float(p['precio_actual']))}"
+            + (f" en {tienda}" if tienda else "")
+            + f". Mínimo visto: {formato_eur(float(p['minimo']))}; "
+            f"media: {formato_eur(float(p['media']))}. "
+            f"{veredicto_visible(p)}."
+        )
+        lineas += [
+            "<item>",
+            f"<title>{esc(nombre)}: {esc(formato_eur(float(p['precio_actual'])))}</title>",
+            f"<link>{esc(enlace)}</link>",
+            f'<guid isPermaLink="true">{esc(enlace)}</guid>',
+            f"<description>{esc(descripcion)}</description>",
+            f"<pubDate>{_fecha_rfc822(p.get('actualizado'))}</pubDate>",
+            "</item>",
+        ]
+    lineas += ["</channel>", "</rss>"]
+    return "\n".join(lineas) + "\n"
+
+
 def construir_archivos(productos, comparador_bytes):
     """Archivos publicables: ruta en el repo -> contenido en bytes."""
     asignar_slugs(productos)
@@ -556,6 +620,7 @@ def construir_archivos(productos, comparador_bytes):
     for p in productos:
         archivos[f"producto/{p['slug']}.html"] = pagina_producto(p).encode("utf-8")
     archivos["sitemap.xml"] = sitemap_xml(productos).encode("utf-8")
+    archivos["feed.xml"] = feed_xml(productos).encode("utf-8")
     return archivos
 
 
