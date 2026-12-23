@@ -7,3 +7,22 @@ Escaparate público de bitDrop | Chollos Tech: https://tarasnk3.github.io/bitdro
 
 La web se publica con GitHub Pages desde la rama `main`. Las ofertas se leen de `ofertas.json`.
 Algunos enlaces son de afiliado.
+
+## Comparador y páginas por producto
+
+`motor.py` se ejecuta cada hora en una Raspberry Pi: guarda en SQLite los
+precios que ve (ofertas del bot y feed público de Chollometro) y genera:
+
+- `comparador.json`: historial por producto (precio actual, mínimo, media,
+  máximo, veredicto y `slug`), que alimenta `comparador.html`.
+- `producto/<slug>.html`: una página fija por producto, con precio de hoy,
+  mínimo histórico, gráfica, veredicto y datos estructurados, para que quien
+  busque ese producto en Google aterrice en bitDrop.
+- `sitemap.xml`: portada, comparador y todas las páginas de producto.
+
+La publicación sube solo los archivos cambiados (comparando el SHA de blob
+git de cada archivo con el árbol remoto) en un único commit mediante la
+Git Data API de GitHub; si nada cambió, no se crea ningún commit. Las
+páginas de productos que ya no existen se borran en el mismo commit. La
+clave de publicación es un token fine-grained limitado a este repositorio
+que vive solo en la Pi (`~/.config/bitdrop-motor/token`), nunca en el código.

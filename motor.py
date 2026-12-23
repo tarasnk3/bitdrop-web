@@ -9,7 +9,10 @@ Cada ejecucion:
    comprimido: una fila por cambio, no por comprobacion), agrupando el
    mismo producto aunque el titulo cambie de capitalizacion o espacios.
 3. Genera comparador.json de forma atomica con minimo, maximo, media y
-   veredicto por producto, y lo publica en la web si hay clave limitada.
+   veredicto por producto, una pagina HTML fija por producto
+   (producto/<slug>.html, para que Google indexe cada producto) y
+   sitemap.xml; publica en la web solo los archivos cambiados, en un
+   unico commit, si hay clave limitada.
 4. Una vez por semana deja una copia de seguridad de la base de datos
    (se conservan las 4 ultimas).
 
@@ -18,6 +21,8 @@ El bot de GitHub sigue publicando; la Pi solo observa y recuerda.
 """
 import base64
 import glob
+import hashlib
+import html
 import json
 import os
 import re
@@ -26,6 +31,7 @@ import statistics
 import time
 import unicodedata
 import urllib.error
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -39,6 +45,9 @@ FEED = "https://www.chollometro.com/rss/nuevos"
 CATEGORIAS = ("gaming", "electr", "inform", "tecnolog", "audio", "móvil", "movil")
 REINTENTOS = 3
 ESPERAS = (2, 5, 10)  # segundos entre reintentos
+SITIO = "https://tarasnk3.github.io/bitdrop-web/"
+TELEGRAM = "https://t.me/bitdrop_es"
+REPO = "tarasnk3/bitdrop-web"
 
 
 def log(mensaje):
@@ -230,6 +239,317 @@ def veredicto(actual, minimo, media, muestras):
     return "espera: por encima de su media"
 
 
+def _fnv1a(texto):
+    """Hash FNV-1a de 32 bits en hexadecimal (8 digitos).
+
+    Se usa para desambiguar slugs porque el JavaScript de comparador.html
+    puede replicarlo exactamente igual sin librerias.
+    """
+    h = 0x811C9DC5
+    for b in texto.encode("utf-8"):
+        h ^= b
+        h = (h * 0x01000193) & 0xFFFFFFFF
+    return format(h, "08x")
+
+
+def slug_base(clave):
+    """Slug seguro desde la clave del producto (maximo 80 caracteres)."""
+    slug = (clave or "").replace(" ", "-").strip("-")[:80].strip("-")
+    return slug or "producto"
+
+
+def asignar_slugs(productos):
+    """Asigna a cada producto su slug unico y determinista.
+
+    Si dos productos distintos dan el mismo slug base (p. ej. titulos
+    muy largos que se truncan igual), se anade a ambos un hash corto de
+    su clave completa. La misma logica vive en comparador.html.
+    """
+    grupos = {}
+    for p in productos:
+        clave = clave_producto(p.get("producto", ""))
+        p["_clave"] = clave
+        grupos.setdefault(slug_base(clave), []).append(p)
+    for base, grupo in grupos.items():
+        if len(grupo) == 1:
+            grupo[0]["slug"] = base
+        else:
+            for p in grupo:
+                p["slug"] = f"{base}-{_fnv1a(p['_clave'])}"
+    # Ultimo recurso ante colisiones residuales: sufijo numerico estable.
+    vistos = {}
+    for p in sorted(
+        productos,
+        key=lambda x: (x["_clave"], x.get("url") or "", x.get("producto") or ""),
+    ):
+        slug = p["slug"]
+        if slug in vistos:
+            vistos[slug] += 1
+            p["slug"] = f"{slug}-{vistos[slug]}"
+        else:
+            vistos[slug] = 1
+    for p in productos:
+        del p["_clave"]
+    return productos
+
+
+def url_valida(url):
+    """Solo se enlazan URLs http/https con host."""
+    try:
+        partes = urllib.parse.urlsplit((url or "").strip())
+    except ValueError:
+        return None
+    if partes.scheme in ("http", "https") and partes.netloc:
+        return (url or "").strip()
+    return None
+
+
+def es_afiliado(url):
+    """True solo si el enlace lleva afiliado propio demostrable.
+
+    Amazon con tag= y PcComponentes directo. Los enlaces de Chollometro
+    no son de afiliado nuestro aunque la tienda sea Amazon.
+    """
+    url = url_valida(url)
+    if not url:
+        return False
+    partes = urllib.parse.urlsplit(url)
+    host = partes.netloc.lower()
+    if host == "pccomponentes.com" or host.endswith(".pccomponentes.com"):
+        return True
+    if "amazon." in host:
+        return "tag=" in partes.query
+    return False
+
+
+def formato_eur(valor):
+    texto = f"{float(valor):,.2f}"  # 1,234.56
+    texto = texto.replace(",", "X").replace(".", ",").replace("X", ".")
+    return f"{texto} €"
+
+
+_VEREDICTOS = {
+    "pocos datos todavia": "Pocos datos todavía",
+    "buen precio: cerca de su minimo": "Buen precio: cerca de su mínimo",
+    "precio correcto: por debajo de su media":
+        "Precio correcto: por debajo de su media",
+    "espera: por encima de su media": "Espera: por encima de su media",
+}
+
+
+def veredicto_visible(p):
+    """Veredicto con acentos para la pagina (en el JSON va sin acentos)."""
+    return _VEREDICTOS.get(p.get("veredicto"), p.get("veredicto") or "")
+
+
+def _grafica_svg(historial):
+    precios = [float(x) for x in (historial or []) if _precio_valido(x)]
+    if len(precios) < 2:
+        return ""
+    minimo, maximo = min(precios), max(precios)
+    rango = (maximo - minimo) or 1
+    puntos = " ".join(
+        f"{i / (len(precios) - 1) * 100:.1f},{34 - (v - minimo) / rango * 30:.1f}"
+        for i, v in enumerate(precios)
+    )
+    return (
+        '<svg viewBox="0 0 100 38" width="100%" height="64" role="img" '
+        'aria-label="Gráfico del historial de precios" '
+        'style="display:block;margin:10px 0">'
+        f'<polyline points="{puntos}" fill="none" stroke="#2dd4bf" '
+        'stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>'
+        "</svg>"
+    )
+
+
+def pagina_producto(p):
+    """HTML estatico de un producto: precio hoy, minimo y veredicto."""
+    nombre = titulo_visible(p.get("producto", "Producto"))
+    slug = p["slug"]
+    canonical = f"{SITIO}producto/{slug}.html"
+    actual = float(p["precio_actual"])
+    minimo = float(p["minimo"])
+    maximo = float(p["maximo"])
+    media = float(p["media"])
+    muestras = int(p.get("muestras") or 0)
+    puntuacion = p.get("puntuacion")
+    tienda = titulo_visible(p.get("tienda", ""))
+    enlace = url_valida(p.get("url"))
+    afiliado = es_afiliado(enlace)
+    actualizado = str(p.get("actualizado") or "")[:16]
+    veredicto = veredicto_visible(p)
+    esc = html.escape
+
+    titulo = f"{nombre}: precio hoy y mínimo histórico | bitDrop"
+    descripcion = (
+        f"{nombre} cuesta hoy {formato_eur(actual)}"
+        + (f" en {tienda}" if tienda else "")
+        + f". Mínimo visto: {formato_eur(minimo)}; media: "
+        f"{formato_eur(media)}. {veredicto}. Historial real de bitDrop."
+    )
+    if len(descripcion) > 300:
+        descripcion = descripcion[:297].rstrip() + "…"
+
+    oferta = {
+        "@type": "Offer",
+        "price": f"{actual:.2f}",
+        "priceCurrency": "EUR",
+        # Sin disponibilidad: no sabemos el stock en tiempo real.
+    }
+    if enlace:
+        oferta["url"] = enlace
+    datos_ld = {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": nombre,
+        "url": canonical,
+        "description": descripcion,
+        "offers": oferta,
+    }
+    json_ld = (
+        json.dumps(datos_ld, ensure_ascii=False)
+        .replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+    )
+
+    if enlace:
+        rel = "nofollow sponsored noopener" if afiliado else "nofollow noopener"
+        aviso = (
+            "Enlace de afiliado: si compras a través de él, bitDrop puede "
+            "recibir una comisión sin coste extra para ti. "
+            if afiliado else ""
+        ) + "Precio sujeto a cambios; comprueba el precio final en la tienda."
+        boton = (
+            f'<p style="margin-top:18px"><a class="cta" href="{esc(enlace, quote=True)}" '
+            f'rel="{rel}">Ver oferta{(" en " + esc(tienda)) if tienda else ""}</a></p>'
+            f'<p class="aviso">{esc(aviso)}</p>'
+        )
+    else:
+        boton = (
+            '<p class="aviso">Precio sujeto a cambios. Ahora mismo no tenemos '
+            "un enlace directo válido a la tienda.</p>"
+        )
+
+    minimo_html = (
+        ' <span class="badge">🔥 mínimo histórico</span>'
+        if p.get("es_minimo_historico") else ""
+    )
+    puntuacion_html = (
+        f" · <strong>Puntuación bitDrop: {int(puntuacion)}/100</strong>"
+        if puntuacion is not None else ""
+    )
+    return f"""<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(titulo)}</title>
+<meta name="description" content="{esc(descripcion, quote=True)}">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:title" content="{esc(titulo, quote=True)}">
+<meta property="og:description" content="{esc(descripcion, quote=True)}">
+<meta property="og:type" content="product">
+<meta property="og:url" content="{esc(canonical, quote=True)}">
+<meta property="og:locale" content="es_ES">
+<meta name="twitter:card" content="summary">
+<link rel="canonical" href="{esc(canonical, quote=True)}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b1220'/%3E%3Cpath d='M55 8 22 56h22l-8 36 42-52H54z' fill='%23ffb020'/%3E%3C/svg%3E">
+<style>
+:root{{color-scheme:dark;--bg:#0b1220;--card:#131c2e;--text:#eef3fb;--muted:#b8c6dc;--accent:#ffb020;--accent2:#2dd4bf;--border:#22365a}}
+*{{box-sizing:border-box}}
+body{{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#1d3a5f,transparent),var(--bg);color:var(--text)}}
+.wrap{{max-width:760px;margin:0 auto;padding:28px 18px 56px}}
+.logo{{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);font-weight:700}}
+h1{{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:12px 0}}
+.card{{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:22px;margin-top:22px}}
+.card p{{color:var(--muted);line-height:1.6;margin:6px 0}}
+.price{{font-size:34px;font-weight:800;color:var(--text)}}
+.verdict{{display:inline-block;font-weight:800;border-radius:999px;padding:5px 12px;background:#0f2e2a;color:var(--accent2)}}
+.badge{{display:inline-block;font-weight:800;border-radius:999px;padding:5px 12px;background:#3a2a00;color:var(--accent)}}
+.cta{{display:inline-block;background:var(--accent);color:#1a1200;font-weight:800;padding:14px 22px;border-radius:999px;text-decoration:none}}
+.cta.secondary{{background:transparent;color:var(--text);border:1px solid #35507a}}
+.aviso{{font-size:14px}}
+a{{color:var(--accent2)}}
+footer{{color:var(--muted);margin-top:38px;line-height:1.6;font-size:14px}}
+</style>
+<script type="application/ld+json">{json_ld}</script>
+</head>
+<body>
+<main class="wrap">
+<header>
+<div class="logo">bitDrop · Comparador</div>
+<h1>{esc(nombre)}: precio hoy y mínimo histórico</h1>
+</header>
+<section class="card" aria-label="Precio e historial">
+<p><span class="verdict">{esc(veredicto)}</span>{minimo_html}</p>
+<p><span class="price">{esc(formato_eur(actual))}</span>{(" en " + esc(tienda)) if tienda else ""}</p>
+<p>Mínimo visto: <strong>{esc(formato_eur(minimo))}</strong> · Media: {esc(formato_eur(media))} · Máximo: {esc(formato_eur(maximo))}</p>
+{_grafica_svg(p.get("historial"))}
+<p>{muestras} {"precio guardado" if muestras == 1 else "precios guardados"} en nuestro historial{puntuacion_html}.</p>
+<p>Última actualización: {esc(actualizado)} (UTC). Nuestro motor revisa precios cada hora y guarda solo los cambios, sin precios inventados.</p>
+{boton}
+</section>
+<section class="card" aria-label="Recibir chollos">
+<h2 style="margin-top:0">¿Quieres que te avisemos de chollos así?</h2>
+<p>En el canal de Telegram publicamos pocas ofertas al día, solo con descuento demostrado y foto de producto.</p>
+<p style="margin-top:14px"><a class="cta" href="{TELEGRAM}">Unirme gratis en Telegram</a>
+<a class="cta secondary" href="../comparador.html">Comparar otro precio</a></p>
+</section>
+<footer>
+<p><a href="../">bitDrop</a> · <a href="../comparador.html">Comparador ¿es buen precio?</a> · Canal de Telegram: <a href="{TELEGRAM}">@bitdrop_es</a></p>
+</footer>
+</main>
+</body>
+</html>
+"""
+
+
+def sitemap_xml(productos):
+    """Sitemap con portada, comparador y una URL por producto."""
+    fechas = [str(p.get("actualizado") or "")[:10] for p in productos]
+    ultima = max(fechas) if fechas else datetime.now(timezone.utc).date().isoformat()
+    lineas = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+        f"  <url><loc>{SITIO}</loc><lastmod>{ultima}</lastmod>"
+        "<changefreq>daily</changefreq><priority>1.0</priority></url>",
+        f"  <url><loc>{SITIO}comparador.html</loc><lastmod>{ultima}</lastmod>"
+        "<changefreq>daily</changefreq><priority>0.9</priority></url>",
+    ]
+    for p in sorted(productos, key=lambda x: x["slug"]):
+        fecha = str(p.get("actualizado") or ultima)[:10]
+        loc = html.escape(f"{SITIO}producto/{p['slug']}.html")
+        lineas.append(
+            f"  <url><loc>{loc}</loc><lastmod>{fecha}</lastmod>"
+            "<changefreq>daily</changefreq><priority>0.7</priority></url>"
+        )
+    lineas.append("</urlset>")
+    return "\n".join(lineas) + "\n"
+
+
+def construir_archivos(productos, comparador_bytes):
+    """Archivos publicables: ruta en el repo -> contenido en bytes."""
+    asignar_slugs(productos)
+    archivos = {"comparador.json": comparador_bytes}
+    for p in productos:
+        archivos[f"producto/{p['slug']}.html"] = pagina_producto(p).encode("utf-8")
+    archivos["sitemap.xml"] = sitemap_xml(productos).encode("utf-8")
+    return archivos
+
+
+def escribir_local(archivos):
+    """Copia local en ~/bitdrop-motor/datos (comparador.json ya existe)."""
+    destino = os.path.join(BASE, "datos")
+    os.makedirs(os.path.join(destino, "producto"), exist_ok=True)
+    for ruta, contenido in archivos.items():
+        if ruta == "comparador.json":
+            continue
+        completa = os.path.join(destino, ruta)
+        temporal = completa + ".tmp"
+        with open(temporal, "wb") as f:
+            f.write(contenido)
+        os.replace(temporal, completa)
+
+
 def generar_comparador(con):
     productos = []
     claves = [f[0] for f in con.execute(
@@ -262,6 +582,7 @@ def generar_comparador(con):
             "actualizado": visto,
         })
     productos.sort(key=lambda p: p["actualizado"], reverse=True)
+    asignar_slugs(productos)
     datos = {
         "generado": datetime.now(timezone.utc).isoformat(),
         "productos": productos,
@@ -273,18 +594,18 @@ def generar_comparador(con):
         f.flush()
         os.fsync(f.fileno())
     os.replace(temporal, SALIDA)
-    return len(productos)
+    return datos
 
 
-def _peticion_github(api, cabeceras, cuerpo=None):
+def _peticion_github(api, cabeceras, cuerpo=None, metodo=None):
     ultimo_error = None
     for intento in range(REINTENTOS):
         try:
             req = urllib.request.Request(
                 api,
-                data=json.dumps(cuerpo).encode("utf-8") if cuerpo else None,
+                data=json.dumps(cuerpo).encode("utf-8") if cuerpo is not None else None,
                 headers=cabeceras,
-                method="PUT" if cuerpo else "GET",
+                method=metodo or ("PUT" if cuerpo is not None else "GET"),
             )
             with urllib.request.urlopen(req, timeout=30) as r:
                 return r.read()
@@ -295,11 +616,46 @@ def _peticion_github(api, cabeceras, cuerpo=None):
     raise ultimo_error
 
 
-def publicar_comparador():
-    """Sube comparador.json al repo de la web si hay clave limitada guardada.
+def blob_sha(contenido):
+    """SHA de blob git de un contenido, para comparar sin descargar."""
+    cabecera = f"blob {len(contenido)}\0".encode("ascii")
+    return hashlib.sha1(cabecera + contenido).hexdigest()
 
-    La clave vive en ~/.config/bitdrop-motor/token (permisos 600), nunca en
-    el codigo ni en el chat. Sin clave, el motor solo guarda en local.
+
+def diff_archivos(archivos, remotos, productos_remotos=None):
+    """Que hay que subir y borrar frente al arbol remoto.
+
+    archivos: ruta -> bytes deseados. remotos: ruta -> sha de blob.
+    Si solo cambio el timestamp de comparador.json (los productos son
+    los mismos), no se publica. Las paginas de producto que ya no
+    existen se borran para no dejar huerfanas.
+    """
+    cambiados = {}
+    for ruta, contenido in archivos.items():
+        if remotos.get(ruta) == blob_sha(contenido):
+            continue
+        if ruta == "comparador.json" and productos_remotos is not None:
+            try:
+                local = json.loads(contenido.decode("utf-8"))
+            except (ValueError, UnicodeDecodeError):
+                local = {}
+            if local.get("productos") == productos_remotos:
+                continue
+        cambiados[ruta] = contenido
+    borrados = sorted(
+        ruta for ruta in remotos
+        if ruta.startswith("producto/") and ruta.endswith(".html")
+        and ruta not in archivos
+    )
+    return cambiados, borrados
+
+
+def publicar_archivos(archivos):
+    """Publica los archivos cambiados en UN commit (Git Data API).
+
+    La clave vive en ~/.config/bitdrop-motor/token (permisos 600), nunca
+    en el codigo ni en los logs. Sin clave, el motor solo guarda en
+    local. Si nada cambio, no se crea ningun commit.
     """
     ruta_token = os.path.expanduser("~/.config/bitdrop-motor/token")
     if not os.path.exists(ruta_token):
@@ -308,37 +664,66 @@ def publicar_comparador():
         token = f.read().strip()
     if not token:
         return "clave vacia: solo local"
-    with open(SALIDA, "rb") as f:
-        contenido = f.read()
-    api = "https://api.github.com/repos/tarasnk3/bitdrop-web/contents/comparador.json"
     cabeceras = {
         "Authorization": f"Bearer {token}",
         "Accept": "application/vnd.github+json",
         "User-Agent": "bitDrop-motor/1.0",
+        "Content-Type": "application/json",
     }
-    sha = None
-    try:
-        actual = json.loads(
-            _peticion_github(api + "?ref=main", cabeceras).decode("utf-8")
-        )
-        sha = actual.get("sha")
-        remoto = json.loads(base64.b64decode(actual.get("content", "")).decode("utf-8"))
-        local = json.loads(contenido.decode("utf-8"))
-        if remoto.get("productos") == local.get("productos"):
-            return "comparador sin cambios"
-    except Exception as e:
-        log(f"no se pudo leer el comparador remoto: {e}")
-    cuerpo = {
-        "message": "Actualizar comparador desde la Raspberry Pi",
-        "content": base64.b64encode(contenido).decode("ascii"),
-        "branch": "main",
+    api = f"https://api.github.com/repos/{REPO}"
+
+    def pedir(ruta, cuerpo=None, metodo=None):
+        respuesta = _peticion_github(api + ruta, cabeceras, cuerpo, metodo)
+        return json.loads(respuesta.decode("utf-8")) if respuesta else {}
+
+    ref = pedir("/git/ref/heads/main")
+    head = ref["object"]["sha"]
+    commit = pedir(f"/git/commits/{head}")
+    arbol = pedir(f"/git/trees/{commit['tree']['sha']}?recursive=1")
+    if arbol.get("truncated"):
+        raise RuntimeError("arbol remoto truncado; no se publica a ciegas")
+    remotos = {
+        e["path"]: e["sha"] for e in arbol.get("tree", []) if e.get("type") == "blob"
     }
-    if sha:
-        cuerpo["sha"] = sha
-    _peticion_github(
-        api, {**cabeceras, "Content-Type": "application/json"}, cuerpo
+    productos_remotos = None
+    if "comparador.json" in remotos:
+        try:
+            blob = pedir(f"/git/blobs/{remotos['comparador.json']}")
+            remoto = json.loads(
+                base64.b64decode(blob.get("content", "")).decode("utf-8")
+            )
+            productos_remotos = remoto.get("productos")
+        except Exception as e:
+            log(f"no se pudo leer el comparador remoto: {e}")
+    cambiados, borrados = diff_archivos(archivos, remotos, productos_remotos)
+    if not cambiados and not borrados:
+        return "sin cambios: nada que publicar"
+    entradas = []
+    for ruta in sorted(cambiados):
+        blob = pedir("/git/blobs", {
+            "content": base64.b64encode(cambiados[ruta]).decode("ascii"),
+            "encoding": "base64",
+        }, "POST")
+        entradas.append({
+            "path": ruta, "mode": "100644", "type": "blob", "sha": blob["sha"],
+        })
+    for ruta in borrados:
+        entradas.append({
+            "path": ruta, "mode": "100644", "type": "blob", "sha": None,
+        })
+    nuevo_arbol = pedir("/git/trees", {
+        "base_tree": commit["tree"]["sha"], "tree": entradas,
+    }, "POST")
+    nuevo_commit = pedir("/git/commits", {
+        "message": "Actualizar comparador y paginas de producto desde la Raspberry Pi",
+        "tree": nuevo_arbol["sha"],
+        "parents": [head],
+    }, "POST")
+    pedir("/git/refs/heads/main", {"sha": nuevo_commit["sha"]}, "PATCH")
+    return (
+        f"publicado en un commit: {len(cambiados)} archivos"
+        + (f", {len(borrados)} borrados" if borrados else "")
     )
-    return "comparador publicado"
 
 
 def main():
@@ -355,13 +740,24 @@ def main():
         except Exception as e:
             log(f"{nombre} no disponible: {e}")
     nuevos = guardar(con, ofertas)
-    total = generar_comparador(con)
+    datos = generar_comparador(con)
     copia_semanal(con)
     con.close()
+    total = len(datos["productos"])
     try:
-        estado = publicar_comparador()
+        with open(SALIDA, "rb") as f:
+            archivos = construir_archivos(datos["productos"], f.read())
+        escribir_local(archivos)
     except Exception as e:
-        estado = f"error al publicar: {e}"
+        log(f"error generando paginas de producto: {e}")
+        archivos = None
+    if archivos is None:
+        estado = "sin publicar (fallo local)"
+    else:
+        try:
+            estado = publicar_archivos(archivos)
+        except Exception as e:
+            estado = f"error al publicar: {e}"
     log(f"OK ofertas={len(ofertas)} precios_nuevos={nuevos} productos={total} {estado}")
 
 

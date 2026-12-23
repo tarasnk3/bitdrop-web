@@ -135,6 +135,27 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const urlSegura=u=>/^https?:\/\//i.test(u||'')?esc(u):'https://t.me/bitdrop_es';
 let catalogo=[];
 const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+/* Slug identico al de motor.py: clave sin acentos ni puntuacion, guiones,
+   maximo 80 caracteres y hash FNV-1a si dos productos colisionan. */
+const claveProducto=s=>norm(s).replace(/[^a-z0-9]+/g,' ').trim();
+const slugBase=c=>(c.replace(/ /g,'-').replace(/^-+|-+$/g,'').slice(0,80).replace(/-+$/,'')||'producto');
+function fnv1a(texto){let h=0x811c9dc5;for(const b of new TextEncoder().encode(texto)){h^=b;h=Math.imul(h,0x01000193)>>>0;}return h.toString(16).padStart(8,'0');}
+function asignarSlugs(lista){
+  const grupos=new Map();
+  for(const p of lista){p._clave=claveProducto(p.producto);const b=slugBase(p._clave);if(!grupos.has(b))grupos.set(b,[]);grupos.get(b).push(p);}
+  for(const [base,grupo] of grupos){
+    if(grupo.length===1)grupo[0]._slug=base;
+    else for(const p of grupo)p._slug=base+'-'+fnv1a(p._clave);
+  }
+  const vistos=new Map();
+  const cmp=(x,y)=>x<y?-1:(x>y?1:0);
+  const orden=[...lista].sort((a,b)=>cmp(a._clave,b._clave)||cmp(String(a.url||''),String(b.url||''))||cmp(String(a.producto||''),String(b.producto||'')));
+  for(const p of orden){
+    if(vistos.has(p._slug)){const n=vistos.get(p._slug)+1;vistos.set(p._slug,n);p._slug=p._slug+'-'+n;}
+    else vistos.set(p._slug,1);
+  }
+  for(const p of lista)delete p._clave;
+}
 const ahorro=p=>p.media>0?Math.round((1-p.precio_actual/p.media)*100):0;
 function asinDe(texto){const m=texto.match(/\/dp\/([A-Z0-9]{10})/i)||texto.match(/\/gp\/product\/([A-Z0-9]{10})/i);return m?m[1].toUpperCase():null;}
 function claseVeredicto(v){return v.startsWith('espera')?' wait':(v.startsWith('pocos')?' few':'');}
@@ -149,12 +170,13 @@ function tarjeta(p){
   const a=ahorro(p);
   return `<article class="card">
   <p><span class="verdict${claseVeredicto(p.veredicto)}">${esc(p.veredicto)}</span>${p.es_minimo_historico?' <span class="verdict" style="background:#3a2a00;color:var(--accent)">🔥 mínimo histórico</span>':''}</p>
-  <h3>${esc(p.producto)}</h3>
+  <h3><a href="producto/${esc(p.slug||p._slug)}.html">${esc(p.producto)}</a></h3>
   <p><span class="price">${eur(p.precio_actual)}</span> en ${esc(p.tienda||'tienda')}</p>
   <p>Mínimo visto: <strong>${eur(p.minimo)}</strong> · Media: ${eur(p.media)} · Máximo: ${eur(p.maximo)}</p>
   ${grafica(p)}
   <p>${p.muestras} precios guardados${a>0?` · <span class="saving">${a}% por debajo de su media</span>`:''}${p.puntuacion!=null?` · <strong>Puntuación bitDrop: ${p.puntuacion}/100</strong>`:''}</p>
-  <p style="margin-top:14px"><a class="cta" href="${urlSegura(p.url)}" rel="nofollow sponsored noopener">Ver oferta</a></p>
+  <p style="margin-top:14px"><a class="cta" href="${urlSegura(p.url)}" rel="nofollow sponsored noopener">Ver oferta</a>
+  <a class="cta secondary" href="producto/${esc(p.slug||p._slug)}.html">Precio e historial</a></p>
   <button class="copy" type="button" data-copiar="${esc(p.producto)}" aria-label="Copiar enlace compartible de ${esc(p.producto)}">Copiar enlace</button></article>`;
 }
 const TITULO_BASE=document.title;
@@ -240,6 +262,7 @@ const qInicial=new URLSearchParams(location.search).get('q');
 if(qInicial){document.getElementById('busqueda').value=qInicial;actualizarUrlYMeta(qInicial);}
 fetch('comparador.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(datos=>{
   catalogo=datos.productos||[];
+  asignarSlugs(catalogo);
   document.getElementById('stat-productos').textContent=catalogo.length;
   document.getElementById('stat-precios').textContent=catalogo.reduce((s,p)=>s+(p.muestras||0),0);
   pintarCatalogo();
