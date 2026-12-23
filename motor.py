@@ -48,6 +48,14 @@ REINTENTOS = 3
 ESPERAS = (2, 5, 10)  # segundos entre reintentos
 SITIO = "https://tarasnk3.github.io/bitdrop-web/"
 TELEGRAM = "https://t.me/bitdrop_es"
+OG_IMAGEN = SITIO + "og-image.png"
+# Guias evergreen estaticas (carpeta guia/): el motor no las genera ni las
+# borra, solo las incluye en el sitemap para que no desaparezcan.
+GUIAS = (
+    "guia/auriculares-calidad-precio.html",
+    "guia/juegos-ps5-baratos.html",
+    "guia/perifericos-gaming-oferta.html",
+)
 REPO = "tarasnk3/bitdrop-web"
 # Clave IndexNow: publica por diseno (vive en <clave>.txt en la web),
 # no es un secreto. Sirve para avisar a Bing y otros buscadores.
@@ -456,7 +464,11 @@ def pagina_producto(p):
 <meta property="og:type" content="product">
 <meta property="og:url" content="{esc(canonical, quote=True)}">
 <meta property="og:locale" content="es_ES">
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="{OG_IMAGEN}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{OG_IMAGEN}">
 <link rel="canonical" href="{esc(canonical, quote=True)}">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b1220'/%3E%3Cpath d='M55 8 22 56h22l-8 36 42-52H54z' fill='%23ffb020'/%3E%3C/svg%3E">
 <style>
@@ -521,6 +533,11 @@ def sitemap_xml(productos):
         f"  <url><loc>{SITIO}comparador.html</loc><lastmod>{ultima}</lastmod>"
         "<changefreq>daily</changefreq><priority>0.9</priority></url>",
     ]
+    for guia in GUIAS:
+        lineas.append(
+            f"  <url><loc>{SITIO}{guia}</loc><lastmod>{ultima}</lastmod>"
+            "<changefreq>weekly</changefreq><priority>0.8</priority></url>"
+        )
     for p in sorted(productos, key=lambda x: x["slug"]):
         fecha = str(p.get("actualizado") or ultima)[:10]
         loc = html.escape(f"{SITIO}producto/{p['slug']}.html")

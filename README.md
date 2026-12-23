@@ -26,3 +26,12 @@ Git Data API de GitHub; si nada cambió, no se crea ningún commit. Las
 páginas de productos que ya no existen se borran en el mismo commit. La
 clave de publicación es un token fine-grained limitado a este repositorio
 que vive solo en la Pi (`~/.config/bitdrop-motor/token`), nunca en el código.
+
+## Guías e imagen social
+
+- `og-image.png` (1200×630): imagen social enlazada con `og:image` y
+  `twitter:image` en portada, comparador, guías y páginas de producto.
+- `guia/`: guías evergreen estáticas (auriculares, juegos PS5,
+  periféricos gaming) con datos del comparador. El motor no las genera
+  ni las borra; solo las incluye en el sitemap (`GUIAS` en motor.py).
+  Conviene regenerarlas de vez en cuando con datos frescos.
