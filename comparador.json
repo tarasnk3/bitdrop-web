@@ -1,6 +1,168 @@
 {
- "generado": "2026-12-23T01:17:02.375346+00:00",
+ "generado": "2026-12-23T06:17:02.255320+00:00",
  "productos": [
+  {
+   "producto": "Amazon Echo Spot",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/amazon-echo-spot-2127831",
+   "precio_actual": 39.99,
+   "minimo": 39.99,
+   "maximo": 39.99,
+   "media": 39.99,
+   "muestras": 1,
+   "historial": [
+    39.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 06:17:02"
+  },
+  {
+   "producto": "Auriculares estéreo con cable Xbox (Series X|S, Xbox One, PC, Jack 3,5mm, Drivers 40mm, Dolby Atmos)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/auriculares-estereo-con-cable-xbox-series-xs-xbox-one-pc-jack-35mm-drivers-40mm-dolby-atmos-2127832",
+   "precio_actual": 43.9,
+   "minimo": 43.9,
+   "maximo": 43.9,
+   "media": 43.9,
+   "muestras": 1,
+   "historial": [
+    43.9
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 06:17:02"
+  },
+  {
+   "producto": "BloodBorne",
+   "tienda": "TodoConsolas",
+   "url": "https://www.chollometro.com/ofertas/bloodborne-2127856",
+   "precio_actual": 9.95,
+   "minimo": 9.95,
+   "maximo": 9.95,
+   "media": 9.95,
+   "muestras": 1,
+   "historial": [
+    9.95
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 06:17:02"
+  },
+  {
+   "producto": "Gigaset A170 – Teléfono fijo inalámbrico DECT con pantalla retroiluminada | Versión española",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/gigaset-a170-telefono-fijo-inalambrico-dect-con-pantalla-retroiluminada-version-espanola-2127846",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 06:17:02"
+  },
+  {
+   "producto": "God of Wa",
+   "tienda": "TodoConsolas",
+   "url": "https://www.chollometro.com/ofertas/god-of-wa-2127855",
+   "precio_actual": 9.95,
+   "minimo": 9.95,
+   "maximo": 9.95,
+   "media": 9.95,
+   "muestras": 1,
+   "historial": [
+    9.95
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 06:17:02"
+  },
+  {
+   "producto": "Micrófono USB JBL Quantum Stream Studio (3 cápsulas 14mm, 4 patrones, 192kHz/24-bit, Anillo RGB, Mute)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/microfono-usb-jbl-quantum-stream-studio-3-capsulas-14mm-4-patrones-192khz24-bit-anillo-rgb-mute-2127834",
+   "precio_actual": 123.31,
+   "minimo": 123.31,
+   "maximo": 123.31,
+   "media": 123.31,
+   "muestras": 1,
+   "historial": [
+    123.31
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 06:17:02"
+  },
+  {
+   "producto": "¡NGS WONDERDOCK8! Hub USB-C 8 en 1 con HDMI 4K, Ethernet y carga de 100 W",
+   "tienda": "tradeinn",
+   "url": "https://www.chollometro.com/ofertas/ngs-wonderdock8-hub-usb-c-8-en-1-con-hdmi-4k-ethernet-y-carga-de-100-w-2127849",
+   "precio_actual": 18.49,
+   "minimo": 18.49,
+   "maximo": 18.49,
+   "media": 18.49,
+   "muestras": 1,
+   "historial": [
+    18.49
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 06:17:02"
+  },
+  {
+   "producto": "Razer Cobra Ratón Gaming con Cable 58 g 8500 DPI Chroma RGB",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/razer-cobra-raton-gaming-con-cable-58-g-8500-dpi-chroma-rgb-2127827",
+   "precio_actual": 27.93,
+   "minimo": 27.93,
+   "maximo": 27.93,
+   "media": 27.93,
+   "muestras": 1,
+   "historial": [
+    27.93
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 06:17:02"
+  },
+  {
+   "producto": "Uncharted: The Nathan Drake Collection",
+   "tienda": "TodoConsolas",
+   "url": "https://www.chollometro.com/ofertas/uncharted-the-nathan-drake-collection-2127854",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 06:17:02"
+  },
   {
    "producto": "Arcade1Up - NFL Blitz Arcade Machine",
    "tienda": "Amazon",
