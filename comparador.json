@@ -1,6 +1,158 @@
 {
- "generado": "2026-12-23T10:17:02.854359+00:00",
+ "generado": "2026-12-23T11:17:02.711370+00:00",
  "productos": [
+  {
+   "producto": "Altavoces Lenovo PC Alámbricos USB-C 3W omnidireccional 0,79m negros",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/altavoces-lenovo-pc-alambricos-usb-c-3w-omnidireccional-079m-negros-2128237",
+   "precio_actual": 71.7,
+   "minimo": 71.7,
+   "maximo": 71.7,
+   "media": 71.7,
+   "muestras": 1,
+   "historial": [
+    71.7
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:17:02",
+   "slug": "altavoces-lenovo-pc-alambricos-usb-c-3w-omnidireccional-0-79m-negros"
+  },
+  {
+   "producto": "Auriculares Bose Ultra Open Earbuds inalámbricos violeta",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/auriculares-bose-ultra-open-earbuds-inalambricos-violeta-2128224",
+   "precio_actual": 226.72,
+   "minimo": 226.72,
+   "maximo": 226.72,
+   "media": 226.72,
+   "muestras": 1,
+   "historial": [
+    226.72
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:17:02",
+   "slug": "auriculares-bose-ultra-open-earbuds-inalambricos-violeta"
+  },
+  {
+   "producto": "Auriculares Gaming Inalámbricos SteelSeries Arctis Nova 7 Gen 2",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/auriculares-gaming-inalambricos-steelseries-arctis-nova-7-gen-2-2128250",
+   "precio_actual": 140.49,
+   "minimo": 140.49,
+   "maximo": 140.49,
+   "media": 140.49,
+   "muestras": 1,
+   "historial": [
+    140.49
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:17:02",
+   "slug": "auriculares-gaming-inalambricos-steelseries-arctis-nova-7-gen-2"
+  },
+  {
+   "producto": "Cool Office Auriculares Stereo Inalámbricos Bluetooth Negros",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/cool-office-auriculares-stereo-inalambricos-bluetooth-negros-2128229",
+   "precio_actual": 19.54,
+   "minimo": 19.54,
+   "maximo": 19.54,
+   "media": 19.54,
+   "muestras": 1,
+   "historial": [
+    19.54
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:17:02",
+   "slug": "cool-office-auriculares-stereo-inalambricos-bluetooth-negros"
+  },
+  {
+   "producto": "Intenso 1801125 CD en Blanco CD-R 700 MB 50 Pieza, CD-RW vírgenes (CD-R, 700 MB, 120 mm, 80 min, 1x)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/intenso-1801125-cd-en-blanco-cd-r-700-mb-50-pieza-cd-rw-virgenes-cd-r-700-mb-120-mm-80-min-1x-2128234",
+   "precio_actual": 13.04,
+   "minimo": 13.04,
+   "maximo": 13.04,
+   "media": 13.04,
+   "muestras": 1,
+   "historial": [
+    13.04
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:17:02",
+   "slug": "intenso-1801125-cd-en-blanco-cd-r-700-mb-50-pieza-cd-rw-virgenes-cd-r-700-mb-120"
+  },
+  {
+   "producto": "PS5 Tales Of Berseria Remastered",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/ps5-tales-of-berseria-remastered-2128236",
+   "precio_actual": 25.9,
+   "minimo": 25.9,
+   "maximo": 25.9,
+   "media": 25.9,
+   "muestras": 1,
+   "historial": [
+    25.9
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:17:02",
+   "slug": "ps5-tales-of-berseria-remastered"
+  },
+  {
+   "producto": "SteelSeries Arctis Nova Pro Wireless Auriculares Gaming Inalámbricos Cancelación de Ruido XBOX Blancos",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/steelseries-arctis-nova-pro-wireless-auriculares-gaming-inalambricos-cancelacion-de-ruido-xbox-blancos-2128241",
+   "precio_actual": 245.24,
+   "minimo": 245.24,
+   "maximo": 245.24,
+   "media": 245.24,
+   "muestras": 1,
+   "historial": [
+    245.24
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:17:02",
+   "slug": "steelseries-arctis-nova-pro-wireless-auriculares-gaming-inalambricos-cancelacion"
+  },
+  {
+   "producto": "WOLFANG Câmara de Vida selvagem, Celular 4G LTE alimentada por energia Solar com visualização de",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/wolfang-camara-de-vida-selvagem-celular-4g-lte-alimentada-por-energia-solar-com-visualizacao-de-2128244",
+   "precio_actual": 28.49,
+   "minimo": 28.49,
+   "maximo": 28.49,
+   "media": 28.49,
+   "muestras": 1,
+   "historial": [
+    28.49
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:17:02",
+   "slug": "wolfang-camara-de-vida-selvagem-celular-4g-lte-alimentada-por-energia-solar-com"
+  },
   {
    "producto": "Auriculares Apple con cable jack 3,5 mm micrófono blancos modelo MWU53ZM/A",
    "tienda": "PcComponentes",
