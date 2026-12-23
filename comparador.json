@@ -1,6 +1,272 @@
 {
- "generado": "2026-12-23T11:17:02.711370+00:00",
+ "generado": "2026-12-23T11:46:36.400204+00:00",
  "productos": [
+  {
+   "producto": "ASUS XG27AQ-W - 27\" Fast IPS WQHD (2560x1440) 170Hz, 1ms (GtG), HDR400, HDMI 2.0, DisplayPort 1.2, VRR G-SYNC, Adaptive-sync, Blanco",
+   "tienda": "Neobyte",
+   "url": "https://www.chollometro.com/ofertas/asus-xg27aq-w-27-fast-ips-wqhd-2560x1440-170hz-1ms-gtg-hdr400-hdmi-20-displayport-12-vrr-g-sync-adaptive-sync-blanco-2128287",
+   "precio_actual": 248.9,
+   "minimo": 248.9,
+   "maximo": 248.9,
+   "media": 248.9,
+   "muestras": 1,
+   "historial": [
+    248.9
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:46:36",
+   "slug": "asus-xg27aq-w-27-fast-ips-wqhd-2560x1440-170hz-1ms-gtg-hdr400-hdmi-2-0-displaypo"
+  },
+  {
+   "producto": "Bigben Powerbank 8000mAh para Nintendo Switch",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/bigben-powerbank-8000mah-para-nintendo-switch-2128262",
+   "precio_actual": 3.99,
+   "minimo": 3.99,
+   "maximo": 3.99,
+   "media": 3.99,
+   "muestras": 1,
+   "historial": [
+    3.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:46:36",
+   "slug": "bigben-powerbank-8000mah-para-nintendo-switch"
+  },
+  {
+   "producto": "Cougar GR 850 ATX 3.1 (PCIe 5.1) - Fuente de alimentación 850W, 80 Plus Gold, Completamente Modular, Negro",
+   "tienda": "Neobyte",
+   "url": "https://www.chollometro.com/ofertas/cougar-gr-850-atx-31-pcie-51-fuente-de-alimentacion-850w-80-plus-gold-completamente-modular-negro-2128283",
+   "precio_actual": 90.9,
+   "minimo": 90.9,
+   "maximo": 90.9,
+   "media": 90.9,
+   "muestras": 1,
+   "historial": [
+    90.9
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:46:36",
+   "slug": "cougar-gr-850-atx-3-1-pcie-5-1-fuente-de-alimentacion-850w-80-plus-gold-completa"
+  },
+  {
+   "producto": "Cougar Poseidon Vistek Pro ARGB - Refrigeración líquida 240mm, Pantalla IPS de 3.95\", Intel/AMD, Negro",
+   "tienda": "Neobyte",
+   "url": "https://www.chollometro.com/ofertas/cougar-poseidon-vistek-pro-argb-refrigeracion-liquida-240mm-pantalla-ips-de-395-intelamd-negro-2128268",
+   "precio_actual": 70.91,
+   "minimo": 70.91,
+   "maximo": 70.91,
+   "media": 70.91,
+   "muestras": 1,
+   "historial": [
+    70.91
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:46:36",
+   "slug": "cougar-poseidon-vistek-pro-argb-refrigeracion-liquida-240mm-pantalla-ips-de-3-95"
+  },
+  {
+   "producto": "John Carpenter's Toxic Commando - PS5",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/john-carpenters-toxic-commando-ps5-2128274",
+   "precio_actual": 14.9,
+   "minimo": 14.9,
+   "maximo": 14.9,
+   "media": 14.9,
+   "muestras": 1,
+   "historial": [
+    14.9
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:46:36",
+   "slug": "john-carpenter-s-toxic-commando-ps5"
+  },
+  {
+   "producto": "Marvel's Spider-Man Miles Morales PS5",
+   "tienda": "Miravia",
+   "url": "https://www.chollometro.com/ofertas/marvels-spider-man-miles-morales-ps5-2128289",
+   "precio_actual": 26.0,
+   "minimo": 26.0,
+   "maximo": 26.0,
+   "media": 26.0,
+   "muestras": 1,
+   "historial": [
+    26.0
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:46:36",
+   "slug": "marvel-s-spider-man-miles-morales-ps5"
+  },
+  {
+   "producto": "Nioh Collection - PS5",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/nioh-collection-ps5-2128269",
+   "precio_actual": 26.99,
+   "minimo": 26.99,
+   "maximo": 26.99,
+   "media": 26.99,
+   "muestras": 1,
+   "historial": [
+    26.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:46:36",
+   "slug": "nioh-collection-ps5"
+  },
+  {
+   "producto": "Octopath Traveler 0 PS5",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/octopath-traveler-0-ps5-2128282",
+   "precio_actual": 25.99,
+   "minimo": 25.99,
+   "maximo": 25.99,
+   "media": 25.99,
+   "muestras": 1,
+   "historial": [
+    25.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:46:36",
+   "slug": "octopath-traveler-0-ps5"
+  },
+  {
+   "producto": "Octopath Traveler II - PS5",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/octopath-traveler-ii-ps5-2128276",
+   "precio_actual": 22.9,
+   "minimo": 22.9,
+   "maximo": 22.9,
+   "media": 22.9,
+   "muestras": 1,
+   "historial": [
+    22.9
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:46:36",
+   "slug": "octopath-traveler-ii-ps5"
+  },
+  {
+   "producto": "Placa Base Asus Prime H610M-A-CSM D5 Socket 1700 | Micro ATX | DDR5 | 2x M.2, PCIe 4.0, HDMI 2.1, DP y VGA",
+   "tienda": "Appinformatica",
+   "url": "https://www.chollometro.com/ofertas/placa-base-asus-prime-h610m-a-csm-d5-socket-1700-micro-atx-ddr5-2x-m2-pcie-40-hdmi-21-dp-y-vga-2128272",
+   "precio_actual": 45.56,
+   "minimo": 45.56,
+   "maximo": 45.56,
+   "media": 45.56,
+   "muestras": 1,
+   "historial": [
+    45.56
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:46:36",
+   "slug": "placa-base-asus-prime-h610m-a-csm-d5-socket-1700-micro-atx-ddr5-2x-m-2-pcie-4-0"
+  },
+  {
+   "producto": "Placa Base Asus PRIME H610M-A WIFI LGA 1700 DDR5 | Chipset Intel H610 | micro ATX | x2 M.2",
+   "tienda": "Appinformatica",
+   "url": "https://www.chollometro.com/ofertas/placa-base-asus-prime-h610m-a-wifi-lga-1700-ddr5-chipset-intel-h610-micro-atx-x2-m2-2128275",
+   "precio_actual": 54.05,
+   "minimo": 54.05,
+   "maximo": 54.05,
+   "media": 54.05,
+   "muestras": 1,
+   "historial": [
+    54.05
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:46:36",
+   "slug": "placa-base-asus-prime-h610m-a-wifi-lga-1700-ddr5-chipset-intel-h610-micro-atx-x2"
+  },
+  {
+   "producto": "Placa Base ASUS PRIME H610M-E-CSM LGA 1700 DDR5 | micro ATX",
+   "tienda": "Appinformatica",
+   "url": "https://www.chollometro.com/ofertas/placa-base-asus-prime-h610m-e-csm-lga-1700-ddr5-micro-atx-2128281",
+   "precio_actual": 44.19,
+   "minimo": 44.19,
+   "maximo": 44.19,
+   "media": 44.19,
+   "muestras": 1,
+   "historial": [
+    44.19
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:46:36",
+   "slug": "placa-base-asus-prime-h610m-e-csm-lga-1700-ddr5-micro-atx"
+  },
+  {
+   "producto": "Star Wars Outlaws - Edición limitada (exclusiva de Amazon) - [PlayStation 5]",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/star-wars-outlaws-edicion-limitada-exclusiva-de-amazon-playstation-5-2128290",
+   "precio_actual": 32.99,
+   "minimo": 32.99,
+   "maximo": 32.99,
+   "media": 32.99,
+   "muestras": 1,
+   "historial": [
+    32.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:46:36",
+   "slug": "star-wars-outlaws-edicion-limitada-exclusiva-de-amazon-playstation-5"
+  },
+  {
+   "producto": "Yakuza Kiwami 3 & Dark Ties Nintendo Switch 2",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/yakuza-kiwami-3-dark-ties-nintendo-switch-2-2128278",
+   "precio_actual": 29.9,
+   "minimo": 29.9,
+   "maximo": 29.9,
+   "media": 29.9,
+   "muestras": 1,
+   "historial": [
+    29.9
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 11:46:36",
+   "slug": "yakuza-kiwami-3-dark-ties-nintendo-switch-2"
+  },
   {
    "producto": "Altavoces Lenovo PC Alámbricos USB-C 3W omnidireccional 0,79m negros",
    "tienda": "PcComponentes",
