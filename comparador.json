@@ -1,6 +1,61 @@
 {
- "generado": "2026-12-23T08:17:02.665933+00:00",
+ "generado": "2026-12-23T09:17:02.619662+00:00",
  "productos": [
+  {
+   "producto": "HP LaserJet Pro M4002DW Impresora Láser WiFI",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/hp-laserjet-pro-m4002dw-impresora-laser-wifi-2128042",
+   "precio_actual": 174.48,
+   "minimo": 174.48,
+   "maximo": 174.48,
+   "media": 174.48,
+   "muestras": 1,
+   "historial": [
+    174.48
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 09:17:02"
+  },
+  {
+   "producto": "Kusan City of Wolves PS5 (SP)",
+   "tienda": "TodoConsolas",
+   "url": "https://www.chollometro.com/ofertas/kusan-city-of-wolves-ps5-sp-2128039",
+   "precio_actual": 14.95,
+   "minimo": 14.95,
+   "maximo": 29.95,
+   "media": 22.45,
+   "muestras": 2,
+   "historial": [
+    29.95,
+    14.95
+   ],
+   "puntuacion": 100,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 33.4,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 09:17:02"
+  },
+  {
+   "producto": "Monitor gaming Samsung Odyssey G3 G30D 24\" Full HD 180Hz 1ms FreeSync (LS24DG300EUXEN)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/monitor-gaming-samsung-odyssey-g3-g30d-24-full-hd-180hz-1ms-freesync-ls24dg300euxen-2128046",
+   "precio_actual": 89.0,
+   "minimo": 89.0,
+   "maximo": 89.0,
+   "media": 89.0,
+   "muestras": 1,
+   "historial": [
+    89.0
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 09:17:02"
+  },
   {
    "producto": "Adviento Sony 3 juegos ps5 por 109.99 ( Ghost Of Yotei Complete Edition /lobezno marvel/spiderman /god of war ragnarok)",
    "tienda": "Game",
