@@ -1,6 +1,139 @@
 {
- "generado": "2026-12-23T21:17:02.609611+00:00",
+ "generado": "2026-12-23T22:17:02.254052+00:00",
  "productos": [
+  {
+   "producto": "Apple Watch Ultra 3 (2025), GPS+CEL, 49 mm, Caja de Titanio Negro, Correa Ocean Band Negro, Calidad del",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/apple-watch-ultra-3-2025-gpscel-49-mm-caja-de-titanio-negro-correa-ocean-band-negro-calidad-del-sueno-via-satelite-42h-autonomia-2128979",
+   "precio_actual": 699.0,
+   "minimo": 699.0,
+   "maximo": 699.0,
+   "media": 699.0,
+   "muestras": 1,
+   "historial": [
+    699.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 22:17:02",
+   "slug": "apple-watch-ultra-3-2025-gps-cel-49-mm-caja-de-titanio-negro-correa-ocean-band-n"
+  },
+  {
+   "producto": "Apple Watch Ultra 3 GPS + Cellular 49mm Negro Correa Loop Alpine NFC 72h Titanio 10ATM",
+   "tienda": "PowerPlanetOnline",
+   "url": "https://www.chollometro.com/ofertas/apple-watch-ultra-3-gps-cellular-49mm-negro-correa-loop-alpine-nfc-72h-titanio-10atm-2128993",
+   "precio_actual": 609.0,
+   "minimo": 609.0,
+   "maximo": 609.0,
+   "media": 609.0,
+   "muestras": 1,
+   "historial": [
+    609.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 22:17:02",
+   "slug": "apple-watch-ultra-3-gps-cellular-49mm-negro-correa-loop-alpine-nfc-72h-titanio-1"
+  },
+  {
+   "producto": "Beats 360",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/beats-360-2128972",
+   "precio_actual": 213.9,
+   "minimo": 213.9,
+   "maximo": 213.9,
+   "media": 213.9,
+   "muestras": 1,
+   "historial": [
+    213.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 22:17:02",
+   "slug": "beats-360"
+  },
+  {
+   "producto": "Edifier R1280TS Altavoces con Salida Subwoofer",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/edifier-r1280ts-altavoces-con-salida-subwoofer-2128994",
+   "precio_actual": 73.9,
+   "minimo": 73.9,
+   "maximo": 73.9,
+   "media": 73.9,
+   "muestras": 1,
+   "historial": [
+    73.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 22:17:02",
+   "slug": "edifier-r1280ts-altavoces-con-salida-subwoofer"
+  },
+  {
+   "producto": "INIU Laptop Power Bank, Pequeño 20000mAh 65W Carga Rapida Batteria Externa",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/iniu-laptop-power-bank-pequeno-20000mah-65w-carga-rapida-batteria-externa-2128960",
+   "precio_actual": 44.99,
+   "minimo": 44.99,
+   "maximo": 44.99,
+   "media": 44.99,
+   "muestras": 1,
+   "historial": [
+    44.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 22:17:02",
+   "slug": "iniu-laptop-power-bank-pequeno-20000mah-65w-carga-rapida-batteria-externa"
+  },
+  {
+   "producto": "Lost Soul Aside PS5 (RPG de acción / Hack & Slash, Mejorado para PS5 Pro, 4K, DualSense, Audio 3D, 1J)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/lost-soul-aside-ps5-rpg-de-accion-hack-slash-mejorado-para-ps5-pro-4k-dualsense-audio-3d-1j-2128990",
+   "precio_actual": 19.9,
+   "minimo": 19.9,
+   "maximo": 19.9,
+   "media": 19.9,
+   "muestras": 1,
+   "historial": [
+    19.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 22:17:02",
+   "slug": "lost-soul-aside-ps5-rpg-de-accion-hack-slash-mejorado-para-ps5-pro-4k-dualsense"
+  },
+  {
+   "producto": "Robosen Mini Robot Toy Story Kit Alien",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/robosen-mini-robot-toy-story-kit-alien-2128965",
+   "precio_actual": 64.99,
+   "minimo": 64.99,
+   "maximo": 64.99,
+   "media": 64.99,
+   "muestras": 1,
+   "historial": [
+    64.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 22:17:02",
+   "slug": "robosen-mini-robot-toy-story-kit-alien"
+  },
   {
    "producto": "Altavoz Red bull RACING SPEED RB-SK440",
    "tienda": "Euronics",
