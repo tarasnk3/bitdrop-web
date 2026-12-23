@@ -12,7 +12,8 @@ Cada ejecucion:
    veredicto por producto, una pagina HTML fija por producto
    (producto/<slug>.html, para que Google indexe cada producto) y
    sitemap.xml; publica en la web solo los archivos cambiados, en un
-   unico commit, si hay clave limitada.
+   unico commit, si hay clave limitada, y avisa a IndexNow (Bing y
+   otros buscadores) de las URLs publicas cambiadas.
 4. Una vez por semana deja una copia de seguridad de la base de datos
    (se conservan las 4 ultimas).
 
@@ -48,6 +49,11 @@ ESPERAS = (2, 5, 10)  # segundos entre reintentos
 SITIO = "https://tarasnk3.github.io/bitdrop-web/"
 TELEGRAM = "https://t.me/bitdrop_es"
 REPO = "tarasnk3/bitdrop-web"
+# Clave IndexNow: publica por diseno (vive en <clave>.txt en la web),
+# no es un secreto. Sirve para avisar a Bing y otros buscadores.
+INDEXNOW_CLAVE = "b88a2dab249c7624838e770edd089d62"
+INDEXNOW_HOST = "tarasnk3.github.io"
+INDEXNOW_API = "https://api.indexnow.org/indexnow"
 
 
 def log(mensaje):
@@ -650,6 +656,58 @@ def diff_archivos(archivos, remotos, productos_remotos=None):
     return cambiados, borrados
 
 
+def urls_indexnow(cambiados):
+    """URLs publicas a avisar a IndexNow segun los archivos cambiados.
+
+    Paginas de producto nuevas/modificadas tal cual; si cambio
+    comparador.json se avisa la pagina del comparador, y si cambio
+    index.html, la portada. sitemap.xml no se avisa (no es contenido).
+    """
+    urls = []
+    for ruta in sorted(cambiados):
+        if ruta.startswith("producto/") and ruta.endswith(".html"):
+            urls.append(SITIO + ruta)
+        elif ruta == "comparador.json":
+            urls.append(SITIO + "comparador.html")
+        elif ruta == "index.html":
+            urls.append(SITIO)
+    return urls[:10000]  # limite de IndexNow por peticion
+
+
+def _post_indexnow(cuerpo):
+    """POST a la API de IndexNow; devuelve el codigo HTTP."""
+    req = urllib.request.Request(
+        INDEXNOW_API,
+        data=json.dumps(cuerpo).encode("utf-8"),
+        headers={
+            "Content-Type": "application/json; charset=utf-8",
+            "User-Agent": "bitDrop-motor/1.0",
+        },
+        method="POST",
+    )
+    with urllib.request.urlopen(req, timeout=30) as r:
+        return r.status
+
+
+def avisar_indexnow(cambiados):
+    """Avisa a IndexNow de las URLs cambiadas; nunca rompe la ejecucion."""
+    urls = urls_indexnow(cambiados)
+    if not urls:
+        return "IndexNow: sin URLs que avisar"
+    cuerpo = {
+        "host": INDEXNOW_HOST,
+        "key": INDEXNOW_CLAVE,
+        "keyLocation": f"{SITIO}{INDEXNOW_CLAVE}.txt",
+        "urlList": urls,
+    }
+    try:
+        estado = _post_indexnow(cuerpo)
+    except Exception as e:
+        log(f"IndexNow no avisado: {e}")
+        return "IndexNow: fallo al avisar (ver log)"
+    return f"IndexNow: {len(urls)} URLs avisadas (HTTP {estado})"
+
+
 def publicar_archivos(archivos):
     """Publica los archivos cambiados en UN commit (Git Data API).
 
@@ -720,9 +778,12 @@ def publicar_archivos(archivos):
         "parents": [head],
     }, "POST")
     pedir("/git/refs/heads/main", {"sha": nuevo_commit["sha"]}, "PATCH")
+    # Solo tras publicar de verdad se avisa a los buscadores.
+    aviso = avisar_indexnow(cambiados)
     return (
         f"publicado en un commit: {len(cambiados)} archivos"
         + (f", {len(borrados)} borrados" if borrados else "")
+        + f"; {aviso}"
     )
 
 
