@@ -1,6 +1,158 @@
 {
- "generado": "2026-12-23T19:17:02.365377+00:00",
+ "generado": "2026-12-23T20:17:01.947881+00:00",
  "productos": [
+  {
+   "producto": "Auriculares gaming Marvo Akari 40",
+   "tienda": "tradeinn",
+   "url": "https://www.chollometro.com/ofertas/auriculares-gaming-marvo-akari-40-2128876",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 20:17:01",
+   "slug": "auriculares-gaming-marvo-akari-40"
+  },
+  {
+   "producto": "HONOR 20 - Smartphone, 6 GB de RAM, 128 Gb+ Honor Band 4 + Honor Sport Bluetooth Earphones",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/honor-20-smartphone-android-9-6-gb-de-ram-128-gb-honor-band-4-honor-sport-bluetooth-earphones-2128835",
+   "precio_actual": 215.22,
+   "minimo": 215.22,
+   "maximo": 215.22,
+   "media": 215.22,
+   "muestras": 1,
+   "historial": [
+    215.22
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 20:17:01",
+   "slug": "honor-20-smartphone-6-gb-de-ram-128-gb-honor-band-4-honor-sport-bluetooth-earpho"
+  },
+  {
+   "producto": "JBL Essential 2 charge - Outlet Carrefour Móstoles (Madrid)",
+   "tienda": "Carrefour",
+   "url": "https://www.chollometro.com/ofertas/jbl-essential-2-charge-2128862",
+   "precio_actual": 53.4,
+   "minimo": 53.4,
+   "maximo": 53.4,
+   "media": 53.4,
+   "muestras": 1,
+   "historial": [
+    53.4
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 20:17:01",
+   "slug": "jbl-essential-2-charge-outlet-carrefour-mostoles-madrid"
+  },
+  {
+   "producto": "Monitor gaming HyperX OMEN 24 G3 de 23,8 pulgadas, FHD, 240 Hz, 1 ms GtG”",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/monitor-gaming-hyperx-omen-24-g3-de-238-pulgadas-fhd-240-hz-1-ms-gtg-2128868",
+   "precio_actual": 119.0,
+   "minimo": 119.0,
+   "maximo": 119.0,
+   "media": 119.0,
+   "muestras": 1,
+   "historial": [
+    119.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 20:17:01",
+   "slug": "monitor-gaming-hyperx-omen-24-g3-de-23-8-pulgadas-fhd-240-hz-1-ms-gtg"
+  },
+  {
+   "producto": "Nintendo Switch Sesame Street: Amigos y Risas",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/nintendo-switch-sesame-street-amigos-y-risas-2128840",
+   "precio_actual": 14.7,
+   "minimo": 14.7,
+   "maximo": 14.7,
+   "media": 14.7,
+   "muestras": 1,
+   "historial": [
+    14.7
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 20:17:01",
+   "slug": "nintendo-switch-sesame-street-amigos-y-risas"
+  },
+  {
+   "producto": "Pure Classic Aura Altavoz Bluetooth portátil 40W con batería 10000mAh, función Powerbank, Luces ambientales",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/pure-classic-aura-altavoz-bluetooth-portatil-40w-con-bateria-10000mah-funcion-powerbank-luces-ambientales-30h-autonomia-usb-c-2128872",
+   "precio_actual": 69.99,
+   "minimo": 69.99,
+   "maximo": 69.99,
+   "media": 69.99,
+   "muestras": 1,
+   "historial": [
+    69.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 20:17:01",
+   "slug": "pure-classic-aura-altavoz-bluetooth-portatil-40w-con-bateria-10000mah-funcion-po"
+  },
+  {
+   "producto": "Sony BRAVIA 6 OLED Google-TV, 65 Pulgadas",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/sony-bravia-6-oled-google-tv-65-pulgadas-2128880",
+   "precio_actual": 1161.55,
+   "minimo": 1161.55,
+   "maximo": 1161.55,
+   "media": 1161.55,
+   "muestras": 1,
+   "historial": [
+    1161.55
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 20:17:01",
+   "slug": "sony-bravia-6-oled-google-tv-65-pulgadas"
+  },
+  {
+   "producto": "XIAOMI Smart Band 11 Active, monitorización fitness, Negro, Blanco o Rosa",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/xiaomi-smart-band-11-active-monitorizacion-fitness-negro-blanco-o-rosa-2128850",
+   "precio_actual": 24.99,
+   "minimo": 24.99,
+   "maximo": 24.99,
+   "media": 24.99,
+   "muestras": 1,
+   "historial": [
+    24.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 20:17:01",
+   "slug": "xiaomi-smart-band-11-active-monitorizacion-fitness-negro-blanco-o-rosa"
+  },
   {
    "producto": "ASUS ROG STRIX Z890-F GAMING WIFI",
    "tienda": "Amazon",
