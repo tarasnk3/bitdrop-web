@@ -1,6 +1,96 @@
 {
- "generado": "2026-12-23T00:17:02.587491+00:00",
+ "generado": "2026-12-23T01:17:02.375346+00:00",
  "productos": [
+  {
+   "producto": "Arcade1Up - NFL Blitz Arcade Machine",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/arcade1up-nfl-blitz-arcade-machine-2127774",
+   "precio_actual": 488.79,
+   "minimo": 488.79,
+   "maximo": 488.79,
+   "media": 488.79,
+   "muestras": 1,
+   "historial": [
+    488.79
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 01:17:02"
+  },
+  {
+   "producto": "Goobay RJ-45 CAT7 3m - Cable de red",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/goobay-rj-45-cat7-3m-cable-de-red-2127767",
+   "precio_actual": 7.14,
+   "minimo": 7.14,
+   "maximo": 7.14,
+   "media": 7.14,
+   "muestras": 1,
+   "historial": [
+    7.14
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 01:17:02"
+  },
+  {
+   "producto": "Playstation Bloodborne Hits - Versión 13",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/playstation-bloodborne-hits-version-13-2127782",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 01:17:02"
+  },
+  {
+   "producto": "Playstation Uncharted Collection Hits - Versión 17",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/playstation-uncharted-collection-hits-version-17-2127781",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 01:17:02"
+  },
+  {
+   "producto": "The Last Of Us HIts Ps4",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/the-last-of-us-hits-ps4-2127780",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 01:17:02"
+  },
   {
    "producto": "Auriculares de botón JVC HA-A9T-A-E True Wireless con micrófono - Azul / Negro",
    "tienda": "El Corte Inglés",
