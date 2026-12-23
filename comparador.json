@@ -1,6 +1,63 @@
 {
- "generado": "2026-12-23T18:17:02.713143+00:00",
+ "generado": "2026-12-23T19:17:02.365377+00:00",
  "productos": [
+  {
+   "producto": "ASUS ROG STRIX Z890-F GAMING WIFI",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/asus-rog-strix-z890-f-gaming-wifi-2128791",
+   "precio_actual": 255.99,
+   "minimo": 255.99,
+   "maximo": 255.99,
+   "media": 255.99,
+   "muestras": 1,
+   "historial": [
+    255.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 19:17:02",
+   "slug": "asus-rog-strix-z890-f-gaming-wifi"
+  },
+  {
+   "producto": "Baldurs Gate 3 Steam Gift o Key (mirad descripcion)",
+   "tienda": "Gamivo",
+   "url": "https://www.chollometro.com/ofertas/baldurs-gate-3-steam-gift-o-key-mirad-descripcion-2128787",
+   "precio_actual": 15.46,
+   "minimo": 15.46,
+   "maximo": 15.46,
+   "media": 15.46,
+   "muestras": 1,
+   "historial": [
+    15.46
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 19:17:02",
+   "slug": "baldurs-gate-3-steam-gift-o-key-mirad-descripcion"
+  },
+  {
+   "producto": "Cyberpunk 2077: Ultimate Edition - Switch 2",
+   "tienda": "Xtralife",
+   "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-switch-2-2128785",
+   "precio_actual": 39.95,
+   "minimo": 39.95,
+   "maximo": 39.95,
+   "media": 39.95,
+   "muestras": 1,
+   "historial": [
+    39.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 19:17:02",
+   "slug": "cyberpunk-2077-ultimate-edition-switch-2"
+  },
   {
    "producto": "Apple Watch Series 11 GPS 42mm Aluminio Negro Azabache con Correa Deportiva S/M",
    "tienda": "PowerPlanetOnline",
