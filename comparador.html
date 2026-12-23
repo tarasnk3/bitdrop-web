@@ -64,6 +64,7 @@ footer{color:var(--muted);margin-top:42px;line-height:1.6;font-size:14px}
 .faq p{color:var(--muted);line-height:1.6}
 a{color:var(--accent2)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.menu{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 22px;font-size:15px;font-weight:700}.menu a{color:var(--muted);text-decoration:none;padding:7px 12px;border:1px solid var(--border);border-radius:999px}.menu a:hover{color:var(--text);border-color:#35507a}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Comparador bitDrop ¿Es buen precio?","url":"https://tarasnk3.github.io/bitdrop-web/comparador.html","inLanguage":"es-ES","applicationCategory":"ShoppingApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"isPartOf":{"@type":"WebSite","name":"bitDrop | Chollos Tech","url":"https://tarasnk3.github.io/bitdrop-web/"}}
@@ -81,6 +82,7 @@ a{color:var(--accent2)}
 <body>
 <a class="skip" href="#buscador">Saltar al buscador</a>
 <main class="wrap">
+<nav class="menu" aria-label="Secciones de bitDrop"><a href="./">Inicio</a><a href="comparador.html">Comparador</a><a href="index.html#guias">Guías</a><a href="alertas.html">Sigue los precios</a><a href="https://t.me/bitdrop_es">Telegram</a></nav>
 <header>
 <div class="logo">bitDrop · Comparador</div>
 <h1>¿Es buen precio?</h1>
@@ -135,7 +137,7 @@ a{color:var(--accent2)}
 <a href="guia/auriculares-calidad-precio.html">auriculares calidad-precio</a> ·
 <a href="guia/juegos-ps5-baratos.html">juegos de PS5 baratos</a> ·
 <a href="guia/perifericos-gaming-oferta.html">periféricos gaming en oferta</a></p>
-<p><a href="./">Volver a bitDrop</a> · Canal de Telegram: <a href="https://t.me/bitdrop_es">@bitdrop_es</a> · Bluesky: <a href="https://bsky.app/profile/bitdrop.bsky.social">@bitdrop.bsky.social</a> · <a href="alertas.html">Alertas de precio</a> · <a href="feed.xml">Feed RSS</a></p>
+<p><a href="./">Volver a bitDrop</a> · Canal de Telegram: <a href="https://t.me/bitdrop_es">@bitdrop_es</a> · Bluesky: <a href="https://bsky.app/profile/bitdrop.bsky.social">@bitdrop.bsky.social</a> · <a href="alertas.html">Sigue los precios</a> · <a href="feed.xml">Feed RSS</a></p>
 </footer>
 </main>
 <script>
@@ -183,7 +185,7 @@ function tarjeta(p){
   <p><span class="price">${eur(p.precio_actual)}</span> en ${esc(p.tienda||'tienda')}</p>
   <p>Mínimo visto: <strong>${eur(p.minimo)}</strong> · Media: ${eur(p.media)} · Máximo: ${eur(p.maximo)}</p>
   ${grafica(p)}
-  <p>${p.muestras} precios guardados${a>0?` · <span class="saving">${a}% por debajo de su media</span>`:''}${p.puntuacion!=null?` · <strong>Puntuación bitDrop: ${p.puntuacion}/100</strong>`:''}</p>
+  <p>${p.muestras} precios guardados${a>0?` · <span class="saving">${a}% por debajo de su media</span>`:''}${p.puntuacion!=null?` · <strong>Puntuación bitDrop: ${p.puntuacion}/100</strong>`:' · <strong>Puntuación bitDrop: sin datos aún</strong>'}</p>
   <p style="margin-top:14px"><a class="cta" href="${urlSegura(p.url)}" rel="nofollow sponsored noopener">Ver oferta</a>
   <a class="cta secondary" href="producto/${esc(p.slug||p._slug)}.html">Precio e historial</a></p>
   <button class="copy" type="button" data-copiar="${esc(p.producto)}" aria-label="Copiar enlace compartible de ${esc(p.producto)}">Copiar enlace</button></article>`;
@@ -254,7 +256,7 @@ function pintarCatalogo(){
   const soloMinimos=document.getElementById('solo-minimos').checked;
   const lista=catalogo.filter(p=>!soloMinimos||p.es_minimo_historico).sort((a,b)=>
     orden==='precio'?a.precio_actual-b.precio_actual:
-    orden==='puntuacion'?(b.puntuacion||0)-(a.puntuacion||0):
+    orden==='puntuacion'?((b.puntuacion??-1)-(a.puntuacion??-1)):
     orden==='reciente'?String(b.actualizado).localeCompare(String(a.actualizado)):
     ahorro(b)-ahorro(a));
   box.innerHTML=lista.length?lista.map(tarjeta).join(''):'<p>Ahora mismo ningún producto está en su mínimo histórico. Vuelve pronto: el motor revisa precios cada hora.</p>';

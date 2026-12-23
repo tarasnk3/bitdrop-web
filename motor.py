@@ -50,14 +50,14 @@ ESPERAS = (2, 5, 10)  # segundos entre reintentos
 SITIO = "https://tarasnk3.github.io/bitdrop-web/"
 TELEGRAM = "https://t.me/bitdrop_es"
 OG_IMAGEN = SITIO + "og-image.png"
-# Guias evergreen estaticas (carpeta guia/): el motor no las genera ni las
-# borra, solo las incluye en el sitemap para que no desaparezcan.
+# Guias evergreen (carpeta guia/): el motor las regenera desde los datos
+# actuales y las publica en el mismo commit cuando cambian.
 GUIAS = (
     "guia/auriculares-calidad-precio.html",
     "guia/juegos-ps5-baratos.html",
     "guia/perifericos-gaming-oferta.html",
 )
-# Paginas fijas que el motor no genera ni borra, solo lista en el sitemap.
+# Paginas fijas que el motor lista en el sitemap (alertas.html es estatica).
 PAGINAS_FIJAS = GUIAS + ("alertas.html",)
 REPO = "tarasnk3/bitdrop-web"
 # Clave IndexNow: publica por diseno (vive en <clave>.txt en la web),
@@ -131,15 +131,139 @@ def titulo_visible(titulo):
     return re.sub(r"\s+", " ", titulo or "").strip()
 
 
-def clave_producto(titulo):
-    """Clave de agrupacion: sin acentos, minusculas y sin puntuacion.
+def _sin_acentos(texto):
+    texto = unicodedata.normalize("NFD", (texto or "").lower())
+    return "".join(c for c in texto if not unicodedata.combining(c))
+
+
+def clave_titulo(titulo):
+    """Clave por titulo: sin acentos, minusculas y sin puntuacion.
 
     Asi «Auriculares Sony» y «auriculares  sony» son el mismo producto,
     pero se conserva el titulo visible mas reciente para mostrarlo.
+    Tambien es la base del slug (estable y legible, nunca el ASIN).
     """
-    texto = unicodedata.normalize("NFD", titulo_visible(titulo).lower())
-    texto = "".join(c for c in texto if not unicodedata.combining(c))
-    return re.sub(r"[^a-z0-9]+", " ", texto).strip()
+    return re.sub(r"[^a-z0-9]+", " ", _sin_acentos(titulo_visible(titulo))).strip()
+
+
+def id_externo(url):
+    """Identificador estable de tienda desde la URL, si lo hay.
+
+    Amazon: ASIN en /dp/XXXXXXXXXX o /gp/product/XXXXXXXXXX.
+    PcComponentes: el slug final de la URL de producto (sin query),
+    que es estable aunque el titulo cambie de redaccion.
+    Devuelve None si la URL no trae identificador fiable (p. ej.
+    enlaces de Chollometro, que no identifican el producto).
+    """
+    url = (url or "").strip()
+    if not url:
+        return None
+    partes = urllib.parse.urlsplit(url)
+    host = partes.netloc.lower()
+    if "amazon." in host:
+        m = re.search(r"/(?:dp|gp/product)/([A-Z0-9]{10})(?:[/?]|$)",
+                      partes.path, re.IGNORECASE)
+        if m:
+            return "asin:" + m.group(1).upper()
+    if host == "pccomponentes.com" or host.endswith(".pccomponentes.com"):
+        ruta = partes.path.strip("/")
+        # URLs de producto: /<slug> o /<categoria>/<slug>; se descartan
+        # secciones genericas sin producto concreto.
+        if ruta and "/" not in ruta and len(ruta) >= 8:
+            return "pcc:" + ruta.lower()
+    return None
+
+
+def clave_producto(titulo, url=None):
+    """Clave de agrupacion: ASIN/ID de tienda si la URL lo trae.
+
+    Asi el mismo producto con titulos distintos (variantes de funda,
+    redacciones del feed) comparte historial. Sin identificador en la
+    URL se agrupa por titulo normalizado, como antes.
+    """
+    return id_externo(url) or clave_titulo(titulo)
+
+
+# --- Limpieza de titulos basura del feed ---
+# Reglas conservadoras (titulares de Chollometro, no productos):
+#  - precio dentro del titulo: «... por 19,99 €», «desde 1,69 €»,
+#    «a mitad en Sudafrica: X 15,31 €, Y 7,93 €». Un «€» suelto sin
+#    cifra delante no descarta (podria ser especificacion rara).
+#  - region extranjera de tienda digital: «en Sudafrica», «en Turquia»,
+#    «en Argentina»... (precios que no aplican a Espana).
+#  - reclamo con exclamaciones: «¡VUELVEN!», «¡OFERTA!» al principio o
+#    palabras de titular («chollo», «ganga», «rebajas» como reclamo).
+#  - dos productos unidos con precios: «TMNT ... y WWE 2K26 ...» solo
+#    se descarta si ademas lleva precio en el titulo (un «y» normal en
+#    un nombre de producto no descarta nada).
+_REGIONES_EXTRANJERAS = (
+    "sudafrica", "turquia", "argentina", "brasil", "mexico", "colombia",
+    "chile", "peru", "india", "ucrania", "rusia",
+)
+_RE_PRECIO_TITULO = re.compile(
+    r"(\d+[.,]\d{2}|\d+)\s*€|€\s*\d|\bdesde\s+\d", re.IGNORECASE)
+_RE_RECLAMO = re.compile(
+    r"^\s*[¡!]|[¡!]\s*(vuelven|oferta|chollo|ganga|rebajas|corre|"
+    r"ultimas unidades|precio minimo)", re.IGNORECASE)
+
+
+def es_titulo_basura(titulo):
+    """True si el titulo es un titular de oferta, no un producto."""
+    texto = titulo_visible(titulo)
+    if not texto:
+        return True
+    plano = _sin_acentos(texto)
+    if _RE_PRECIO_TITULO.search(texto):
+        return True
+    if any(f" en {region}" in plano for region in _REGIONES_EXTRANJERAS):
+        return True
+    if _RE_RECLAMO.search(texto):
+        return True
+    return False
+
+
+def limpiar_titulo(titulo, maximo=110):
+    """Recorta titulos muy largos a lo esencial sin romper el nombre.
+
+    Corta por el primer separador fuerte (— , | , ;) que deje un nombre
+    razonable; si no hay, corta por palabra antes del limite.
+    """
+    texto = titulo_visible(titulo)
+    if len(texto) <= maximo:
+        return texto
+    for sep in (" — ", " – ", " | ", "; "):
+        corte = texto.find(sep, 40)
+        if 40 <= corte <= maximo:
+            return texto[:corte].strip()
+    corte = texto.rfind(" ", 0, maximo)
+    return (texto[:corte] if corte > 40 else texto[:maximo]).strip(" ,-")
+
+
+# --- Menu comun de navegacion ---
+MENU_CSS = (
+    ".menu{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 22px;"
+    "font-size:15px;font-weight:700}"
+    ".menu a{color:var(--muted);text-decoration:none;padding:7px 12px;"
+    "border:1px solid var(--border);border-radius:999px}"
+    ".menu a:hover{color:var(--text);border-color:#35507a}"
+)
+
+
+def menu_html(prefijo=""):
+    """Cabecera identica en todas las secciones.
+
+    prefijo: '' en la raiz, '../' desde guia/ y producto/.
+    """
+    inicio = prefijo or "./"
+    return (
+        '<nav class="menu" aria-label="Secciones de bitDrop">'
+        f'<a href="{inicio}">Inicio</a>'
+        f'<a href="{prefijo}comparador.html">Comparador</a>'
+        f'<a href="{prefijo}index.html#guias">Guías</a>'
+        f'<a href="{prefijo}alertas.html">Sigue los precios</a>'
+        f'<a href="{TELEGRAM}">Telegram</a>'
+        "</nav>"
+    )
 
 
 def abrir_db():
@@ -166,8 +290,19 @@ def abrir_db():
     ).fetchall():
         con.execute(
             "UPDATE precios SET clave=? WHERE id=?",
-            (clave_producto(producto), fila_id),
+            (clave_titulo(producto), fila_id),
         )
+    # Migracion segura a clave por ASIN/ID: las filas antiguas guardan la
+    # URL, asi que se reagrupan sin perder historial. Idempotente: las
+    # claves ya migradas empiezan por asin:/pcc: y se saltan.
+    for fila_id, url in con.execute(
+        "SELECT id, url FROM precios WHERE url IS NOT NULL AND url<>'' "
+        "AND clave NOT LIKE 'asin:%' AND clave NOT LIKE 'pcc:%'"
+    ).fetchall():
+        ident = id_externo(url)
+        if ident:
+            con.execute(
+                "UPDATE precios SET clave=? WHERE id=?", (ident, fila_id))
     con.commit()
     return con
 
@@ -214,9 +349,12 @@ def guardar(con, ofertas):
         precio = o.get("precio")
         if not titulo or not _precio_valido(precio):
             continue
-        clave = clave_producto(titulo)
+        if es_titulo_basura(titulo):
+            continue  # titular del feed, no un producto
+        titulo = limpiar_titulo(titulo)
         tienda = titulo_visible(o.get("tienda"))
         enlace = (o.get("enlace") or "").strip()
+        clave = clave_producto(titulo, enlace)
         anterior = o.get("precio_anterior")
         if _precio_valido(anterior) and anterior > precio:
             ya = con.execute(
@@ -284,7 +422,7 @@ def asignar_slugs(productos):
     """
     grupos = {}
     for p in productos:
-        clave = clave_producto(p.get("producto", ""))
+        clave = clave_titulo(p.get("producto", ""))
         p["_clave"] = clave
         grupos.setdefault(slug_base(clave), []).append(p)
     for base, grupo in grupos.items():
@@ -452,7 +590,8 @@ def pagina_producto(p):
     )
     puntuacion_html = (
         f" · <strong>Puntuación bitDrop: {int(puntuacion)}/100</strong>"
-        if puntuacion is not None else ""
+        if puntuacion is not None
+        else " · <strong>Puntuación bitDrop: sin datos aún</strong>"
     )
     return f"""<!doctype html>
 <html lang="es">
@@ -491,11 +630,13 @@ h1{{font-size:clamp(26px,5vw,40px);line-height:1.15;margin:12px 0}}
 .aviso{{font-size:14px}}
 a{{color:var(--accent2)}}
 footer{{color:var(--muted);margin-top:38px;line-height:1.6;font-size:14px}}
+{MENU_CSS}
 </style>
 <script type="application/ld+json">{json_ld}</script>
 </head>
 <body>
 <main class="wrap">
+{menu_html("../")}
 <header>
 <div class="logo">bitDrop · Comparador</div>
 <h1>{esc(nombre)}: precio hoy y mínimo histórico</h1>
@@ -516,7 +657,7 @@ footer{{color:var(--muted);margin-top:38px;line-height:1.6;font-size:14px}}
 <a class="cta secondary" href="../comparador.html">Comparar otro precio</a></p>
 </section>
 <footer>
-<p><a href="../">bitDrop</a> · <a href="../comparador.html">Comparador ¿es buen precio?</a> · Canal de Telegram: <a href="{TELEGRAM}">@bitdrop_es</a></p>
+<p><a href="../">bitDrop</a> · <a href="../comparador.html">Comparador ¿es buen precio?</a> · <a href="../index.html#guias">Guías</a> · <a href="../alertas.html">Sigue los precios</a> · Canal de Telegram: <a href="{TELEGRAM}">@bitdrop_es</a></p>
 </footer>
 </main>
 </body>
@@ -613,6 +754,202 @@ def feed_xml(productos):
     return "\n".join(lineas) + "\n"
 
 
+# --- Guias evergreen regeneradas por el motor ---
+# Mismos criterios que las guias estaticas originales: productos de la
+# categoria ordenados por puntuacion (sin datos = -1), ahorro frente a
+# la media y precio; maximo 12. Si una categoria baja de 5 productos,
+# la guia no se genera y se conserva la publicada anteriormente.
+GUIAS_DEF = (
+    {
+        "ruta": "guia/auriculares-calidad-precio.html",
+        "titulo": "Mejores auriculares calidad-precio hoy según su historial de precios",
+        "intro": "Auriculares que nuestro motor ha visto en oferta en España, "
+                 "ordenados por puntuación bitDrop: precio de hoy frente a "
+                 "su mínimo y su media reales, sin descuentos inventados. "
+                 "Si el veredicto dice «pocos datos», es que aún estamos "
+                 "acumulando historial de ese modelo.",
+        "claves": ("auricular", "cascos", "freebuds", "earbuds", "airpods"),
+        "excluir": (),
+    },
+    {
+        "ruta": "guia/juegos-ps5-baratos.html",
+        "titulo": "Juegos de PS5 baratos hoy según su historial de precios",
+        "intro": "Juegos de PlayStation 5 que nuestro motor ha visto en "
+                 "oferta en España, con precio de hoy, mínimo visto y "
+                 "veredicto. Antes de comprar, entra en la ficha de cada "
+                 "juego y comprueba si está cerca de su mínimo o si "
+                 "compensa esperar.",
+        "claves": ("ps5", "playstation 5"),
+        "excluir": ("consola", "mando", "dualshock", "dualsense", "funda"),
+    },
+    {
+        "ruta": "guia/perifericos-gaming-oferta.html",
+        "titulo": "Periféricos gaming en oferta hoy: ratones, teclados y más",
+        "intro": "Ratones, teclados y periféricos gaming que nuestro motor "
+                 "ha visto en oferta en España, ordenados por puntuación "
+                 "bitDrop frente a su historial real de precios. Sin "
+                 "precios tachados inventados: solo lo que hemos visto.",
+        "claves": ("raton", "teclado", "auricular", "microfono", "cascos"),
+        "excluir": (),
+    },
+)
+GUIA_MINIMO = 5
+GUIA_MAXIMO = 12
+
+
+def _en_categoria(p, definicion):
+    plano = _sin_acentos(titulo_visible(p.get("producto", "")))
+    if any(x in plano for x in definicion["excluir"]):
+        return False
+    return any(c in plano for c in definicion["claves"])
+
+
+def seleccionar_guia(productos, definicion):
+    elegidos = [p for p in productos if _en_categoria(p, definicion)]
+    elegidos.sort(key=lambda p: (
+        -(p["puntuacion"] if p.get("puntuacion") is not None else -1),
+        -(p.get("ahorro_vs_media_pct") or 0),
+        float(p["precio_actual"]),
+    ))
+    return elegidos[:GUIA_MAXIMO]
+
+
+def pagina_guia(definicion, elegidos):
+    """HTML de una guia con los datos actuales (misma estructura que
+    las guias estaticas originales, con menu comun)."""
+    esc = html.escape
+    titulo = definicion["titulo"]
+    intro = definicion["intro"]
+    canonical = SITIO + definicion["ruta"]
+    fecha = max(str(p.get("actualizado") or "")[:10] for p in elegidos)
+    descripcion = intro[:297].rstrip() + "…" if len(intro) > 300 else intro
+    datos_ld = {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "name": titulo,
+        "url": canonical,
+        "itemListElement": [
+            {"@type": "ListItem", "position": i + 1,
+             "name": titulo_visible(p.get("producto", "")),
+             "url": f"{SITIO}producto/{p['slug']}.html"}
+            for i, p in enumerate(elegidos)
+        ],
+    }
+    json_ld = (
+        json.dumps(datos_ld, ensure_ascii=False)
+        .replace("<", "\\u003c").replace(">", "\\u003e")
+        .replace("&", "\\u0026")
+    )
+    tarjetas = []
+    for p in elegidos:
+        nombre = titulo_visible(p.get("producto", "Producto"))
+        tienda = titulo_visible(p.get("tienda", ""))
+        puntuacion = p.get("puntuacion")
+        puntuacion_txt = (
+            f"<strong>{int(puntuacion)}/100</strong>"
+            if puntuacion is not None else "<strong>sin datos aún</strong>"
+        )
+        aviso = "Precio sujeto a cambios" + (
+            " · Enlace de afiliado en su ficha."
+            if es_afiliado(p.get("url")) else "."
+        )
+        tarjetas.append(
+            f'<article class="card"><h2><a href="../producto/{p["slug"]}.html">'
+            f"{esc(nombre)}</a></h2>\n"
+            f'<p><span class="price">{esc(formato_eur(float(p["precio_actual"])))}</span>'
+            f'{(" en " + esc(tienda)) if tienda else ""}</p>\n'
+            f"<p>Mínimo visto: <strong>{esc(formato_eur(float(p['minimo'])))}</strong>"
+            f" · Media: {esc(formato_eur(float(p['media'])))}"
+            f" · Puntuación bitDrop: {puntuacion_txt}</p>\n"
+            f'<p><span class="verdict">{esc(veredicto_visible(p))}</span></p>\n'
+            f'<p><a class="cta secondary" href="../producto/{p["slug"]}.html">'
+            "Precio e historial</a></p>\n"
+            f'<p class="aviso">{esc(aviso)}</p></article>'
+        )
+    return f"""<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{esc(titulo)} | bitDrop</title>
+<meta name="description" content="{esc(descripcion, quote=True)}">
+<meta name="theme-color" content="#0b1220">
+<meta property="og:title" content="{esc(titulo, quote=True)} | bitDrop">
+<meta property="og:description" content="{esc(descripcion, quote=True)}">
+<meta property="og:type" content="article">
+<meta property="og:url" content="{esc(canonical, quote=True)}">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="{OG_IMAGEN}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{OG_IMAGEN}">
+<link rel="canonical" href="{esc(canonical, quote=True)}">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230b1220'/%3E%3Cpath d='M55 8 22 56h22l-8 36 42-52H54z' fill='%23ffb020'/%3E%3C/svg%3E">
+<style>
+:root{{color-scheme:dark;--bg:#0b1220;--card:#131c2e;--text:#eef3fb;--muted:#b8c6dc;--accent:#ffb020;--accent2:#2dd4bf;--border:#22365a}}
+*{{box-sizing:border-box}}
+body{{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:radial-gradient(900px 500px at 80% -10%,#1d3a5f,transparent),var(--bg);color:var(--text)}}
+.wrap{{max-width:860px;margin:0 auto;padding:28px 18px 56px}}
+.logo{{font-size:15px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);font-weight:700}}
+h1{{font-size:clamp(28px,5vw,44px);line-height:1.15;margin:12px 0}}
+.lead{{color:var(--muted);line-height:1.6;font-size:18px}}
+.card{{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:20px;margin-top:16px}}
+.card h2{{margin:0 0 8px;font-size:20px;line-height:1.35}}
+.card h2 a{{color:var(--text);text-decoration:none}}
+.card p{{color:var(--muted);line-height:1.6;margin:6px 0}}
+.price{{font-size:28px;font-weight:800;color:var(--text)}}
+.verdict{{display:inline-block;font-weight:800;border-radius:999px;padding:5px 12px;background:#0f2e2a;color:var(--accent2)}}
+.cta{{display:inline-block;background:var(--accent);color:#1a1200;font-weight:800;padding:14px 22px;border-radius:999px;text-decoration:none}}
+.cta.secondary{{background:transparent;color:var(--text);border:1px solid #35507a;padding:10px 18px}}
+.aviso{{font-size:14px}}
+a{{color:var(--accent2)}}
+footer{{color:var(--muted);margin-top:38px;line-height:1.6;font-size:14px}}
+{MENU_CSS}
+</style>
+<script type="application/ld+json">{json_ld}</script>
+</head>
+<body>
+<main class="wrap">
+{menu_html("../")}
+<header>
+<div class="logo">bitDrop · Guías</div>
+<h1>{esc(titulo)}</h1>
+<p class="lead">{esc(intro)}</p>
+<p class="lead">Datos del comparador bitDrop, actualizado el {esc(fecha)}. Nuestro motor revisa precios cada hora y regenera esta guía con los últimos precios vistos; pueden haber cambiado.</p>
+</header>
+{chr(10).join(tarjetas)}
+<section class="card">
+<h2>¿Quieres que te avisemos de chollos así?</h2>
+<p>En el canal de Telegram publicamos pocas ofertas al día, solo con descuento demostrado y foto de producto.</p>
+<p><a class="cta" href="{TELEGRAM}">Unirme gratis en Telegram</a> <a class="cta secondary" href="../comparador.html">Comparar un precio</a></p>
+</section>
+<footer>
+<p><a href="../">bitDrop</a> · <a href="../comparador.html">Comparador ¿es buen precio?</a> · <a href="../alertas.html">Sigue los precios</a> · Canal de Telegram: <a href="{TELEGRAM}">@bitdrop_es</a></p>
+</footer>
+</main>
+</body>
+</html>
+"""
+
+
+def construir_guias(productos):
+    """Ruta -> bytes de cada guia con productos suficientes.
+
+    Si una categoria baja del minimo, su guia no se incluye en los
+    archivos: la publicada anteriormente se conserva tal cual (el
+    diff nunca borra guia/*).
+    """
+    asignar_slugs(productos)
+    guias = {}
+    for definicion in GUIAS_DEF:
+        elegidos = seleccionar_guia(productos, definicion)
+        if len(elegidos) >= GUIA_MINIMO:
+            guias[definicion["ruta"]] = pagina_guia(
+                definicion, elegidos).encode("utf-8")
+    return guias
+
+
 def construir_archivos(productos, comparador_bytes):
     """Archivos publicables: ruta en el repo -> contenido en bytes."""
     asignar_slugs(productos)
@@ -621,6 +958,7 @@ def construir_archivos(productos, comparador_bytes):
         archivos[f"producto/{p['slug']}.html"] = pagina_producto(p).encode("utf-8")
     archivos["sitemap.xml"] = sitemap_xml(productos).encode("utf-8")
     archivos["feed.xml"] = feed_xml(productos).encode("utf-8")
+    archivos.update(construir_guias(productos))
     return archivos
 
 
@@ -628,6 +966,7 @@ def escribir_local(archivos):
     """Copia local en ~/bitdrop-motor/datos (comparador.json ya existe)."""
     destino = os.path.join(BASE, "datos")
     os.makedirs(os.path.join(destino, "producto"), exist_ok=True)
+    os.makedirs(os.path.join(destino, "guia"), exist_ok=True)
     for ruta, contenido in archivos.items():
         if ruta == "comparador.json":
             continue
@@ -651,6 +990,9 @@ def generar_comparador(con):
         ).fetchall()
         precios = [f[1] for f in filas]
         titulo, actual, tienda, url, visto = filas[-1]
+        if es_titulo_basura(titulo):
+            continue  # titular antiguo del feed: fuera del comparador
+        titulo = limpiar_titulo(titulo)
         minimo, maximo = min(precios), max(precios)
         media = round(statistics.mean(precios), 2)
         productos.append({
@@ -663,7 +1005,12 @@ def generar_comparador(con):
             "media": media,
             "muestras": len(precios),
             "historial": precios[-30:],
-            "puntuacion": max(0, min(100, round(50 + ((media - actual) / media * 200 if media else 0) + (15 if len(precios) >= 3 and actual <= minimo else 0)))),
+            # Sin 3 muestras no hay puntuacion honesta: null, y la web
+            # muestra «sin datos aun» en vez de un numero inventado.
+            "puntuacion": (
+                max(0, min(100, round(50 + ((media - actual) / media * 200 if media else 0) + (15 if actual <= minimo else 0))))
+                if len(precios) >= 3 else None
+            ),
             "es_minimo_historico": len(precios) >= 3 and actual <= minimo,
             "ahorro_vs_media_pct": round((media - actual) / media * 100, 1) if media else 0,
             "veredicto": veredicto(actual, minimo, media, len(precios)),
@@ -747,7 +1094,8 @@ def urls_indexnow(cambiados):
     """
     urls = []
     for ruta in sorted(cambiados):
-        if ruta.startswith("producto/") and ruta.endswith(".html"):
+        if (ruta.startswith("producto/") or ruta.startswith("guia/")) \
+                and ruta.endswith(".html"):
             urls.append(SITIO + ruta)
         elif ruta == "comparador.json":
             urls.append(SITIO + "comparador.html")

@@ -22,7 +22,7 @@ precios que ve (ofertas del bot y feed público de Chollometro) y genera:
   páginas de producto.
 - `feed.xml`: RSS con los 30 productos más recientes (precio, mínimo,
   veredicto y enlace a su página), enlazado desde portada y comparador.
-- `alertas.html`: página fija que explica cómo seguir bajadas sin
+- `alertas.html` («Sigue los precios»): página fija que explica cómo seguir bajadas sin
   cuentas ni correo (Telegram, RSS, favoritos). Aún no hay alertas
   personalizadas por producto; la página lo dice claramente.
 
@@ -37,7 +37,10 @@ que vive solo en la Pi (`~/.config/bitdrop-motor/token`), nunca en el código.
 
 - `og-image.png` (1200×630): imagen social enlazada con `og:image` y
   `twitter:image` en portada, comparador, guías y páginas de producto.
-- `guia/`: guías evergreen estáticas (auriculares, juegos PS5,
-  periféricos gaming) con datos del comparador. El motor no las genera
-  ni las borra; solo las incluye en el sitemap (`GUIAS` en motor.py).
-  Conviene regenerarlas de vez en cuando con datos frescos.
+- `guia/`: guías evergreen (auriculares, juegos PS5, periféricos
+  gaming) que el motor regenera en cada ejecución desde los datos
+  actuales y publica en el mismo commit si cambian. Si una categoría
+  baja de 5 productos, se conserva la guía publicada. El motor agrupa
+  por ASIN/ID de tienda cuando la URL lo trae, descarta titulares
+  basura del feed (precio en el título, regiones extranjeras, reclamos)
+  y no da puntuación hasta tener 3 muestras («sin datos aún»).
