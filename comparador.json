@@ -1,6 +1,114 @@
 {
- "generado": "2026-12-23T06:17:02.255320+00:00",
+ "generado": "2026-12-23T07:17:02.485438+00:00",
  "productos": [
+  {
+   "producto": "Alienware Auriculares Gaming Inalámbricos Tri-Mode - Dolby Atmos, Doble Micrófono IA",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/alienware-auriculares-gaming-inalambricos-tri-mode-dolby-atmos-doble-microfono-ia-2127897",
+   "precio_actual": 134.75,
+   "minimo": 134.75,
+   "maximo": 134.75,
+   "media": 134.75,
+   "muestras": 1,
+   "historial": [
+    134.75
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 07:17:02"
+  },
+  {
+   "producto": "Amazon Alexa Tablet 12 Pro (novedad), 128 GB, Grafito",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/amazon-alexa-tablet-12-pro-novedad-128-gb-grafito-2127913",
+   "precio_actual": 349.0,
+   "minimo": 349.0,
+   "maximo": 349.0,
+   "media": 349.0,
+   "muestras": 1,
+   "historial": [
+    349.0
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 07:17:02"
+  },
+  {
+   "producto": "Samsung Galaxy S25 Edge 512GB Teléfono Móvil Fino con IA, Galaxy AI, 12GB RAM, Cámara 200MP",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/samsung-galaxy-s25-edge-512gb-telefono-movil-fino-con-ia-galaxy-ai-12gb-ram-camara-200mp-2127899",
+   "precio_actual": 784.13,
+   "minimo": 784.13,
+   "maximo": 784.13,
+   "media": 784.13,
+   "muestras": 1,
+   "historial": [
+    784.13
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 07:17:02"
+  },
+  {
+   "producto": "Tarjeta Prepago PSN 20€ (Devolución Nioh Collection)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/tarjeta-prepago-psn-20eur-devolucion-nioh-collection-2127916",
+   "precio_actual": 10.0,
+   "minimo": 10.0,
+   "maximo": 10.0,
+   "media": 10.0,
+   "muestras": 1,
+   "historial": [
+    10.0
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 07:17:02"
+  },
+  {
+   "producto": "The Walking Dead: Streets of Survival (Nintendo Switch 2)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/the-walking-dead-streets-of-survival-nintendo-switch-2-2127928",
+   "precio_actual": 22.99,
+   "minimo": 22.99,
+   "maximo": 22.99,
+   "media": 22.99,
+   "muestras": 1,
+   "historial": [
+    22.99
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 07:17:02"
+  },
+  {
+   "producto": "Thermaltake GR300, Kart Simulator Cockpit, Snow",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/thermaltake-gr300-kart-simulator-cockpit-snow-2127925",
+   "precio_actual": 355.91,
+   "minimo": 355.91,
+   "maximo": 355.91,
+   "media": 355.91,
+   "muestras": 1,
+   "historial": [
+    355.91
+   ],
+   "puntuacion": 50,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-23 07:17:02"
+  },
   {
    "producto": "Amazon Echo Spot",
    "tienda": "Amazon",
