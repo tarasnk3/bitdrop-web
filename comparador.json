@@ -1,6 +1,120 @@
 {
- "generado": "2026-12-24T12:17:02.023526+00:00",
+ "generado": "2026-12-24T13:17:02.007969+00:00",
  "productos": [
+  {
+   "producto": "Asus Prime H610M-D DDR5 MicroATX | Placa Base 1700",
+   "tienda": "LIFE Informática",
+   "url": "https://www.chollometro.com/ofertas/asus-prime-h610m-d-ddr5-microatx-placa-base-1700-2129664",
+   "precio_actual": 33.26,
+   "minimo": 33.26,
+   "maximo": 33.26,
+   "media": 33.26,
+   "muestras": 1,
+   "historial": [
+    33.26
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 13:17:01",
+   "slug": "asus-prime-h610m-d-ddr5-microatx-placa-base-1700"
+  },
+  {
+   "producto": "BANDAI - Dragon Ball Goku Ultra Instint",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/bandai-dragon-ball-goku-ultra-instint-2129667",
+   "precio_actual": 17.59,
+   "minimo": 17.59,
+   "maximo": 17.59,
+   "media": 17.59,
+   "muestras": 1,
+   "historial": [
+    17.59
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 13:17:01",
+   "slug": "bandai-dragon-ball-goku-ultra-instint"
+  },
+  {
+   "producto": "Disco Duro Interno Ssd Sandisk Optimus Gx Pro 850x 2tb M.2 Pci Express 4.0",
+   "tienda": "Dynos",
+   "url": "https://www.chollometro.com/ofertas/disco-duro-interno-ssd-sandisk-optimus-gx-pro-850x-2tb-m2-pci-express-40-2129648",
+   "precio_actual": 359.5,
+   "minimo": 359.5,
+   "maximo": 359.5,
+   "media": 359.5,
+   "muestras": 1,
+   "historial": [
+    359.5
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 13:17:01",
+   "slug": "disco-duro-interno-ssd-sandisk-optimus-gx-pro-850x-2tb-m-2-pci-express-4-0"
+  },
+  {
+   "producto": "Estación de carga Nacon para 2 pares de Joy-Con y mando Pro de Nintendo Switch 2",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/estacion-de-carga-nacon-para-2-pares-de-joy-con-y-mando-pro-de-nintendo-switch-2-2129658",
+   "precio_actual": 10.95,
+   "minimo": 10.95,
+   "maximo": 10.95,
+   "media": 10.95,
+   "muestras": 1,
+   "historial": [
+    10.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 13:17:01",
+   "slug": "estacion-de-carga-nacon-para-2-pares-de-joy-con-y-mando-pro-de-nintendo-switch-2"
+  },
+  {
+   "producto": "Final Fantasy VII Remake Intergrade",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/final-fantasy-vii-remake-intergrade-2129649",
+   "precio_actual": 22.99,
+   "minimo": 22.99,
+   "maximo": 22.99,
+   "media": 22.99,
+   "muestras": 1,
+   "historial": [
+    22.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 13:17:01",
+   "slug": "final-fantasy-vii-remake-intergrade"
+  },
+  {
+   "producto": "Lenovo L27h-4A, 27\" QHD, 100 Hz, 6 ms, IPS, 1x USB-C, 4 USB-A, 2x HDMI 2.1 TMDS",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/lenovo-l27h-4a-27-qhd-100-hz-6-ms-ips-1x-usb-c-4-usb-a-2x-hdmi-21-tmds-2129668",
+   "precio_actual": 143.99,
+   "minimo": 143.99,
+   "maximo": 143.99,
+   "media": 143.99,
+   "muestras": 1,
+   "historial": [
+    143.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 13:17:01",
+   "slug": "lenovo-l27h-4a-27-qhd-100-hz-6-ms-ips-1x-usb-c-4-usb-a-2x-hdmi-2-1-tmds"
+  },
   {
    "producto": "Cable de carga y datos Apple 1,5 m 240 W USB-C Lightning trenzado negro",
    "tienda": "PcComponentes",
