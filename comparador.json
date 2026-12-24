@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-24T15:17:01.896584+00:00",
+ "generado": "2026-12-24T16:17:02.250125+00:00",
  "productos": [
+  {
+   "producto": "Acer Swift Go 14 AI Copilot+ PC, Portátil 14.5\", X Plus,16GBRAM, 512GB SSD",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/acer-swift-go-14-ai-copilot-pc-portatil-145-x-plus16gbram-512gb-ssd-2129851",
+   "precio_actual": 559.13,
+   "minimo": 559.13,
+   "maximo": 559.13,
+   "media": 559.13,
+   "muestras": 1,
+   "historial": [
+    559.13
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 16:17:02",
+   "slug": "acer-swift-go-14-ai-copilot-pc-portatil-14-5-x-plus-16gbram-512gb-ssd"
+  },
+  {
+   "producto": "Cámara - Engel EC 2400 B, 8 MP (hasta 44MP interpolados), FHD, Digital, Compacta, Apertura de F/2.2, 16x",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/camara-engel-ec-2400-b-8-mp-hasta-44mp-interpolados-fhd-digital-compacta-apertura-de-f22-16x-zoom-pantalla-24-negro-2129819",
+   "precio_actual": 44.0,
+   "minimo": 44.0,
+   "maximo": 44.0,
+   "media": 44.0,
+   "muestras": 1,
+   "historial": [
+    44.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 16:17:02",
+   "slug": "camara-engel-ec-2400-b-8-mp-hasta-44mp-interpolados-fhd-digital-compacta-apertur"
+  },
+  {
+   "producto": "Lenovo Legion 27U-10, 27\" UHD 4K, 160 Hz, 0.5 ms, IPS, 2x HDMI 2.1 FRL, 1x DP 1.4, Altura Ajustable",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/lenovo-legion-27u-10-27-uhd-4k-160-hz-05-ms-ips-2x-hdmi-21-frl-1x-dp-14-altura-ajustable-2129825",
+   "precio_actual": 197.1,
+   "minimo": 197.1,
+   "maximo": 197.1,
+   "media": 197.1,
+   "muestras": 1,
+   "historial": [
+    197.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 16:17:02",
+   "slug": "lenovo-legion-27u-10-27-uhd-4k-160-hz-0-5-ms-ips-2x-hdmi-2-1-frl-1x-dp-1-4-altur"
+  },
+  {
+   "producto": "Logitech Combo Touch Funda con teclado para iPad Pro 13",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/logitech-combo-touch-funda-con-teclado-ipad-pro-13-2129833",
+   "precio_actual": 169.0,
+   "minimo": 169.0,
+   "maximo": 169.0,
+   "media": 169.0,
+   "muestras": 1,
+   "historial": [
+    169.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 16:17:02",
+   "slug": "logitech-combo-touch-funda-con-teclado-para-ipad-pro-13"
+  },
+  {
+   "producto": "Monitor gaming - Nilox NXM27FHD2001, 27\" Full-HD, 200 Hz, 1 ms, VA, Altavoces integrados, HDMI y DP, Negro",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/monitor-gaming-nilox-nxm27fhd2001-27-full-hd-200-hz-1-ms-va-altavoces-integrados-hdmi-y-dp-negro-2129822",
+   "precio_actual": 85.41,
+   "minimo": 85.41,
+   "maximo": 85.41,
+   "media": 85.41,
+   "muestras": 1,
+   "historial": [
+    85.41
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 16:17:02",
+   "slug": "monitor-gaming-nilox-nxm27fhd2001-27-full-hd-200-hz-1-ms-va-altavoces-integrados"
+  },
   {
    "producto": "Caja ATX Asus Prime AP303 TG blanca, 44 L, cristal templado, GPU hasta 360 mm, radiador 360 mm, soporte para",
    "tienda": "Coolmod",
