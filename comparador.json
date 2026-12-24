@@ -1,6 +1,139 @@
 {
- "generado": "2026-12-24T16:17:02.250125+00:00",
+ "generado": "2026-12-24T17:17:02.262311+00:00",
  "productos": [
+  {
+   "producto": "Acer SB2 SB322QAbi Monitor 31.5\" Full HD",
+   "tienda": "tradeinn",
+   "url": "https://www.chollometro.com/ofertas/acer-sb2-sb322qabi-monitor-315-full-hd-2129900",
+   "precio_actual": 120.99,
+   "minimo": 120.99,
+   "maximo": 120.99,
+   "media": 120.99,
+   "muestras": 1,
+   "historial": [
+    120.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 17:17:02",
+   "slug": "acer-sb2-sb322qabi-monitor-31-5-full-hd"
+  },
+  {
+   "producto": "FANTASY LIFE i: La pequeña ladrona del tiempo - Nintendo Switch 2 Edition",
+   "tienda": "Nintendo Store",
+   "url": "https://www.chollometro.com/ofertas/fantasy-life-i-la-pequena-ladrona-del-tiempo-nintendo-switch-2-edition-2129879",
+   "precio_actual": 37.35,
+   "minimo": 37.35,
+   "maximo": 37.35,
+   "media": 37.35,
+   "muestras": 1,
+   "historial": [
+    37.35
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 17:17:02",
+   "slug": "fantasy-life-i-la-pequena-ladrona-del-tiempo-nintendo-switch-2-edition"
+  },
+  {
+   "producto": "Fitbit Edge de Google . Edición especial Stephen Curry",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/fitbit-edge-de-google-caja-pirita-satinadacorrea-ed-esp-stephen-curry-2129867",
+   "precio_actual": 160.37,
+   "minimo": 160.37,
+   "maximo": 160.37,
+   "media": 160.37,
+   "muestras": 1,
+   "historial": [
+    160.37
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 17:17:02",
+   "slug": "fitbit-edge-de-google-edicion-especial-stephen-curry"
+  },
+  {
+   "producto": "GIGABYTE M27Q2 QD Monitor Gaming 27” QHD - 2560 x 1440, 200Hz",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/gigabyte-m27q2-qd-monitor-gaming-27-qhd-2560-x-1440-200hz-2129860",
+   "precio_actual": 199.99,
+   "minimo": 199.99,
+   "maximo": 199.99,
+   "media": 199.99,
+   "muestras": 1,
+   "historial": [
+    199.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 17:17:02",
+   "slug": "gigabyte-m27q2-qd-monitor-gaming-27-qhd-2560-x-1440-200hz"
+  },
+  {
+   "producto": "LG 55QNED80B6B - Smart TV QNED EVO AI 55\" 4K Sin Reflejos 94%, 2026",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/lg-55qned80b6b-smart-tv-qned-evo-ai-55-4k-sin-reflejos-94-2026-2129880",
+   "precio_actual": 399.0,
+   "minimo": 399.0,
+   "maximo": 399.0,
+   "media": 399.0,
+   "muestras": 1,
+   "historial": [
+    399.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 17:17:02",
+   "slug": "lg-55qned80b6b-smart-tv-qned-evo-ai-55-4k-sin-reflejos-94-2026"
+  },
+  {
+   "producto": "MacBook Air 13” M5 | 24 GB RAM | 512 GB SSD | GPU 10 núcleos",
+   "tienda": "ShopDutyFree.es",
+   "url": "https://www.chollometro.com/ofertas/macbook-air-13-m5-24-gb-ram-512-gb-ssd-gpu-10-nucleos-2129876",
+   "precio_actual": 1337.17,
+   "minimo": 1337.17,
+   "maximo": 1337.17,
+   "media": 1337.17,
+   "muestras": 1,
+   "historial": [
+    1337.17
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 17:17:02",
+   "slug": "macbook-air-13-m5-24-gb-ram-512-gb-ssd-gpu-10-nucleos"
+  },
+  {
+   "producto": "Monitor gaming - MSI MAG 342CQR E2, 34\" UWQHD, 180 Hz, 1 ms MPRT, VA, Altura ajustable, Diseño sin marco",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/monitor-gaming-msi-mag-342cqr-e2-34-uwqhd-180-hz-1-ms-mprt-va-altura-ajustable-diseno-sin-marco-2129894",
+   "precio_actual": 242.1,
+   "minimo": 242.1,
+   "maximo": 242.1,
+   "media": 242.1,
+   "muestras": 1,
+   "historial": [
+    242.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 17:17:02",
+   "slug": "monitor-gaming-msi-mag-342cqr-e2-34-uwqhd-180-hz-1-ms-mprt-va-altura-ajustable-d"
+  },
   {
    "producto": "Acer Swift Go 14 AI Copilot+ PC, Portátil 14.5\", X Plus,16GBRAM, 512GB SSD",
    "tienda": "Amazon",
