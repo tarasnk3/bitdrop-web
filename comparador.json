@@ -1,6 +1,196 @@
 {
- "generado": "2026-12-23T23:17:02.209355+00:00",
+ "generado": "2026-12-24T00:17:02.264228+00:00",
  "productos": [
+  {
+   "producto": "Bloodborne Hits PS4",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/bloodborne-hits-ps4-2129054",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 00:17:02",
+   "slug": "bloodborne-hits-ps4"
+  },
+  {
+   "producto": "God of War 3 - Ed Hits Remasterizado - PS4",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/god-of-war-3-ed-hits-remasterizado-ps4-2129063",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 00:17:02",
+   "slug": "god-of-war-3-ed-hits-remasterizado-ps4"
+  },
+  {
+   "producto": "God of War Hits PS4",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/god-of-war-hits-ps4-2129073",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 00:17:02",
+   "slug": "god-of-war-hits-ps4"
+  },
+  {
+   "producto": "HIFUTURE : Auriculares inalámbricos Bluetooth 5.4 HI-TURBO3-26 + Reloj Inteligente HI-FLEX2BLACK + Altavoz",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/hifuture-auriculares-inalambricos-bluetooth-54-hi-turbo3-26-reloj-inteligente-hi-flex2black-altavoz-hi-lino-s-26-2129066",
+   "precio_actual": 248.62,
+   "minimo": 248.62,
+   "maximo": 248.62,
+   "media": 248.62,
+   "muestras": 1,
+   "historial": [
+    248.62
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 00:17:02",
+   "slug": "hifuture-auriculares-inalambricos-bluetooth-5-4-hi-turbo3-26-reloj-inteligente-h"
+  },
+  {
+   "producto": "Odyssey Mandarin Sky Elixir , 100 ml",
+   "tienda": "Temu",
+   "url": "https://www.chollometro.com/ofertas/odyssey-mandarin-sky-elixir-100-ml-2129059",
+   "precio_actual": 20.0,
+   "minimo": 20.0,
+   "maximo": 20.0,
+   "media": 20.0,
+   "muestras": 1,
+   "historial": [
+    20.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 00:17:02",
+   "slug": "odyssey-mandarin-sky-elixir-100-ml"
+  },
+  {
+   "producto": "Philips 24B2N3200JH Monitor 24 Pulgadas 120Hz Panel IPS, 4ms GtG, Altavoces, Webcam, Altura Ajustable",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/philips-24b2n3200jh-monitor-24-pulgadas-120hz-panel-ips-4ms-gtg-altavoces-webcam-altura-ajustable-2129058",
+   "precio_actual": 159.45,
+   "minimo": 159.45,
+   "maximo": 159.45,
+   "media": 159.45,
+   "muestras": 1,
+   "historial": [
+    159.45
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 00:17:02",
+   "slug": "philips-24b2n3200jh-monitor-24-pulgadas-120hz-panel-ips-4ms-gtg-altavoces-webcam"
+  },
+  {
+   "producto": "Router WiFi 6 Mesh Linksys Velop Micro 6 (Doble Banda AX3000, hasta 3 Gbps, 186 m²)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/router-wifi-6-mesh-linksys-velop-micro-6-doble-banda-ax3000-hasta-3-gbps-186-m2-2129078",
+   "precio_actual": 30.51,
+   "minimo": 30.51,
+   "maximo": 30.51,
+   "media": 30.51,
+   "muestras": 1,
+   "historial": [
+    30.51
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 00:17:02",
+   "slug": "router-wifi-6-mesh-linksys-velop-micro-6-doble-banda-ax3000-hasta-3-gbps-186-m"
+  },
+  {
+   "producto": "Tomb Raider IV-VI Remastered Starring Lara Croft para (PS4)",
+   "tienda": "Carrefour",
+   "url": "https://www.chollometro.com/ofertas/tomb-raider-iv-vi-remastered-starring-lara-croft-para-ps4-2129055",
+   "precio_actual": 15.0,
+   "minimo": 15.0,
+   "maximo": 15.0,
+   "media": 15.0,
+   "muestras": 1,
+   "historial": [
+    15.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 00:17:02",
+   "slug": "tomb-raider-iv-vi-remastered-starring-lara-croft-para-ps4"
+  },
+  {
+   "producto": "Torre ATX Forgeon Tiberium EVO ARGB USB-C cristal templado negra",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/torre-atx-forgeon-tiberium-evo-argb-usb-c-cristal-templado-negra-2129077",
+   "precio_actual": 94.99,
+   "minimo": 94.99,
+   "maximo": 94.99,
+   "media": 94.99,
+   "muestras": 1,
+   "historial": [
+    94.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 00:17:02",
+   "slug": "torre-atx-forgeon-tiberium-evo-argb-usb-c-cristal-templado-negra"
+  },
+  {
+   "producto": "Turtle Beach Victrix Pro KO Mando de lucha sin palanca personalizable",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/turtle-beach-victrix-pro-ko-mando-de-lucha-sin-palanca-personalizable-2129085",
+   "precio_actual": 129.99,
+   "minimo": 129.99,
+   "maximo": 129.99,
+   "media": 129.99,
+   "muestras": 1,
+   "historial": [
+    129.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 00:17:02",
+   "slug": "turtle-beach-victrix-pro-ko-mando-de-lucha-sin-palanca-personalizable"
+  },
   {
    "producto": "Assetto Corsa Competizione Standard Edition (PS5)",
    "tienda": "Amazon",
