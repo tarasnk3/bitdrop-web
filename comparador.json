@@ -1,6 +1,159 @@
 {
- "generado": "2026-12-24T01:17:02.310016+00:00",
+ "generado": "2026-12-24T07:17:01.968074+00:00",
  "productos": [
+  {
+   "producto": "Altavoz portátil - Ultimate Ears - Boom 4",
+   "tienda": "OnBuy",
+   "url": "https://www.chollometro.com/ofertas/altavoz-portatil-ultimate-ears-boom-4-2129212",
+   "precio_actual": 88.0,
+   "minimo": 88.0,
+   "maximo": 88.0,
+   "media": 88.0,
+   "muestras": 1,
+   "historial": [
+    88.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 07:17:01",
+   "slug": "altavoz-portatil-ultimate-ears-boom-4"
+  },
+  {
+   "producto": "Asus TUF Gaming B850M-Plus Placa base AM5 Micro-ATX",
+   "tienda": "Neobyte",
+   "url": "https://www.chollometro.com/ofertas/asus-tuf-gaming-b850m-plus-placa-base-am5-micro-atx-2129238",
+   "precio_actual": 165.9,
+   "minimo": 165.9,
+   "maximo": 165.9,
+   "media": 165.9,
+   "muestras": 1,
+   "historial": [
+    165.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 07:17:01",
+   "slug": "asus-tuf-gaming-b850m-plus-placa-base-am5-micro-atx"
+  },
+  {
+   "producto": "Elegamefy Controlador de teléfono móvil para iPhone/Android",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/elegamefy-controlador-de-telefono-movil-para-iphoneandroid-2129243",
+   "precio_actual": 40.11,
+   "minimo": 40.11,
+   "maximo": 40.11,
+   "media": 40.11,
+   "muestras": 1,
+   "historial": [
+    40.11
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 07:17:01",
+   "slug": "elegamefy-controlador-de-telefono-movil-para-iphone-android"
+  },
+  {
+   "producto": "ELEGOO Filamento PETG Rápido 1.75 4KG Negro",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/filamento-petg-rapido-175-4kg-negro-2129233",
+   "precio_actual": 35.99,
+   "minimo": 35.99,
+   "maximo": 35.99,
+   "media": 35.99,
+   "muestras": 1,
+   "historial": [
+    35.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 07:17:01",
+   "slug": "elegoo-filamento-petg-rapido-1-75-4kg-negro"
+  },
+  {
+   "producto": "Ghost of Yotei Complete Edition - PlayStation 5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/ghost-of-yotei-complete-edition-playstation-5-2129213",
+   "precio_actual": 52.99,
+   "minimo": 52.99,
+   "maximo": 52.99,
+   "media": 52.99,
+   "muestras": 1,
+   "historial": [
+    52.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 07:17:01",
+   "slug": "ghost-of-yotei-complete-edition-playstation-5"
+  },
+  {
+   "producto": "INIU Cargador USB C para iPhone, 30W 1-Paquete PD Carga Rápida y Cable 60W",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/iniu-cargador-usb-c-para-iphone-30w-1-paquete-pd-carga-rapida-y-cable-60w-2129235",
+   "precio_actual": 5.6,
+   "minimo": 5.6,
+   "maximo": 9.49,
+   "media": 7.54,
+   "muestras": 2,
+   "historial": [
+    9.49,
+    5.6
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 25.7,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 07:17:01",
+   "slug": "iniu-cargador-usb-c-para-iphone-30w-1-paquete-pd-carga-rapida-y-cable-60w"
+  },
+  {
+   "producto": "LogiLink Cable de conexión USB 2.0 tipo C macho a macho, extraíble y retráctil, práctico y portátil, 480",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/logilink-cable-de-conexion-usb-20-tipo-c-macho-a-macho-extraible-y-retractil-practico-y-portatil-480-mbits-60-w-2129244",
+   "precio_actual": 9.4,
+   "minimo": 9.4,
+   "maximo": 9.4,
+   "media": 9.4,
+   "muestras": 1,
+   "historial": [
+    9.4
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 07:17:01",
+   "slug": "logilink-cable-de-conexion-usb-2-0-tipo-c-macho-a-macho-extraible-y-retractil-pr"
+  },
+  {
+   "producto": "Philips Radio por Internet R8805/10 Dab+ Radio con Spotify Connect (Bluetooth, Temporizador, Alarma Dual",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/philips-radio-por-internet-r880510-dab-radio-con-spotify-connect-bluetooth-temporizador-alarma-dual-panel-de-carga-qi-para-moviles-2129216",
+   "precio_actual": 115.43,
+   "minimo": 115.43,
+   "maximo": 115.43,
+   "media": 115.43,
+   "muestras": 1,
+   "historial": [
+    115.43
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 07:17:01",
+   "slug": "philips-radio-por-internet-r8805-10-dab-radio-con-spotify-connect-bluetooth-temp"
+  },
   {
    "producto": "Death Stranding 2: On the Beach para PS5 en Carrefour",
    "tienda": "Carrefour",
@@ -2470,25 +2623,6 @@
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-23 09:52:41",
    "slug": "hyperx-cloud-flight-2-auriculares-gaming-inalambricos-con-iluminacion-rgb"
-  },
-  {
-   "producto": "INIU Cargador USB C para iPhone, 30W 1-Paquete PD Carga Rápida y Cable 60W",
-   "tienda": "Amazon",
-   "url": "https://www.chollometro.com/ofertas/iniu-cargador-usb-c-para-iphone-30w-1-paquete-pd-carga-rapida-y-cable-60w-2128090",
-   "precio_actual": 9.49,
-   "minimo": 9.49,
-   "maximo": 9.49,
-   "media": 9.49,
-   "muestras": 1,
-   "historial": [
-    9.49
-   ],
-   "puntuacion": null,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-23 09:52:41",
-   "slug": "iniu-cargador-usb-c-para-iphone-30w-1-paquete-pd-carga-rapida-y-cable-60w"
   },
   {
    "producto": "JUOVI Clip Altavoz Bluetooth Portátil Inalámbrico",
