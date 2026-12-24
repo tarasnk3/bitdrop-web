@@ -1,6 +1,25 @@
 {
- "generado": "2026-12-24T08:17:02.061989+00:00",
+ "generado": "2026-12-24T09:17:02.578149+00:00",
  "productos": [
+  {
+   "producto": "Romancing Saga 2 Revenge of the Seven Switch (SP)",
+   "tienda": "TodoConsolas",
+   "url": "https://www.chollometro.com/ofertas/romancing-saga-2-revenge-of-the-seven-switch-sp-2129390",
+   "precio_actual": 19.95,
+   "minimo": 19.95,
+   "maximo": 19.95,
+   "media": 19.95,
+   "muestras": 1,
+   "historial": [
+    19.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 09:17:02",
+   "slug": "romancing-saga-2-revenge-of-the-seven-switch-sp"
+  },
   {
    "producto": "Cooler Master Hyper 212 Black Disipador de CPU",
    "tienda": "Amazon",
