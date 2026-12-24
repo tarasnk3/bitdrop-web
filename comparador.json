@@ -1,6 +1,83 @@
 {
- "generado": "2026-12-24T19:17:02.675000+00:00",
+ "generado": "2026-12-24T20:17:02.053675+00:00",
  "productos": [
+  {
+   "producto": "Báscula de baño digital inteligente Posture FG220LB",
+   "tienda": "Amazon",
+   "url": "https://www.amazon.es/dp/B08839L43J?tag=bitdrop-21",
+   "precio_actual": 23.26,
+   "minimo": 23.26,
+   "maximo": 36.99,
+   "media": 30.12,
+   "muestras": 2,
+   "historial": [
+    36.99,
+    23.26
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 22.8,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 20:17:01",
+   "slug": "bascula-de-bano-digital-inteligente-posture-fg220lb"
+  },
+  {
+   "producto": "Astroneer steam",
+   "tienda": "Steam",
+   "url": "https://www.chollometro.com/ofertas/astroneer-steam-2130038",
+   "precio_actual": 2.99,
+   "minimo": 2.99,
+   "maximo": 2.99,
+   "media": 2.99,
+   "muestras": 1,
+   "historial": [
+    2.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 20:17:01",
+   "slug": "astroneer-steam"
+  },
+  {
+   "producto": "Final Fantasy VII Rebirth PS5",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/final-fantasy-vii-rebirth-ps5-2130043",
+   "precio_actual": 18.99,
+   "minimo": 18.99,
+   "maximo": 18.99,
+   "media": 18.99,
+   "muestras": 1,
+   "historial": [
+    18.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 20:17:01",
+   "slug": "final-fantasy-vii-rebirth-ps5"
+  },
+  {
+   "producto": "PRITTO PRISONER Nintendo Switch",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/pritto-prisoner-2130033",
+   "precio_actual": 0.99,
+   "minimo": 0.99,
+   "maximo": 0.99,
+   "media": 0.99,
+   "muestras": 1,
+   "historial": [
+    0.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 20:17:01",
+   "slug": "pritto-prisoner-nintendo-switch"
+  },
   {
    "producto": "ASUS ROG Eurux GR120 ARGB White Ed. - Ventilador PC Aspas de polímero de cristal líquido",
    "tienda": "Amazon",
