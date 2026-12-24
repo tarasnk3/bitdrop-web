@@ -1,6 +1,82 @@
 {
- "generado": "2026-12-24T10:17:02.055437+00:00",
+ "generado": "2026-12-24T11:17:01.945058+00:00",
  "productos": [
+  {
+   "producto": "Asus Prime B760M-K - Placa base Micro-ATX, socket Intel 1700",
+   "tienda": "Neobyte",
+   "url": "https://www.chollometro.com/ofertas/asus-prime-b760m-k-placa-base-micro-atx-socket-intel-1700-2129563",
+   "precio_actual": 55.9,
+   "minimo": 55.9,
+   "maximo": 55.9,
+   "media": 55.9,
+   "muestras": 1,
+   "historial": [
+    55.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 11:17:01",
+   "slug": "asus-prime-b760m-k-placa-base-micro-atx-socket-intel-1700"
+  },
+  {
+   "producto": "Juguete volador Ball Lite, mini dron con control de movimiento de IA y giro de 360°, dron recargable para",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/juguete-volador-ball-lite-mini-dron-con-control-de-movimiento-de-ia-y-giro-de-360-dron-recargable-para-ninos-y-adultos-2129565",
+   "precio_actual": 27.26,
+   "minimo": 27.26,
+   "maximo": 27.26,
+   "media": 27.26,
+   "muestras": 1,
+   "historial": [
+    27.26
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 11:17:01",
+   "slug": "juguete-volador-ball-lite-mini-dron-con-control-de-movimiento-de-ia-y-giro-de-36"
+  },
+  {
+   "producto": "Mando PS5 - FR TEC Wireless Gamepad Shadow, Compatible con PC, Inalámbrico, Iluminación RGB, Altavoz integrado",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/mando-ps5-fr-tec-wireless-gamepad-shadow-compatible-con-pc-inalambrico-iluminacion-rgb-altavoz-integrado-2129520",
+   "precio_actual": 34.99,
+   "minimo": 34.99,
+   "maximo": 34.99,
+   "media": 34.99,
+   "muestras": 1,
+   "historial": [
+    34.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 11:17:01",
+   "slug": "mando-ps5-fr-tec-wireless-gamepad-shadow-compatible-con-pc-inalambrico-iluminaci"
+  },
+  {
+   "producto": "Playstation Returnal",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/playstation-returnal-2129542",
+   "precio_actual": 36.99,
+   "minimo": 36.99,
+   "maximo": 36.99,
+   "media": 36.99,
+   "muestras": 1,
+   "historial": [
+    36.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 11:17:01",
+   "slug": "playstation-returnal"
+  },
   {
    "producto": "Beats Solo Buds Auriculares inalámbricos - Negro Mate",
    "tienda": "Amazon",
