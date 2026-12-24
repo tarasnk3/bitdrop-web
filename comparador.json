@@ -1,6 +1,25 @@
 {
- "generado": "2026-12-24T20:17:02.053675+00:00",
+ "generado": "2026-12-24T22:17:02.622102+00:00",
  "productos": [
+  {
+   "producto": "Enchufe inteligente Hama Matter 3680 W con control por app y voz",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/enchufe-inteligente-hama-matter-3680-w-con-control-por-app-y-voz-2130054",
+   "precio_actual": 7.94,
+   "minimo": 7.94,
+   "maximo": 7.94,
+   "media": 7.94,
+   "muestras": 1,
+   "historial": [
+    7.94
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-24 22:17:02",
+   "slug": "enchufe-inteligente-hama-matter-3680-w-con-control-por-app-y-voz"
+  },
   {
    "producto": "Báscula de baño digital inteligente Posture FG220LB",
    "tienda": "Amazon",
