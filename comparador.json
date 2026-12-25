@@ -1,6 +1,25 @@
 {
- "generado": "2026-12-25T00:17:02.004544+00:00",
+ "generado": "2026-12-25T08:17:01.871019+00:00",
  "productos": [
+  {
+   "producto": "Altavoz Bluetooth Marshall EMBERTON III, Potencia 96W, Bluetooth 5.3, - Negro",
+   "tienda": "Carrefour",
+   "url": "https://www.chollometro.com/ofertas/altavoz-bluetooth-marshall-emberton-iii-potencia-96w-bluetooth-53-negro-2130240",
+   "precio_actual": 109.0,
+   "minimo": 109.0,
+   "maximo": 109.0,
+   "media": 109.0,
+   "muestras": 1,
+   "historial": [
+    109.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 08:17:01",
+   "slug": "altavoz-bluetooth-marshall-emberton-iii-potencia-96w-bluetooth-5-3-negro"
+  },
   {
    "producto": "ASUS PRIME H610M-E-CSM LAN Gigabit ATX 24 pines Intel H610 LGA 1700 2 ranuras M.2 Placa base",
    "tienda": "PowerPlanetOnline",
