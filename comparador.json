@@ -1,6 +1,63 @@
 {
- "generado": "2026-12-25T08:17:01.871019+00:00",
+ "generado": "2026-12-25T09:17:02.106301+00:00",
  "productos": [
+  {
+   "producto": "Gardena Programador inteligente del control del agua. Compatible con Smart Home, Riego confiable, Datos de",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/gardena-programador-smart-water-control-compatible-con-smart-home-riego-confiable-datos-de-medicion-2130318",
+   "precio_actual": 52.86,
+   "minimo": 52.86,
+   "maximo": 52.86,
+   "media": 52.86,
+   "muestras": 1,
+   "historial": [
+    52.86
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 09:17:02",
+   "slug": "gardena-programador-inteligente-del-control-del-agua-compatible-con-smart-home-r"
+  },
+  {
+   "producto": "Google Fitbit Sense 2, el smartwatch",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/google-fitbit-sense-2-el-smartwatch-2130292",
+   "precio_actual": 152.24,
+   "minimo": 152.24,
+   "maximo": 152.24,
+   "media": 152.24,
+   "muestras": 1,
+   "historial": [
+    152.24
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 09:17:02",
+   "slug": "google-fitbit-sense-2-el-smartwatch"
+  },
+  {
+   "producto": "Microsoft Surface Laptop 7 13,8\" Intel Core Ultra 5 236V 16GB RAM 256GB SSD 5G/LTE W11 Pro",
+   "tienda": "Electrónica Vicente",
+   "url": "https://www.chollometro.com/ofertas/microsoft-surface-laptop-7-138-intel-core-ultra-5-236v-16gb-ram-256gb-ssd-5glte-w11-pro-2130304",
+   "precio_actual": 1206.0,
+   "minimo": 1206.0,
+   "maximo": 1206.0,
+   "media": 1206.0,
+   "muestras": 1,
+   "historial": [
+    1206.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 09:17:02",
+   "slug": "microsoft-surface-laptop-7-13-8-intel-core-ultra-5-236v-16gb-ram-256gb-ssd-5g-lt"
+  },
   {
    "producto": "Altavoz Bluetooth Marshall EMBERTON III, Potencia 96W, Bluetooth 5.3, - Negro",
    "tienda": "Carrefour",
