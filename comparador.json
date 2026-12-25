@@ -1,6 +1,234 @@
 {
- "generado": "2026-12-25T21:17:02.105651+00:00",
+ "generado": "2026-12-25T22:17:01.907332+00:00",
  "productos": [
+  {
+   "producto": "Asetek SimSports Forte GT Button Box, botonera GT para volante de simracing",
+   "tienda": "Coolmod",
+   "url": "https://www.chollometro.com/ofertas/asetek-simsports-forte-gt-button-box-botonera-gt-para-volante-de-simracing-2130953",
+   "precio_actual": 224.95,
+   "minimo": 224.95,
+   "maximo": 224.95,
+   "media": 224.95,
+   "muestras": 1,
+   "historial": [
+    224.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 22:17:01",
+   "slug": "asetek-simsports-forte-gt-button-box-botonera-gt-para-volante-de-simracing"
+  },
+  {
+   "producto": "Caja HTPC SilverStone Grandia GD06B de sobremesa, formato horizontal para placas Micro-ATX",
+   "tienda": "Alternate",
+   "url": "https://www.chollometro.com/ofertas/caja-htpc-silverstone-grandia-gd06b-de-sobremesa-formato-horizontal-para-placas-micro-atx-2130949",
+   "precio_actual": 142.9,
+   "minimo": 142.9,
+   "maximo": 142.9,
+   "media": 142.9,
+   "muestras": 1,
+   "historial": [
+    142.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 22:17:01",
+   "slug": "caja-htpc-silverstone-grandia-gd06b-de-sobremesa-formato-horizontal-para-placas"
+  },
+  {
+   "producto": "Disipador CPU AM5 \"Cooler Master Hyper 212\"",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/disipador-cpu-am5-cooler-master-hyper-212-2130946",
+   "precio_actual": 13.16,
+   "minimo": 13.16,
+   "maximo": 13.16,
+   "media": 13.16,
+   "muestras": 1,
+   "historial": [
+    13.16
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 22:17:01",
+   "slug": "disipador-cpu-am5-cooler-master-hyper-212"
+  },
+  {
+   "producto": "Mini proyector portátil AKIYO O1 con WiFi, Bluetooth, HDMI y resolución HD 720p",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/mini-proyector-portatil-akiyo-o1-con-wifi-bluetooth-hdmi-y-resolucion-hd-720p-2130941",
+   "precio_actual": 45.99,
+   "minimo": 45.99,
+   "maximo": 45.99,
+   "media": 45.99,
+   "muestras": 1,
+   "historial": [
+    45.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 22:17:01",
+   "slug": "mini-proyector-portatil-akiyo-o1-con-wifi-bluetooth-hdmi-y-resolucion-hd-720p"
+  },
+  {
+   "producto": "Monster Auriculares Bluetooth MS-Persona4 con Cancelación Activa de Ruido, 70 Horas, Bluetooth 6.0, 3 Modos",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/monster-auriculares-bluetooth-ms-persona4-con-cancelacion-activa-de-ruido-70-horas-bluetooth-60-3-modos-de-musica-diseno-plegable-2130929",
+   "precio_actual": 38.69,
+   "minimo": 38.69,
+   "maximo": 38.69,
+   "media": 38.69,
+   "muestras": 1,
+   "historial": [
+    38.69
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 22:17:01",
+   "slug": "monster-auriculares-bluetooth-ms-persona4-con-cancelacion-activa-de-ruido-70-hor"
+  },
+  {
+   "producto": "Pendrive Lexar E31 de 128 GB USB 3.2 Gen 1, metálico y con velocidad de hasta 100 MB/s",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/pendrive-lexar-e31-de-128-gb-usb-32-gen-1-metalico-y-con-velocidad-de-hasta-100-mbs-2130945",
+   "precio_actual": 19.99,
+   "minimo": 19.99,
+   "maximo": 19.99,
+   "media": 19.99,
+   "muestras": 1,
+   "historial": [
+    19.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 22:17:01",
+   "slug": "pendrive-lexar-e31-de-128-gb-usb-3-2-gen-1-metalico-y-con-velocidad-de-hasta-100"
+  },
+  {
+   "producto": "Placa AM4 \"Asus TUF GAMING B550M-PLUS\"",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/placa-am4-asus-tuf-gaming-b550m-plus-2130950",
+   "precio_actual": 109.99,
+   "minimo": 109.99,
+   "maximo": 109.99,
+   "media": 109.99,
+   "muestras": 1,
+   "historial": [
+    109.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 22:17:01",
+   "slug": "placa-am4-asus-tuf-gaming-b550m-plus"
+  },
+  {
+   "producto": "Refrigeración líquida \"MSI MAG CORELIQUID A13 240 ARGB\"",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/refrigeracion-liquida-msi-mag-coreliquid-a13-240-argb-2130956",
+   "precio_actual": 48.99,
+   "minimo": 48.99,
+   "maximo": 48.99,
+   "media": 48.99,
+   "muestras": 1,
+   "historial": [
+    48.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 22:17:01",
+   "slug": "refrigeracion-liquida-msi-mag-coreliquid-a13-240-argb"
+  },
+  {
+   "producto": "Tarjeta MicroSDXC Silicon Power SP512GBSTXDU3V20AB 512GB 100MB/s UHS-I U3 V30",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/tarjeta-microsdxc-silicon-power-sp512gbstxdu3v20ab-512gb-100mbs-uhs-i-u3-v30-2130947",
+   "precio_actual": 82.28,
+   "minimo": 82.28,
+   "maximo": 82.28,
+   "media": 82.28,
+   "muestras": 1,
+   "historial": [
+    82.28
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 22:17:01",
+   "slug": "tarjeta-microsdxc-silicon-power-sp512gbstxdu3v20ab-512gb-100mb-s-uhs-i-u3-v30"
+  },
+  {
+   "producto": "UGREEN Revodok Pro 1061 – Hub USB-C 6 en 1 con HDMI 4K, Ethernet Gigabit y carga de 100 W",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/ugreen-revodok-pro-1061-hub-usb-c-6-en-1-con-hdmi-4k-ethernet-gigabit-y-carga-de-100-w-2130937",
+   "precio_actual": 25.26,
+   "minimo": 25.26,
+   "maximo": 25.26,
+   "media": 25.26,
+   "muestras": 1,
+   "historial": [
+    25.26
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 22:17:01",
+   "slug": "ugreen-revodok-pro-1061-hub-usb-c-6-en-1-con-hdmi-4k-ethernet-gigabit-y-carga-de"
+  },
+  {
+   "producto": "Wacky Wheels (Steam)",
+   "tienda": "Steam",
+   "url": "https://www.chollometro.com/ofertas/wacky-wheels-steam-2130942",
+   "precio_actual": 0.84,
+   "minimo": 0.84,
+   "maximo": 0.84,
+   "media": 0.84,
+   "muestras": 1,
+   "historial": [
+    0.84
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 22:17:01",
+   "slug": "wacky-wheels-steam"
+  },
+  {
+   "producto": "Wonder Boy: The Dragon's Trap (Steam)",
+   "tienda": "Steam",
+   "url": "https://www.chollometro.com/ofertas/wonder-boy-the-dragons-trap-steam-2130923",
+   "precio_actual": 3.99,
+   "minimo": 3.99,
+   "maximo": 3.99,
+   "media": 3.99,
+   "muestras": 1,
+   "historial": [
+    3.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 22:17:01",
+   "slug": "wonder-boy-the-dragon-s-trap-steam"
+  },
   {
    "producto": "Shark StainStriker PX200EUT Limpiatapicerías portátil 450W",
    "tienda": "Amazon",
