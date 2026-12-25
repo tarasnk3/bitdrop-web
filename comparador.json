@@ -1,6 +1,120 @@
 {
- "generado": "2026-12-25T16:17:02.805392+00:00",
+ "generado": "2026-12-25T17:17:02.143570+00:00",
  "productos": [
+  {
+   "producto": "Barra de sonido JBL Bar 500MK2 5.1 con subwoofer inalámbrico (750 W, Dolby Atmos, Wi-Fi)",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/barra-de-sonido-jbl-bar-500mk2-51-con-subwoofer-inalambrico-750-w-dolby-atmos-wi-fi-2130703",
+   "precio_actual": 399.99,
+   "minimo": 399.99,
+   "maximo": 399.99,
+   "media": 399.99,
+   "muestras": 1,
+   "historial": [
+    399.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 17:17:02",
+   "slug": "barra-de-sonido-jbl-bar-500mk2-5-1-con-subwoofer-inalambrico-750-w-dolby-atmos-w"
+  },
+  {
+   "producto": "Prince of Persia: The Lost Crown | Xbox One/Series X | Formato Físico",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/prince-of-persia-the-lost-crown-xbox-oneseries-x-formato-fisico-2130698",
+   "precio_actual": 15.99,
+   "minimo": 15.99,
+   "maximo": 15.99,
+   "media": 15.99,
+   "muestras": 1,
+   "historial": [
+    15.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 17:17:02",
+   "slug": "prince-of-persia-the-lost-crown-xbox-one-series-x-formato-fisico"
+  },
+  {
+   "producto": "THE NIGHTMARE BOX - VOL 3 - PlayStation 5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/the-nightmare-box-vol-3-playstation-5-2130689",
+   "precio_actual": 25.07,
+   "minimo": 25.07,
+   "maximo": 25.07,
+   "media": 25.07,
+   "muestras": 1,
+   "historial": [
+    25.07
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 17:17:02",
+   "slug": "the-nightmare-box-vol-3-playstation-5"
+  },
+  {
+   "producto": "Transmisor y Receptor HDMI inalámbrico con Carga rápida PD 3.0, Adaptador de Pantalla inalámbrico USB C 5 GHz",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/transmisor-y-receptor-hdmi-inalambrico-con-carga-rapida-pd-30-adaptador-de-pantalla-inalambrico-usb-c-5-ghz-2130701",
+   "precio_actual": 17.13,
+   "minimo": 17.13,
+   "maximo": 17.13,
+   "media": 17.13,
+   "muestras": 1,
+   "historial": [
+    17.13
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 17:17:02",
+   "slug": "transmisor-y-receptor-hdmi-inalambrico-con-carga-rapida-pd-3-0-adaptador-de-pant"
+  },
+  {
+   "producto": "Transmisor y Receptor HDMI Inalámbrico USB-C SUIDEK 5 GHz (1080P, hasta 30 m)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/transmisor-y-receptor-hdmi-inalambrico-usb-c-suidek-5-ghz-1080p-hasta-30-m-2130712",
+   "precio_actual": 16.0,
+   "minimo": 16.0,
+   "maximo": 16.0,
+   "media": 16.0,
+   "muestras": 1,
+   "historial": [
+    16.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 17:17:02",
+   "slug": "transmisor-y-receptor-hdmi-inalambrico-usb-c-suidek-5-ghz-1080p-hasta-30-m"
+  },
+  {
+   "producto": "Xiaomi 18 Pro MAX 12+512 GB Rojo con Pantalla Trasera",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/xiaomi-18-pro-max-12512-gb-rojo-con-pantalla-trasera-2130704",
+   "precio_actual": 1299.0,
+   "minimo": 1299.0,
+   "maximo": 1299.0,
+   "media": 1299.0,
+   "muestras": 1,
+   "historial": [
+    1299.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 17:17:02",
+   "slug": "xiaomi-18-pro-max-12-512-gb-rojo-con-pantalla-trasera"
+  },
   {
    "producto": "Dig, Drive, and Discover Bundle: 8 juegos indie para PC",
    "tienda": "Humble Bundle",
