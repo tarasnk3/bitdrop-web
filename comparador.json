@@ -1,6 +1,63 @@
 {
- "generado": "2026-12-25T19:17:02.785415+00:00",
+ "generado": "2026-12-25T20:17:02.349813+00:00",
  "productos": [
+  {
+   "producto": "HP Cartucho de Tóner Original 15X Negro",
+   "tienda": "bixoto",
+   "url": "https://www.chollometro.com/ofertas/hp-cartucho-de-toner-original-15x-negro-2130843",
+   "precio_actual": 70.99,
+   "minimo": 70.99,
+   "maximo": 70.99,
+   "media": 70.99,
+   "muestras": 1,
+   "historial": [
+    70.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 20:17:02",
+   "slug": "hp-cartucho-de-toner-original-15x-negro"
+  },
+  {
+   "producto": "JBL Junior 320 BT, Auriculares Supraaurales para Niños, Violeta (varios colores)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/jbl-junior-320-bt-auriculares-supraaurales-para-ninos-violeta-varios-colores-2130856",
+   "precio_actual": 40.0,
+   "minimo": 40.0,
+   "maximo": 40.0,
+   "media": 40.0,
+   "muestras": 1,
+   "historial": [
+    40.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 20:17:02",
+   "slug": "jbl-junior-320-bt-auriculares-supraaurales-para-ninos-violeta-varios-colores"
+  },
+  {
+   "producto": "Monitor - Philips 499P9H, 48.8\" Ultra Wide 5K, SuperWide 32:9, 5 ms, Altavoces integrados, HDR400, LowBlue",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/monitor-philips-499p9h-488-ultra-wide-5k-superwide-329-5-ms-altavoces-integrados-hdr400-lowblue-usb-c-hdmi-2130857",
+   "precio_actual": 692.37,
+   "minimo": 692.37,
+   "maximo": 692.37,
+   "media": 692.37,
+   "muestras": 1,
+   "historial": [
+    692.37
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 20:17:02",
+   "slug": "monitor-philips-499p9h-48-8-ultra-wide-5k-superwide-32-9-5-ms-altavoces-integrad"
+  },
   {
    "producto": "Cargador Carga Rápida 25W USB-C PD 3.0 PPS con Cable USB-C de 1,8 m",
    "tienda": "Amazon",
