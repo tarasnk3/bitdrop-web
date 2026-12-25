@@ -1,6 +1,82 @@
 {
- "generado": "2026-12-25T14:17:02.216148+00:00",
+ "generado": "2026-12-25T15:17:01.928286+00:00",
  "productos": [
+  {
+   "producto": "Audio-Technica ATH-M20X Auriculares de estudio dinámicos cerrados circumaurales negros",
+   "tienda": "Outlet PC",
+   "url": "https://www.chollometro.com/ofertas/audio-technica-ath-m20x-auriculares-de-estudio-dinamicos-cerrados-circumaurales-negros-2130388",
+   "precio_actual": 29.99,
+   "minimo": 29.99,
+   "maximo": 29.99,
+   "media": 29.99,
+   "muestras": 1,
+   "historial": [
+    29.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 15:17:01",
+   "slug": "audio-technica-ath-m20x-auriculares-de-estudio-dinamicos-cerrados-circumaurales"
+  },
+  {
+   "producto": "Captain Tsubasa 2: World Fighters PS5 Premium Edition",
+   "tienda": "Bandai",
+   "url": "https://www.chollometro.com/ofertas/captain-tsubasa-2-world-fighters-ps5-2130609",
+   "precio_actual": 69.99,
+   "minimo": 69.99,
+   "maximo": 69.99,
+   "media": 69.99,
+   "muestras": 1,
+   "historial": [
+    69.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 15:17:01",
+   "slug": "captain-tsubasa-2-world-fighters-ps5-premium-edition"
+  },
+  {
+   "producto": "KSIX Cargador GaN 100W multipuerto con 2 USB-C y 1 USB-A, PPS y Power Delivery 3.0",
+   "tienda": "tradeinn",
+   "url": "https://www.chollometro.com/ofertas/ksix-cargador-gan-100w-multipuerto-con-2-usb-c-y-1-usb-a-pps-y-power-delivery-30-2130615",
+   "precio_actual": 23.49,
+   "minimo": 23.49,
+   "maximo": 23.49,
+   "media": 23.49,
+   "muestras": 1,
+   "historial": [
+    23.49
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 15:17:01",
+   "slug": "ksix-cargador-gan-100w-multipuerto-con-2-usb-c-y-1-usb-a-pps-y-power-delivery-3"
+  },
+  {
+   "producto": "Monitor BenQ MOBIUZ EX271 27\" IPS FullHD 180Hz HDR400 FreeSync con altavoces",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/monitor-benq-mobiuz-ex271-27-ips-fullhd-180hz-hdr400-freesync-con-altavoces-minimo-historico-2130628",
+   "precio_actual": 119.56,
+   "minimo": 119.56,
+   "maximo": 119.56,
+   "media": 119.56,
+   "muestras": 1,
+   "historial": [
+    119.56
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 15:17:01",
+   "slug": "monitor-benq-mobiuz-ex271-27-ips-fullhd-180hz-hdr400-freesync-con-altavoces"
+  },
   {
    "producto": "Teclado inalámbrico Logitech MX Keys Mini",
    "tienda": "Amazon",
