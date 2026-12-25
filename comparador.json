@@ -1,6 +1,63 @@
 {
- "generado": "2026-12-25T11:17:02.298127+00:00",
+ "generado": "2026-12-25T12:17:02.631389+00:00",
  "productos": [
+  {
+   "producto": "CULLMANN PRIMAX 380 Trípode cremallera cabezal 3 direcciones plegado 66 159",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/cullmann-primax-380-tripode-cremallera-cabezal-3-direcciones-plegado-66-159-2130521",
+   "precio_actual": 13.59,
+   "minimo": 13.59,
+   "maximo": 13.59,
+   "media": 13.59,
+   "muestras": 1,
+   "historial": [
+    13.59
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 12:17:02",
+   "slug": "cullmann-primax-380-tripode-cremallera-cabezal-3-direcciones-plegado-66-159"
+  },
+  {
+   "producto": "Dying Light 2 Stay Human - Reloaded Edition (PC) Código de Steam GLOBAL",
+   "tienda": "Eneba",
+   "url": "https://www.chollometro.com/ofertas/dying-light-2-stay-human-reloaded-edition-pc-codigo-de-steam-global-2130533",
+   "precio_actual": 3.81,
+   "minimo": 3.81,
+   "maximo": 3.81,
+   "media": 3.81,
+   "muestras": 1,
+   "historial": [
+    3.81
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 12:17:02",
+   "slug": "dying-light-2-stay-human-reloaded-edition-pc-codigo-de-steam-global"
+  },
+  {
+   "producto": "Mars Gaming MC-LCDX, Caja Gaming ATX, Pantalla IPS 9.16\" Integrada y Conexión HDMI, Cristal Templado",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/mars-gaming-mc-lcdx-caja-gaming-atx-pantalla-ips-916-integrada-y-conexion-hdmi-cristal-templado-continuo-panel-inferior-full-mesh-2130518",
+   "precio_actual": 112.59,
+   "minimo": 112.59,
+   "maximo": 112.59,
+   "media": 112.59,
+   "muestras": 1,
+   "historial": [
+    112.59
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 12:17:02",
+   "slug": "mars-gaming-mc-lcdx-caja-gaming-atx-pantalla-ips-9-16-integrada-y-conexion-hdmi"
+  },
   {
    "producto": "Cable de red Cat 6 – Ethernet S/FTP RJ45. 15 metros",
    "tienda": "Amazon",
