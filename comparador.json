@@ -1,6 +1,84 @@
 {
- "generado": "2026-12-25T18:17:02.926619+00:00",
+ "generado": "2026-12-25T19:17:02.785415+00:00",
  "productos": [
+  {
+   "producto": "Cargador Carga Rápida 25W USB-C PD 3.0 PPS con Cable USB-C de 1,8 m",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/cargador-carga-rapida-25w-usb-c-pd-30-pps-con-cable-usb-c-de-18-m-2130775",
+   "precio_actual": 6.99,
+   "minimo": 6.99,
+   "maximo": 6.99,
+   "media": 6.99,
+   "muestras": 1,
+   "historial": [
+    6.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 19:17:02",
+   "slug": "cargador-carga-rapida-25w-usb-c-pd-3-0-pps-con-cable-usb-c-de-1-8-m"
+  },
+  {
+   "producto": "EasySMX X15 Mando PC Inalámbrico con Luz RGB",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/easysmx-x15-mando-pc-inalambrico-con-luz-rgb-gamepad-hall-joystick-y-trigger-1000mah-bateria-recargable-para-pcswitchmoviltableta-2130781",
+   "precio_actual": 28.49,
+   "minimo": 28.49,
+   "maximo": 28.49,
+   "media": 28.49,
+   "muestras": 1,
+   "historial": [
+    28.49
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 19:17:02",
+   "slug": "easysmx-x15-mando-pc-inalambrico-con-luz-rgb"
+  },
+  {
+   "producto": "The Last of Us Part II - Standard Edition [PlayStation 4] (Uncut)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/the-last-of-us-part-ii-standard-edition-playstation-4-uncut-2130771",
+   "precio_actual": 14.65,
+   "minimo": 14.65,
+   "maximo": 16.28,
+   "media": 15.46,
+   "muestras": 2,
+   "historial": [
+    16.28,
+    14.65
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 5.2,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 19:17:02",
+   "slug": "the-last-of-us-part-ii-standard-edition-playstation-4-uncut"
+  },
+  {
+   "producto": "Thermaltake GR300, Kart Simulator Cockpit, Snow",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/thermaltake-gr300-kart-simulator-cockpit-snow-2130794",
+   "precio_actual": 332.83,
+   "minimo": 332.83,
+   "maximo": 355.91,
+   "media": 344.37,
+   "muestras": 2,
+   "historial": [
+    355.91,
+    332.83
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 3.4,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 19:17:02",
+   "slug": "thermaltake-gr300-kart-simulator-cockpit-snow"
+  },
   {
    "producto": "Intel CM8071504821107 Core i5-13400F procesador 20 MB Smart Cache Tray",
    "tienda": "senetic",
@@ -3826,25 +3904,6 @@
    "slug": "soporte-monitor-brazo-base-pantalla-escritorio-17-36-vesa-75-100"
   },
   {
-   "producto": "The Last of Us Part II - Standard Edition [PlayStation 4] (Uncut)",
-   "tienda": "Amazon",
-   "url": "https://www.chollometro.com/ofertas/the-last-of-us-part-ii-standard-edition-playstation-4-uncut-2128591",
-   "precio_actual": 16.28,
-   "minimo": 16.28,
-   "maximo": 16.28,
-   "media": 16.28,
-   "muestras": 1,
-   "historial": [
-    16.28
-   ],
-   "puntuacion": null,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-23 16:17:01",
-   "slug": "the-last-of-us-part-ii-standard-edition-playstation-4-uncut"
-  },
-  {
    "producto": "Thermaltake View 170 WS ARGB | Caja Micro ATX",
    "tienda": "Amazon",
    "url": "https://www.chollometro.com/ofertas/thermaltake-view-170-ws-argb-caja-micro-atx-2128566",
@@ -5383,25 +5442,6 @@
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-23 07:17:02",
    "slug": "the-walking-dead-streets-of-survival-nintendo-switch-2"
-  },
-  {
-   "producto": "Thermaltake GR300, Kart Simulator Cockpit, Snow",
-   "tienda": "Amazon",
-   "url": "https://www.chollometro.com/ofertas/thermaltake-gr300-kart-simulator-cockpit-snow-2127925",
-   "precio_actual": 355.91,
-   "minimo": 355.91,
-   "maximo": 355.91,
-   "media": 355.91,
-   "muestras": 1,
-   "historial": [
-    355.91
-   ],
-   "puntuacion": null,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-23 07:17:02",
-   "slug": "thermaltake-gr300-kart-simulator-cockpit-snow"
   },
   {
    "producto": "Amazon Echo Spot",
