@@ -1,6 +1,64 @@
 {
- "generado": "2026-12-25T12:17:02.631389+00:00",
+ "generado": "2026-12-25T13:17:02.454701+00:00",
  "productos": [
+  {
+   "producto": "Dying Light 2 Stay Human - Reloaded Edition (PC) Código de Steam GLOBAL",
+   "tienda": "Eneba",
+   "url": "https://www.chollometro.com/ofertas/dying-light-2-stay-human-reloaded-edition-pc-codigo-de-steam-global-2130533",
+   "precio_actual": 4.64,
+   "minimo": 3.81,
+   "maximo": 4.64,
+   "media": 4.22,
+   "muestras": 2,
+   "historial": [
+    3.81,
+    4.64
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": -10.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 13:17:02",
+   "slug": "dying-light-2-stay-human-reloaded-edition-pc-codigo-de-steam-global"
+  },
+  {
+   "producto": "Rayman: 30th Anniversary Edition",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/rayman-30th-anniversary-edition-2130559",
+   "precio_actual": 11.99,
+   "minimo": 11.99,
+   "maximo": 11.99,
+   "media": 11.99,
+   "muestras": 1,
+   "historial": [
+    11.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 13:17:02",
+   "slug": "rayman-30th-anniversary-edition"
+  },
+  {
+   "producto": "Ventilador Nfortec Draco X 140mm ARGB Negro (mínimo histórico)",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/ventilador-nfortec-draco-x-140mm-argb-negro-minimo-historico-2130563",
+   "precio_actual": 8.95,
+   "minimo": 8.95,
+   "maximo": 8.95,
+   "media": 8.95,
+   "muestras": 1,
+   "historial": [
+    8.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 13:17:02",
+   "slug": "ventilador-nfortec-draco-x-140mm-argb-negro-minimo-historico"
+  },
   {
    "producto": "CULLMANN PRIMAX 380 Trípode cremallera cabezal 3 direcciones plegado 66 159",
    "tienda": "Amazon",
@@ -19,25 +77,6 @@
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-25 12:17:02",
    "slug": "cullmann-primax-380-tripode-cremallera-cabezal-3-direcciones-plegado-66-159"
-  },
-  {
-   "producto": "Dying Light 2 Stay Human - Reloaded Edition (PC) Código de Steam GLOBAL",
-   "tienda": "Eneba",
-   "url": "https://www.chollometro.com/ofertas/dying-light-2-stay-human-reloaded-edition-pc-codigo-de-steam-global-2130533",
-   "precio_actual": 3.81,
-   "minimo": 3.81,
-   "maximo": 3.81,
-   "media": 3.81,
-   "muestras": 1,
-   "historial": [
-    3.81
-   ],
-   "puntuacion": null,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-25 12:17:02",
-   "slug": "dying-light-2-stay-human-reloaded-edition-pc-codigo-de-steam-global"
   },
   {
    "producto": "Mars Gaming MC-LCDX, Caja Gaming ATX, Pantalla IPS 9.16\" Integrada y Conexión HDMI, Cristal Templado",
