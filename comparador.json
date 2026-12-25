@@ -1,6 +1,197 @@
 {
- "generado": "2026-12-24T23:17:02.264193+00:00",
+ "generado": "2026-12-25T00:17:02.004544+00:00",
  "productos": [
+  {
+   "producto": "ASUS PRIME H610M-E-CSM LAN Gigabit ATX 24 pines Intel H610 LGA 1700 2 ranuras M.2 Placa base",
+   "tienda": "PowerPlanetOnline",
+   "url": "https://www.chollometro.com/ofertas/asus-prime-h610m-e-csm-lan-gigabit-atx-24-pines-intel-h610-lga-1700-2-ranuras-m2-placa-base-2130136",
+   "precio_actual": 35.95,
+   "minimo": 35.95,
+   "maximo": 35.95,
+   "media": 35.95,
+   "muestras": 1,
+   "historial": [
+    35.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 00:17:01",
+   "slug": "asus-prime-h610m-e-csm-lan-gigabit-atx-24-pines-intel-h610-lga-1700-2-ranuras-m"
+  },
+  {
+   "producto": "BANDAI NAMCO Entertainment Cyberpunk 2077: Ultimate Edition (Switch 2)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/bandai-namco-entertainment-cyberpunk-2077-ultimate-edition-switch-2-2130125",
+   "precio_actual": 39.95,
+   "minimo": 39.95,
+   "maximo": 39.95,
+   "media": 39.95,
+   "muestras": 1,
+   "historial": [
+    39.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 00:17:01",
+   "slug": "bandai-namco-entertainment-cyberpunk-2077-ultimate-edition-switch-2"
+  },
+  {
+   "producto": "DELTACO GAMING PM80 - Ratón óptico para Videojuegos",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/deltaco-gaming-pm80-raton-optico-para-videojuegos-2130097",
+   "precio_actual": 42.9,
+   "minimo": 42.9,
+   "maximo": 42.9,
+   "media": 42.9,
+   "muestras": 1,
+   "historial": [
+    42.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 00:17:01",
+   "slug": "deltaco-gaming-pm80-raton-optico-para-videojuegos"
+  },
+  {
+   "producto": "Mando PowerA Advantage para Nintendo Switch 2 cable USB 3 m negro botones programables",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/mando-powera-advantage-para-nintendo-switch-2-cable-usb-3-m-negro-botones-programables-2130127",
+   "precio_actual": 19.99,
+   "minimo": 19.99,
+   "maximo": 19.99,
+   "media": 19.99,
+   "muestras": 1,
+   "historial": [
+    19.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 00:17:01",
+   "slug": "mando-powera-advantage-para-nintendo-switch-2-cable-usb-3-m-negro-botones-progra"
+  },
+  {
+   "producto": "OPPO Reno16 5G 8GB 512GB 6.32\" Negro Púrpura Incluye Enco X3s, Funda y Cargador 80W",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/oppo-reno16-5g-8gb-512gb-632-negro-purpura-incluye-enco-x3s-funda-y-cargador-80w-2130124",
+   "precio_actual": 499.99,
+   "minimo": 499.99,
+   "maximo": 499.99,
+   "media": 499.99,
+   "muestras": 1,
+   "historial": [
+    499.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 00:17:01",
+   "slug": "oppo-reno16-5g-8gb-512gb-6-32-negro-purpura-incluye-enco-x3s-funda-y-cargador-80"
+  },
+  {
+   "producto": "OPPO Reno16 F 5G 8GB 256GB 6,57\" Blanco Incluye Funda y Cargador 45W",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/oppo-reno16-f-5g-8gb-256gb-657-blanco-incluye-funda-y-cargador-45w-2130128",
+   "precio_actual": 298.99,
+   "minimo": 298.99,
+   "maximo": 298.99,
+   "media": 298.99,
+   "muestras": 1,
+   "historial": [
+    298.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 00:17:01",
+   "slug": "oppo-reno16-f-5g-8gb-256gb-6-57-blanco-incluye-funda-y-cargador-45w"
+  },
+  {
+   "producto": "Paladone Luz máscara Pennywise con sensor, con licencia oficial",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/paladone-luz-mascara-pennywise-con-sensor-con-licencia-oficial-2130126",
+   "precio_actual": 26.0,
+   "minimo": 26.0,
+   "maximo": 26.0,
+   "media": 26.0,
+   "muestras": 1,
+   "historial": [
+    26.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 00:17:01",
+   "slug": "paladone-luz-mascara-pennywise-con-sensor-con-licencia-oficial"
+  },
+  {
+   "producto": "Placa Base Asus Prime H610M-A-CSM D5 Socket 1700 | Micro ATX | DDR5 | 2x M.2, PCIe 4.0, HDMI 2.1, DP y VGA",
+   "tienda": "Coolmod",
+   "url": "https://www.chollometro.com/ofertas/placa-base-asus-prime-h610m-a-csm-d5-socket-1700-micro-atx-ddr5-2x-m2-pcie-40-hdmi-21-dp-y-vga-2130123",
+   "precio_actual": 35.95,
+   "minimo": 35.95,
+   "maximo": 45.56,
+   "media": 40.76,
+   "muestras": 2,
+   "historial": [
+    45.56,
+    35.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 11.8,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 00:17:01",
+   "slug": "placa-base-asus-prime-h610m-a-csm-d5-socket-1700-micro-atx-ddr5-2x-m-2-pcie-4-0"
+  },
+  {
+   "producto": "Placa Base ASUS PRIME H610M-E-CSM (LGA 1700, DDR5 hasta 96GB, 2x M.2, Micro-ATX) |",
+   "tienda": "LIFE Informática",
+   "url": "https://www.chollometro.com/ofertas/placa-base-asus-prime-h610m-e-csm-lga-1700-ddr5-hasta-96gb-2x-m2-micro-atx-2130120",
+   "precio_actual": 33.26,
+   "minimo": 33.26,
+   "maximo": 33.26,
+   "media": 33.26,
+   "muestras": 1,
+   "historial": [
+    33.26
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 00:17:01",
+   "slug": "placa-base-asus-prime-h610m-e-csm-lga-1700-ddr5-hasta-96gb-2x-m-2-micro-atx"
+  },
+  {
+   "producto": "Sony BRAVIA 2 II 65 Pulgadas TV 4K Smart TV (Google TV), Procesador X1, Escalado 4K, Dolby Atmos y DTS:X",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/sony-bravia-2-ii-65-pulgadas-tv-4k-smart-tv-google-tv-procesador-x1-escalado-4k-dolby-atmos-y-dtsx-compatible-con-ps5-65s20m2-2130098",
+   "precio_actual": 673.69,
+   "minimo": 673.69,
+   "maximo": 673.69,
+   "media": 673.69,
+   "muestras": 1,
+   "historial": [
+    673.69
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 00:17:01",
+   "slug": "sony-bravia-2-ii-65-pulgadas-tv-4k-smart-tv-google-tv-procesador-x1-escalado-4k"
+  },
   {
    "producto": "ASUS ROG Ryujin III WB White Edition",
    "tienda": "Amazon",
@@ -3574,25 +3765,6 @@
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-23 11:46:36",
    "slug": "octopath-traveler-ii-ps5"
-  },
-  {
-   "producto": "Placa Base Asus Prime H610M-A-CSM D5 Socket 1700 | Micro ATX | DDR5 | 2x M.2, PCIe 4.0, HDMI 2.1, DP y VGA",
-   "tienda": "Appinformatica",
-   "url": "https://www.chollometro.com/ofertas/placa-base-asus-prime-h610m-a-csm-d5-socket-1700-micro-atx-ddr5-2x-m2-pcie-40-hdmi-21-dp-y-vga-2128272",
-   "precio_actual": 45.56,
-   "minimo": 45.56,
-   "maximo": 45.56,
-   "media": 45.56,
-   "muestras": 1,
-   "historial": [
-    45.56
-   ],
-   "puntuacion": null,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-23 11:46:36",
-   "slug": "placa-base-asus-prime-h610m-a-csm-d5-socket-1700-micro-atx-ddr5-2x-m-2-pcie-4-0"
   },
   {
    "producto": "Placa Base Asus PRIME H610M-A WIFI LGA 1700 DDR5 | Chipset Intel H610 | micro ATX | x2 M.2",
