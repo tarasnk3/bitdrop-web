@@ -1,6 +1,102 @@
 {
- "generado": "2026-12-25T20:17:02.349813+00:00",
+ "generado": "2026-12-25T21:17:02.105651+00:00",
  "productos": [
+  {
+   "producto": "Shark StainStriker PX200EUT Limpiatapicerías portátil 450W",
+   "tienda": "Amazon",
+   "url": "https://www.amazon.es/dp/B0CXMC73YV?tag=bitdrop-21",
+   "precio_actual": 90.04,
+   "minimo": 90.04,
+   "maximo": 129.0,
+   "media": 109.52,
+   "muestras": 2,
+   "historial": [
+    129.0,
+    90.04
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 17.8,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 21:17:01",
+   "slug": "shark-stainstriker-px200eut-limpiatapicerias-portatil-450w"
+  },
+  {
+   "producto": "Conmutador KVM Switch, Entradas 2 DisplayPort, Salidas 2 HDMI, para 2 monitores y 2 ordenadores, 4K a 60 Hz",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/conmutador-kvm-switch-entradas-2-displayport-salidas-2-hdmi-para-2-monitores-y-2-ordenadores-4k-a-60-hz-con-3-puertos-usb-a-y-1-usb-c-2130887",
+   "precio_actual": 23.4,
+   "minimo": 23.4,
+   "maximo": 23.4,
+   "media": 23.4,
+   "muestras": 1,
+   "historial": [
+    23.4
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 21:17:01",
+   "slug": "conmutador-kvm-switch-entradas-2-displayport-salidas-2-hdmi-para-2-monitores-y-2"
+  },
+  {
+   "producto": "LG OLED77C64LA - Smart TV OLED EVO AI 77\" 4K Sin Reflejos 98.9%, 2026",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/lg-oled77c64la-smart-tv-oled-evo-ai-77-4k-sin-reflejos-989-2026-2130895",
+   "precio_actual": 1749.0,
+   "minimo": 1749.0,
+   "maximo": 1749.0,
+   "media": 1749.0,
+   "muestras": 1,
+   "historial": [
+    1749.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 21:17:01",
+   "slug": "lg-oled77c64la-smart-tv-oled-evo-ai-77-4k-sin-reflejos-98-9-2026"
+  },
+  {
+   "producto": "Mars Gaming MCPU-, Disipador CPU 300W TDP, 6x Heatpipes HCT, Ventilador 120mm, Pantalla LCD, ARGB Dual Zone",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/mars-gaming-mcpu-disipador-cpu-300w-tdp-6x-heatpipes-hct-ventilador-120mm-pantalla-lcd-argb-dual-zone-infinity-mirror-2130906",
+   "precio_actual": 19.46,
+   "minimo": 19.46,
+   "maximo": 19.46,
+   "media": 19.46,
+   "muestras": 1,
+   "historial": [
+    19.46
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 21:17:01",
+   "slug": "mars-gaming-mcpu-disipador-cpu-300w-tdp-6x-heatpipes-hct-ventilador-120mm-pantal"
+  },
+  {
+   "producto": "PowerBank Cellularline 10000mAh con Pantalla LCD, 3 Puertos y Salida 18W",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/powerbank-cellularline-10000mah-con-pantalla-lcd-3-puertos-y-salida-18w-2130885",
+   "precio_actual": 20.0,
+   "minimo": 20.0,
+   "maximo": 20.0,
+   "media": 20.0,
+   "muestras": 1,
+   "historial": [
+    20.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-25 21:17:01",
+   "slug": "powerbank-cellularline-10000mah-con-pantalla-lcd-3-puertos-y-salida-18w"
+  },
   {
    "producto": "HP Cartucho de Tóner Original 15X Negro",
    "tienda": "bixoto",
