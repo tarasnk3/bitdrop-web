@@ -1,6 +1,139 @@
 {
- "generado": "2026-12-26T14:17:02.055542+00:00",
+ "generado": "2026-12-26T15:17:02.421412+00:00",
  "productos": [
+  {
+   "producto": "Controlador de Escena - Interruptor Inalámbrico SONOFF - Funciona el Control Remoto de la Aplicación eWeLink",
+   "tienda": "Outlet PC",
+   "url": "https://www.chollometro.com/ofertas/controlador-de-escena-interruptor-inalambrico-sonoff-funciona-el-control-remoto-de-la-aplicacion-ewelink-emb-det-2131595",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 15:17:02",
+   "slug": "controlador-de-escena-interruptor-inalambrico-sonoff-funciona-el-control-remoto"
+  },
+  {
+   "producto": "Luigi's Mansion 2 HD Nintendo Switch",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/luigis-mansion-2-hd-nintendo-switch-2131626",
+   "precio_actual": 39.66,
+   "minimo": 39.66,
+   "maximo": 39.66,
+   "media": 39.66,
+   "muestras": 1,
+   "historial": [
+    39.66
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 15:17:02",
+   "slug": "luigi-s-mansion-2-hd-nintendo-switch"
+  },
+  {
+   "producto": "Noob The Factionless Nintendo Switch",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/noob-the-factionless-nintendo-switch-2131623",
+   "precio_actual": 17.56,
+   "minimo": 17.56,
+   "maximo": 17.56,
+   "media": 17.56,
+   "muestras": 1,
+   "historial": [
+    17.56
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 15:17:02",
+   "slug": "noob-the-factionless-nintendo-switch"
+  },
+  {
+   "producto": "Pack Logitech G923 TRUEFORCE + pedales + Playseat Challenge X Logitech Edition (PS5/PS4/PC) - envío gratis",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/pack-logitech-g923-trueforce-pedales-playseat-challenge-x-logitech-edition-ps5ps4pc-envio-gratis-2131593",
+   "precio_actual": 399.99,
+   "minimo": 399.99,
+   "maximo": 399.99,
+   "media": 399.99,
+   "muestras": 1,
+   "historial": [
+    399.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 15:17:02",
+   "slug": "pack-logitech-g923-trueforce-pedales-playseat-challenge-x-logitech-edition-ps5-p"
+  },
+  {
+   "producto": "Returnal ps5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/returnal-ps5-2131610",
+   "precio_actual": 34.99,
+   "minimo": 34.99,
+   "maximo": 34.99,
+   "media": 34.99,
+   "muestras": 1,
+   "historial": [
+    34.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 15:17:02",
+   "slug": "returnal-ps5"
+  },
+  {
+   "producto": "Samsung TV Neo QLED QN80H 100\" 4K Smart TV con IA Vision AI Companion, Quantum Mini LED",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/samsung-tv-neo-qled-qn80h-100-4k-smart-tv-con-ia-vision-ai-companion-quantum-mini-led-2131584",
+   "precio_actual": 1999.0,
+   "minimo": 1999.0,
+   "maximo": 1999.0,
+   "media": 1999.0,
+   "muestras": 1,
+   "historial": [
+    1999.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 15:17:02",
+   "slug": "samsung-tv-neo-qled-qn80h-100-4k-smart-tv-con-ia-vision-ai-companion-quantum-min"
+  },
+  {
+   "producto": "Unpetrified: Echoes of Nature Nintendo Switch",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/unpetrified-echoes-of-nature-nintendo-switch-2131627",
+   "precio_actual": 20.99,
+   "minimo": 20.99,
+   "maximo": 20.99,
+   "media": 20.99,
+   "muestras": 1,
+   "historial": [
+    20.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 15:17:02",
+   "slug": "unpetrified-echoes-of-nature-nintendo-switch"
+  },
   {
    "producto": "Apple iPhone 18 Pro 1TB Azul Glacial (6,3\" XDR 120Hz, Chip A20 Pro, Fusion 48MP apertura variable, Wi-Fi 7)",
    "tienda": "Amazon",
