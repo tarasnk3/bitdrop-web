@@ -1,6 +1,272 @@
 {
- "generado": "2026-12-25T22:17:01.907332+00:00",
+ "generado": "2026-12-26T00:17:02.949253+00:00",
  "productos": [
+  {
+   "producto": "Barra de Sonido Sonos Beam (2ª gen.) Wi-Fi - Blanco o Negro",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/barra-de-sonido-sonos-beam-2a-gen-wi-fi-blanco-o-negro-2131031",
+   "precio_actual": 296.65,
+   "minimo": 296.65,
+   "maximo": 296.65,
+   "media": 296.65,
+   "muestras": 1,
+   "historial": [
+    296.65
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 00:17:02",
+   "slug": "barra-de-sonido-sonos-beam-2-gen-wi-fi-blanco-o-negro"
+  },
+  {
+   "producto": "Barra de sonido Sonos Ray Negro o Blanco",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/barra-de-sonido-sonos-ray-negro-o-blanco-2131033",
+   "precio_actual": 152.15,
+   "minimo": 152.15,
+   "maximo": 152.15,
+   "media": 152.15,
+   "muestras": 1,
+   "historial": [
+    152.15
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 00:17:02",
+   "slug": "barra-de-sonido-sonos-ray-negro-o-blanco"
+  },
+  {
+   "producto": "Cargador universal USB-C de 130W para portátil",
+   "tienda": "Electropolis",
+   "url": "https://www.chollometro.com/ofertas/cargador-universal-usb-c-de-130w-para-portatil-2131021",
+   "precio_actual": 15.69,
+   "minimo": 15.69,
+   "maximo": 15.69,
+   "media": 15.69,
+   "muestras": 1,
+   "historial": [
+    15.69
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 00:17:02",
+   "slug": "cargador-universal-usb-c-de-130w-para-portatil"
+  },
+  {
+   "producto": "Hisense C3 - Proyector Láser Trichroma UHD 4K Smart TV, 65-300\"",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/hisense-c3-proyector-laser-trichroma-uhd-4k-smart-tv-65-300-2131030",
+   "precio_actual": 979.0,
+   "minimo": 979.0,
+   "maximo": 979.0,
+   "media": 979.0,
+   "muestras": 1,
+   "historial": [
+    979.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 00:17:02",
+   "slug": "hisense-c3-proyector-laser-trichroma-uhd-4k-smart-tv-65-300"
+  },
+  {
+   "producto": "Logitech G G923 Racing Wheel and Pedals para PC - Negro TRUEFORCE 1000 Hz, pedales de alta respuesta",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/logitech-g-g923-racing-wheel-and-pedals-para-pc-negro-trueforce-1000-hz-pedales-de-alta-respuesta-2131017",
+   "precio_actual": 179.99,
+   "minimo": 179.99,
+   "maximo": 179.99,
+   "media": 179.99,
+   "muestras": 1,
+   "historial": [
+    179.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 00:17:02",
+   "slug": "logitech-g-g923-racing-wheel-and-pedals-para-pc-negro-trueforce-1000-hz-pedales"
+  },
+  {
+   "producto": "Logitech MX Ergo S Trackball Inalámbrico Ergonómico",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/logitech-mx-ergo-s-trackball-inalambrico-ergonomico-2048-dpi-bluetooth-logi-bolt-usb-c-6-botones-clic-silencioso-120-dias-pcmac-2131026",
+   "precio_actual": 60.0,
+   "minimo": 60.0,
+   "maximo": 60.0,
+   "media": 60.0,
+   "muestras": 1,
+   "historial": [
+    60.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 00:17:02",
+   "slug": "logitech-mx-ergo-s-trackball-inalambrico-ergonomico"
+  },
+  {
+   "producto": "MindsEye Xbox Series X",
+   "tienda": "tradeinn",
+   "url": "https://www.chollometro.com/ofertas/mindseye-xbox-series-x-2131004",
+   "precio_actual": 12.49,
+   "minimo": 12.49,
+   "maximo": 12.49,
+   "media": 12.49,
+   "muestras": 1,
+   "historial": [
+    12.49
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 00:17:02",
+   "slug": "mindseye-xbox-series-x"
+  },
+  {
+   "producto": "OtterBox Funda Symmetry Folio para iPad Air 11 Pulgades (M2), Gris",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/otterbox-funda-symmetry-folio-para-ipad-air-11-pulgades-m2-gris-2131014",
+   "precio_actual": 27.39,
+   "minimo": 27.39,
+   "maximo": 27.39,
+   "media": 27.39,
+   "muestras": 1,
+   "historial": [
+    27.39
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 00:17:02",
+   "slug": "otterbox-funda-symmetry-folio-para-ipad-air-11-pulgades-m2-gris"
+  },
+  {
+   "producto": "Samsung Galaxy Watch8 40mm Bluetooth | AMOLED 1,34\" 3000 nits, Zafiro, Exynos W1000, 2GB/32GB, GPS Dual, NFC",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/samsung-galaxy-watch8-40mm-bluetooth-amoled-134-3000-nits-zafiro-exynos-w1000-2gb32gb-gps-dual-nfc-5atmip68-wear-os-6-gris-2131019",
+   "precio_actual": 199.0,
+   "minimo": 199.0,
+   "maximo": 199.0,
+   "media": 199.0,
+   "muestras": 1,
+   "historial": [
+    199.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 00:17:02",
+   "slug": "samsung-galaxy-watch8-40mm-bluetooth-amoled-1-34-3000-nits-zafiro-exynos-w1000-2"
+  },
+  {
+   "producto": "Samsung Galaxy Watch8, 44 mm, Bluetooth, Galaxy AI, Smartwatch, Procesador 3 NM, Asistente de Salud y Sueño",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/samsung-galaxy-watch8-44-mm-bluetooth-galaxy-ai-smartwatch-procesador-3-nm-asistente-de-salud-y-sueno-2131005",
+   "precio_actual": 229.0,
+   "minimo": 229.0,
+   "maximo": 229.0,
+   "media": 229.0,
+   "muestras": 1,
+   "historial": [
+    229.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 00:17:02",
+   "slug": "samsung-galaxy-watch8-44-mm-bluetooth-galaxy-ai-smartwatch-procesador-3-nm-asist"
+  },
+  {
+   "producto": "Samsung Galaxy Watch8 44mm Gris oscuro o Plata | NFC | Exynos 3nm | GPS Dual",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/samsung-galaxy-watch8-44mm-gris-oscuro-o-plata-nfc-exynos-3nm-gps-dual-2131040",
+   "precio_actual": 219.0,
+   "minimo": 219.0,
+   "maximo": 219.0,
+   "media": 219.0,
+   "muestras": 1,
+   "historial": [
+    219.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 00:17:02",
+   "slug": "samsung-galaxy-watch8-44mm-gris-oscuro-o-plata-nfc-exynos-3nm-gps-dual"
+  },
+  {
+   "producto": "Sonos Ace Auriculares Diadema Inalámbricos",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/sonos-ace-auriculares-diadema-inalambricos-anc-dolby-atmos-aptx-lossless-bluetooth-54-usb-c-multipunto-30h-negro-o-blanco-2131010",
+   "precio_actual": 169.15,
+   "minimo": 169.15,
+   "maximo": 169.15,
+   "media": 169.15,
+   "muestras": 1,
+   "historial": [
+    169.15
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 00:17:02",
+   "slug": "sonos-ace-auriculares-diadema-inalambricos"
+  },
+  {
+   "producto": "Teléfono Inalámbrico Single Panasonic KX-TG6851SPB - Negro",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/telefono-inalambrico-single-panasonic-kx-tg6851spb-negro-2131020",
+   "precio_actual": 29.99,
+   "minimo": 29.99,
+   "maximo": 29.99,
+   "media": 29.99,
+   "muestras": 1,
+   "historial": [
+    29.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 00:17:02",
+   "slug": "telefono-inalambrico-single-panasonic-kx-tg6851spb-negro"
+  },
+  {
+   "producto": "TV Neo QLED Mini LED 189cm (75\") Samsung TQ75QN80HAUXXC 4K Smart TV con Vision AI Football Mode 144Hz - Negro",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/tv-neo-qled-mini-led-189cm-75-samsung-tq75qn80hauxxc-4k-smart-tv-con-vision-ai-football-mode-144hz-negro-2131011",
+   "precio_actual": 999.0,
+   "minimo": 999.0,
+   "maximo": 999.0,
+   "media": 999.0,
+   "muestras": 1,
+   "historial": [
+    999.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 00:17:02",
+   "slug": "tv-neo-qled-mini-led-189cm-75-samsung-tq75qn80hauxxc-4k-smart-tv-con-vision-ai-f"
+  },
   {
    "producto": "Asetek SimSports Forte GT Button Box, botonera GT para volante de simracing",
    "tienda": "Coolmod",
