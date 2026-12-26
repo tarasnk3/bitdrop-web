@@ -1,6 +1,44 @@
 {
- "generado": "2026-12-26T08:17:02.067967+00:00",
+ "generado": "2026-12-26T09:17:02.779570+00:00",
  "productos": [
+  {
+   "producto": "Portátil HP OmniBook 5 16-bf0004nsx 16\" 2K OLED Snapdragon X Plus 32GB/1TB en MediaMarkt",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/portatil-hp-omnibook-5-16-bf0004nsx-16-2k-oled-snapdragon-x-plus-32gb1tb-en-mediamarkt-2131284",
+   "precio_actual": 1099.0,
+   "minimo": 1099.0,
+   "maximo": 1099.0,
+   "media": 1099.0,
+   "muestras": 1,
+   "historial": [
+    1099.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 09:17:02",
+   "slug": "portatil-hp-omnibook-5-16-bf0004nsx-16-2k-oled-snapdragon-x-plus-32gb-1tb-en-med"
+  },
+  {
+   "producto": "[Xbox Store] Mafia: Edición Definitiva (Xbox One / Series X|S) -85%",
+   "tienda": "Xbox",
+   "url": "https://www.chollometro.com/ofertas/xbox-store-mafia-edicion-definitiva-xbox-one-series-xs-85-2131295",
+   "precio_actual": 5.99,
+   "minimo": 5.99,
+   "maximo": 5.99,
+   "media": 5.99,
+   "muestras": 1,
+   "historial": [
+    5.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 09:17:02",
+   "slug": "xbox-store-mafia-edicion-definitiva-xbox-one-series-x-s-85"
+  },
   {
    "producto": "ANXRE 180cm Palo Selfie Extensible con Control Remoto y Trípode para Móvil",
    "tienda": "Amazon",
