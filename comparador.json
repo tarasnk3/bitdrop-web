@@ -1,6 +1,25 @@
 {
- "generado": "2026-12-26T11:17:02.554633+00:00",
+ "generado": "2026-12-26T12:17:02.822983+00:00",
  "productos": [
+  {
+   "producto": "The G-Lab Keyz Elite 400 HE BW - Teclado Gaming Magnético 96% RGB QWERTY ES",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/the-g-lab-keyz-elite-400-he-bw-teclado-gaming-magnetico-96-rgb-qwerty-es-2131469",
+   "precio_actual": 75.44,
+   "minimo": 75.44,
+   "maximo": 75.44,
+   "media": 75.44,
+   "muestras": 1,
+   "historial": [
+    75.44
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 12:17:02",
+   "slug": "the-g-lab-keyz-elite-400-he-bw-teclado-gaming-magnetico-96-rgb-qwerty-es"
+  },
   {
    "producto": "CMF by Nothing Watch 3 Pro (4 colores)",
    "tienda": "Amazon",
