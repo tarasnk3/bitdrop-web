@@ -1,6 +1,63 @@
 {
- "generado": "2026-12-26T07:17:02.709216+00:00",
+ "generado": "2026-12-26T08:17:02.067967+00:00",
  "productos": [
+  {
+   "producto": "ANXRE 180cm Palo Selfie Extensible con Control Remoto y Trípode para Móvil",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/anxre-180cm-palo-selfie-extensible-con-control-remoto-y-tripode-para-movil-2131174",
+   "precio_actual": 15.84,
+   "minimo": 15.84,
+   "maximo": 15.84,
+   "media": 15.84,
+   "muestras": 1,
+   "historial": [
+    15.84
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 08:17:01",
+   "slug": "anxre-180cm-palo-selfie-extensible-con-control-remoto-y-tripode-para-movil"
+  },
+  {
+   "producto": "Dark Deity 2 (Nintendo Switch, digital, Nintendo eShop España)",
+   "tienda": "Nintendo Store",
+   "url": "https://www.chollometro.com/ofertas/dark-deity-2-nintendo-switch-digital-nintendo-eshop-espana-2131187",
+   "precio_actual": 14.1,
+   "minimo": 14.1,
+   "maximo": 14.1,
+   "media": 14.1,
+   "muestras": 1,
+   "historial": [
+    14.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 08:17:01",
+   "slug": "dark-deity-2-nintendo-switch-digital-nintendo-eshop-espana"
+  },
+  {
+   "producto": "SPC SMARTEE 4G KIDS - Reloj inteligente para niños con GPS y videollamadas",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/spc-smartee-4g-kids-reloj-inteligente-para-ninos-con-gps-y-videollamadas-2131186",
+   "precio_actual": 50.96,
+   "minimo": 50.96,
+   "maximo": 50.96,
+   "media": 50.96,
+   "muestras": 1,
+   "historial": [
+    50.96
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 08:17:01",
+   "slug": "spc-smartee-4g-kids-reloj-inteligente-para-ninos-con-gps-y-videollamadas"
+  },
   {
    "producto": "Alex Kidd in Miracle World DX (PS4 y PS5, digital) - PlayStation Store",
    "tienda": "PlayStation Store",
