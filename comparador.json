@@ -1,6 +1,25 @@
 {
- "generado": "2026-12-26T01:17:02.544452+00:00",
+ "generado": "2026-12-26T05:17:01.923719+00:00",
  "productos": [
+  {
+   "producto": "Blasphemous, Overcooked!, DREDGE, Neon Abyss, Worms, The Escapists",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/blasphemous-2131101",
+   "precio_actual": 2.4,
+   "minimo": 2.4,
+   "maximo": 2.4,
+   "media": 2.4,
+   "muestras": 1,
+   "historial": [
+    2.4
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 05:17:01",
+   "slug": "blasphemous-overcooked-dredge-neon-abyss-worms-the-escapists"
+  },
   {
    "producto": "Bluey's Happy Snaps Edición Deluxe para Switch 2",
    "tienda": "Xtralife",
