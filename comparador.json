@@ -1,6 +1,120 @@
 {
- "generado": "2026-12-26T16:17:02.841216+00:00",
+ "generado": "2026-12-26T17:17:02.701468+00:00",
  "productos": [
+  {
+   "producto": "Amazon Kindle Paperwhite (última generación) precio mínimo",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/amazon-kindle-paperwhite-ultima-generacion-precio-minimo-2131743",
+   "precio_actual": 174.0,
+   "minimo": 174.0,
+   "maximo": 174.0,
+   "media": 174.0,
+   "muestras": 1,
+   "historial": [
+    174.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 17:17:02",
+   "slug": "amazon-kindle-paperwhite-ultima-generacion-precio-minimo"
+  },
+  {
+   "producto": "Apple Watch SE 3 (2026) GPS 40mm (Chip S10, 64GB, Pantalla Siempre Activa, Siri AI, 18h)",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/apple-watch-se-3-2026-gps-40mm-chip-s10-64gb-pantalla-siempre-activa-siri-ai-18h-2131744",
+   "precio_actual": 229.0,
+   "minimo": 229.0,
+   "maximo": 229.0,
+   "media": 229.0,
+   "muestras": 1,
+   "historial": [
+    229.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 17:17:02",
+   "slug": "apple-watch-se-3-2026-gps-40mm-chip-s10-64gb-pantalla-siempre-activa-siri-ai-18h"
+  },
+  {
+   "producto": "Lenovo Panel de pantalla WUXGA para Lynx-1 (20W8/20W9)",
+   "tienda": "bixoto",
+   "url": "https://www.chollometro.com/ofertas/lenovo-panel-de-pantalla-wuxga-para-lynx-1-20w820w9-2131731",
+   "precio_actual": 202.5,
+   "minimo": 202.5,
+   "maximo": 202.5,
+   "media": 202.5,
+   "muestras": 1,
+   "historial": [
+    202.5
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 17:17:02",
+   "slug": "lenovo-panel-de-pantalla-wuxga-para-lynx-1-20w8-20w9"
+  },
+  {
+   "producto": "Maped Arctic Shaker - Expositor de Mostrador con 25 Sacapuntas, Sacapuntas con Depósito y Diseño Ergonómico",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/maped-arctic-shaker-expositor-de-mostrador-con-25-sacapuntas-sacapuntas-con-deposito-y-diseno-ergonomico-2131739",
+   "precio_actual": 30.6,
+   "minimo": 30.6,
+   "maximo": 30.6,
+   "media": 30.6,
+   "muestras": 1,
+   "historial": [
+    30.6
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 17:17:02",
+   "slug": "maped-arctic-shaker-expositor-de-mostrador-con-25-sacapuntas-sacapuntas-con-depo"
+  },
+  {
+   "producto": "Portátil Lenovo IdeaPad Slim 3 15AMN8, Ryzen 5 40, 8 GB, 512 GB SSD, 15,6\", W11 - Abyss Blue",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/portatil-lenovo-ideapad-slim-3-15amn8-ryzen-5-40-8-gb-512-gb-ssd-156-w11-abyss-blue-2131737",
+   "precio_actual": 521.49,
+   "minimo": 521.49,
+   "maximo": 521.49,
+   "media": 521.49,
+   "muestras": 1,
+   "historial": [
+    521.49
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 17:17:02",
+   "slug": "portatil-lenovo-ideapad-slim-3-15amn8-ryzen-5-40-8-gb-512-gb-ssd-15-6-w11-abyss"
+  },
+  {
+   "producto": "Samsung Galaxy Watch8 BT 44mm (1,47\" 3000 nits, Exynos W1000, 32GB, Zafiro, 435mAh, Wear OS, Gemini)",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/samsung-galaxy-watch8-bt-44mm-147-3000-nits-exynos-w1000-32gb-zafiro-435mah-wear-os-gemini-2131738",
+   "precio_actual": 189.05,
+   "minimo": 189.05,
+   "maximo": 189.05,
+   "media": 189.05,
+   "muestras": 1,
+   "historial": [
+    189.05
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 17:17:02",
+   "slug": "samsung-galaxy-watch8-bt-44mm-1-47-3000-nits-exynos-w1000-32gb-zafiro-435mah-wea"
+  },
   {
    "producto": "Camara Fototrampeo",
    "tienda": "Amazon",
