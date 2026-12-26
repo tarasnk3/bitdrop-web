@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-26T15:17:02.421412+00:00",
+ "generado": "2026-12-26T16:17:02.841216+00:00",
  "productos": [
+  {
+   "producto": "Camara Fototrampeo",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/camara-fototrampeo-2131683",
+   "precio_actual": 29.77,
+   "minimo": 29.77,
+   "maximo": 29.77,
+   "media": 29.77,
+   "muestras": 1,
+   "historial": [
+    29.77
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 16:17:02",
+   "slug": "camara-fototrampeo"
+  },
+  {
+   "producto": "LG OLED55B65LA Smart TV 55\" 4K OLED 2026 (α8 AI Gen3, 120Hz VRR, 4x HDMI 2.1, Dolby Vision/Atmos, WebOS 26)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/lg-oled55b65la-smart-tv-55-4k-oled-2026-a8-ai-gen3-120hz-vrr-4x-hdmi-21-dolby-visionatmos-webos-26-2131670",
+   "precio_actual": 795.0,
+   "minimo": 795.0,
+   "maximo": 795.0,
+   "media": 795.0,
+   "muestras": 1,
+   "historial": [
+    795.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 16:17:02",
+   "slug": "lg-oled55b65la-smart-tv-55-4k-oled-2026-8-ai-gen3-120hz-vrr-4x-hdmi-2-1-dolby-vi"
+  },
+  {
+   "producto": "OtterBox Wireless Power Bank para MagSafe, Negro",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/otterbox-wireless-power-bank-para-magsafe-negro-2131688",
+   "precio_actual": 27.79,
+   "minimo": 27.79,
+   "maximo": 27.79,
+   "media": 27.79,
+   "muestras": 1,
+   "historial": [
+    27.79
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 16:17:02",
+   "slug": "otterbox-wireless-power-bank-para-magsafe-negro"
+  },
+  {
+   "producto": "Toshiba 32\" HD Fire TV (32WF2F63DAE · DLED, HDR10, Alexa, Bluetooth, AirPlay, 2×6W, 2× HDMI, VESA)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/toshiba-32-hd-fire-tv-32wf2f63dae-dled-hdr10-alexa-bluetooth-airplay-26w-2-hdmi-vesa-2131672",
+   "precio_actual": 125.06,
+   "minimo": 125.06,
+   "maximo": 125.06,
+   "media": 125.06,
+   "muestras": 1,
+   "historial": [
+    125.06
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 16:17:02",
+   "slug": "toshiba-32-hd-fire-tv-32wf2f63dae-dled-hdr10-alexa-bluetooth-airplay-2-6w-2-hdmi"
+  },
+  {
+   "producto": "TV Sony Bravia 6 K55A65PB 55\" OLED 4K (120Hz VRR, Dolby Vision/Atmos 20W, Google TV con Gemini, Wi-Fi 6)",
+   "tienda": "Mi Electro",
+   "url": "https://www.chollometro.com/ofertas/tv-sony-bravia-6-k55a65pb-55-oled-4k-120hz-vrr-dolby-visionatmos-20w-google-tv-con-gemini-wi-fi-6-2131675",
+   "precio_actual": 879.0,
+   "minimo": 879.0,
+   "maximo": 879.0,
+   "media": 879.0,
+   "muestras": 1,
+   "historial": [
+    879.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 16:17:02",
+   "slug": "tv-sony-bravia-6-k55a65pb-55-oled-4k-120hz-vrr-dolby-vision-atmos-20w-google-tv"
+  },
   {
    "producto": "Controlador de Escena - Interruptor Inalámbrico SONOFF - Funciona el Control Remoto de la Aplicación eWeLink",
    "tienda": "Outlet PC",
