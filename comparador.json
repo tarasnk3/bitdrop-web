@@ -1,6 +1,177 @@
 {
- "generado": "2026-12-26T17:17:02.701468+00:00",
+ "generado": "2026-12-26T18:17:02.028850+00:00",
  "productos": [
+  {
+   "producto": "ADAM Audio T5V Monitor de Estudio",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/adam-audio-t5v-monitor-de-estudio-2131788",
+   "precio_actual": 155.0,
+   "minimo": 155.0,
+   "maximo": 155.0,
+   "media": 155.0,
+   "muestras": 1,
+   "historial": [
+    155.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 18:17:01",
+   "slug": "adam-audio-t5v-monitor-de-estudio"
+  },
+  {
+   "producto": "Barra de sonido Marshall Heston 60 negra en Fnac",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/barra-de-sonido-marshall-heston-60-negra-en-fnac-2131798",
+   "precio_actual": 399.9,
+   "minimo": 399.9,
+   "maximo": 399.9,
+   "media": 399.9,
+   "muestras": 1,
+   "historial": [
+    399.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 18:17:01",
+   "slug": "barra-de-sonido-marshall-heston-60-negra-en-fnac"
+  },
+  {
+   "producto": "Focal ALPHA 65 Evo Monitor Activo Estudio, Unidad",
+   "tienda": "Madridhifi",
+   "url": "https://www.chollometro.com/ofertas/focal-alpha-65-evo-monitor-activo-estudio-unidad-2131792",
+   "precio_actual": 290.0,
+   "minimo": 290.0,
+   "maximo": 290.0,
+   "media": 290.0,
+   "muestras": 1,
+   "historial": [
+    290.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 18:17:01",
+   "slug": "focal-alpha-65-evo-monitor-activo-estudio-unidad"
+  },
+  {
+   "producto": "INIU Cargador Rápido USB C 65 W para Portátil, 3 Puertos y Cable de 1,5 m Protección Avanzada, Carga",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/iniu-cargador-rapido-usb-c-65-w-para-portatil-3-puertos-y-cable-de-15-m-proteccion-avanzada-carga-multidispositivo-2131793",
+   "precio_actual": 18.99,
+   "minimo": 18.99,
+   "maximo": 18.99,
+   "media": 18.99,
+   "muestras": 1,
+   "historial": [
+    18.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 18:17:01",
+   "slug": "iniu-cargador-rapido-usb-c-65-w-para-portatil-3-puertos-y-cable-de-1-5-m-protecc"
+  },
+  {
+   "producto": "Nintendo Super Monkey Ball Banana Rumble Juego Nintendo Switch",
+   "tienda": "Outlet PC",
+   "url": "https://www.chollometro.com/ofertas/nintendo-super-monkey-ball-banana-rumble-juego-nintendo-switch-2131795",
+   "precio_actual": 19.99,
+   "minimo": 19.99,
+   "maximo": 19.99,
+   "media": 19.99,
+   "muestras": 1,
+   "historial": [
+    19.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 18:17:01",
+   "slug": "nintendo-super-monkey-ball-banana-rumble-juego-nintendo-switch"
+  },
+  {
+   "producto": "Philips Hue Play Cine en Casa, TV 65\", Sincronización + Tira LED Gradient",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/philips-hue-play-cine-en-casa-tv-65-sincronizacion-tira-led-gradient-2131778",
+   "precio_actual": 169.9,
+   "minimo": 169.9,
+   "maximo": 169.9,
+   "media": 169.9,
+   "muestras": 1,
+   "historial": [
+    169.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 18:17:01",
+   "slug": "philips-hue-play-cine-en-casa-tv-65-sincronizacion-tira-led-gradient"
+  },
+  {
+   "producto": "Pioneer DJ HDJ-CUE1BT-K Auriculares Bluetooth DJ Profesional Negros",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/pioneer-dj-hdj-cue1bt-k-auriculares-bluetooth-dj-profesional-negros-2131783",
+   "precio_actual": 71.53,
+   "minimo": 71.53,
+   "maximo": 71.53,
+   "media": 71.53,
+   "muestras": 1,
+   "historial": [
+    71.53
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 18:17:01",
+   "slug": "pioneer-dj-hdj-cue1bt-k-auriculares-bluetooth-dj-profesional-negros"
+  },
+  {
+   "producto": "PowerBank - Ugreen UGR90597A, Universal, 25000 mAh, 145W, 2x USB-C, 1x USB-A, Gris",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/powerbank-ugreen-ugr90597a-universal-25000-mah-145w-2x-usb-c-1x-usb-a-gris-2131787",
+   "precio_actual": 47.99,
+   "minimo": 47.99,
+   "maximo": 47.99,
+   "media": 47.99,
+   "muestras": 1,
+   "historial": [
+    47.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 18:17:01",
+   "slug": "powerbank-ugreen-ugr90597a-universal-25000-mah-145w-2x-usb-c-1x-usb-a-gris"
+  },
+  {
+   "producto": "SANDISK Optimus GX PRO 850P 2TB NVMe SSD Licencia Oficial PS5",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/sandisk-optimus-gx-pro-850p-2tb-nvme-ssd-licencia-oficial-ps5-2131800",
+   "precio_actual": 529.99,
+   "minimo": 529.99,
+   "maximo": 529.99,
+   "media": 529.99,
+   "muestras": 1,
+   "historial": [
+    529.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 18:17:01",
+   "slug": "sandisk-optimus-gx-pro-850p-2tb-nvme-ssd-licencia-oficial-ps5"
+  },
   {
    "producto": "Amazon Kindle Paperwhite (última generación) precio mínimo",
    "tienda": "Amazon",
