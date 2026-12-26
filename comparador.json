@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-26T09:17:02.779570+00:00",
+ "generado": "2026-12-26T10:17:02.332731+00:00",
  "productos": [
+  {
+   "producto": "Apple Watch SE 3 GPS 40mm Blanco Estrella (Chip S10, 64GB, Pantalla Always-On, Temperatura, 18h, 50m)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/apple-watch-se-3-gps-40mm-blanco-estrella-chip-s10-64gb-pantalla-always-on-temperatura-18h-50m-2131347",
+   "precio_actual": 229.0,
+   "minimo": 229.0,
+   "maximo": 229.0,
+   "media": 229.0,
+   "muestras": 1,
+   "historial": [
+    229.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 10:17:02",
+   "slug": "apple-watch-se-3-gps-40mm-blanco-estrella-chip-s10-64gb-pantalla-always-on-tempe"
+  },
+  {
+   "producto": "Atomic Heart Gold Edition PS4/PS5",
+   "tienda": "PlayStation Store",
+   "url": "https://www.chollometro.com/ofertas/atomic-heart-gold-edition-ps4ps5-2131345",
+   "precio_actual": 29.99,
+   "minimo": 29.99,
+   "maximo": 29.99,
+   "media": 29.99,
+   "muestras": 1,
+   "historial": [
+    29.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 10:17:02",
+   "slug": "atomic-heart-gold-edition-ps4-ps5"
+  },
+  {
+   "producto": "Eagle Peak Tienda de Dosel instantánea con Cortina de privacidad, instalación rápida, Plegable. (396 × 396 ×",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/eagle-peak-tienda-de-dosel-instantanea-con-cortina-de-privacidad-instalacion-rapida-plegable-396-396-300-cm-2131369",
+   "precio_actual": 112.34,
+   "minimo": 112.34,
+   "maximo": 112.34,
+   "media": 112.34,
+   "muestras": 1,
+   "historial": [
+    112.34
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 10:17:02",
+   "slug": "eagle-peak-tienda-de-dosel-instantanea-con-cortina-de-privacidad-instalacion-rap"
+  },
+  {
+   "producto": "Fractal Design Pop 2 Vision RGB - Caja doble cámara ATX, 4 ventiladores RGB, Doble Cristal Templado, 2",
+   "tienda": "Neobyte",
+   "url": "https://www.chollometro.com/ofertas/fractal-design-pop-2-vision-rgb-caja-doble-camara-atx-4-ventiladores-rgb-doble-cristal-templado-2-filtros-antipolvo-usb-30c-blanca-2131370",
+   "precio_actual": 80.9,
+   "minimo": 80.9,
+   "maximo": 80.9,
+   "media": 80.9,
+   "muestras": 1,
+   "historial": [
+    80.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 10:17:02",
+   "slug": "fractal-design-pop-2-vision-rgb-caja-doble-camara-atx-4-ventiladores-rgb-doble-c"
+  },
+  {
+   "producto": "OtterBox Eclipse para Apple Watch Series 9/8/7 - 45mm, Verde/Gris",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/otterbox-eclipse-para-apple-watch-series-987-45mm-verdegris-2131367",
+   "precio_actual": 9.21,
+   "minimo": 9.21,
+   "maximo": 9.21,
+   "media": 9.21,
+   "muestras": 1,
+   "historial": [
+    9.21
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 10:17:02",
+   "slug": "otterbox-eclipse-para-apple-watch-series-9-8-7-45mm-verde-gris"
+  },
   {
    "producto": "Portátil HP OmniBook 5 16-bf0004nsx 16\" 2K OLED Snapdragon X Plus 32GB/1TB en MediaMarkt",
    "tienda": "MediaMarkt",
