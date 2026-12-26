@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-26T13:17:02.334077+00:00",
+ "generado": "2026-12-26T14:17:02.055542+00:00",
  "productos": [
+  {
+   "producto": "Apple iPhone 18 Pro 1TB Azul Glacial (6,3\" XDR 120Hz, Chip A20 Pro, Fusion 48MP apertura variable, Wi-Fi 7)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/apple-iphone-18-pro-1tb-azul-glacial-63-xdr-120hz-chip-a20-pro-fusion-48mp-apertura-variable-wi-fi-7-2131575",
+   "precio_actual": 1999.0,
+   "minimo": 1999.0,
+   "maximo": 1999.0,
+   "media": 1999.0,
+   "muestras": 1,
+   "historial": [
+    1999.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 14:17:01",
+   "slug": "apple-iphone-18-pro-1tb-azul-glacial-6-3-xdr-120hz-chip-a20-pro-fusion-48mp-aper"
+  },
+  {
+   "producto": "D-Link G416C Router Wi-Fi 6 AX1500 4G LTE – Router móvil con Ranura SIM, LTE Cat 6, hasta 1.5 Gbps",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/d-link-g416c-router-wi-fi-6-ax1500-4g-lte-router-movil-con-ranura-sim-lte-cat-6-hasta-15-gbps-2131540",
+   "precio_actual": 86.0,
+   "minimo": 86.0,
+   "maximo": 86.0,
+   "media": 86.0,
+   "muestras": 1,
+   "historial": [
+    86.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 14:17:01",
+   "slug": "d-link-g416c-router-wi-fi-6-ax1500-4g-lte-router-movil-con-ranura-sim-lte-cat-6"
+  },
+  {
+   "producto": "One Piece Odyssey para PS5 (JRPG por turnos, Historia original, 9 Sombreros de Paja jugables, PEGI 12)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/one-piece-odyssey-para-ps5-jrpg-por-turnos-historia-original-9-sombreros-de-paja-jugables-pegi-12-2131563",
+   "precio_actual": 24.22,
+   "minimo": 24.22,
+   "maximo": 24.22,
+   "media": 24.22,
+   "muestras": 1,
+   "historial": [
+    24.22
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 14:17:01",
+   "slug": "one-piece-odyssey-para-ps5-jrpg-por-turnos-historia-original-9-sombreros-de-paja"
+  },
+  {
+   "producto": "Sennheiser RS175, Sistema de auriculares inalámbricos digitales ON EAR",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/sennheiser-rs175-sistema-de-auriculares-inalambricos-digitales-on-ear-2131542",
+   "precio_actual": 140.81,
+   "minimo": 140.81,
+   "maximo": 140.81,
+   "media": 140.81,
+   "muestras": 1,
+   "historial": [
+    140.81
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 14:17:01",
+   "slug": "sennheiser-rs175-sistema-de-auriculares-inalambricos-digitales-on-ear"
+  },
+  {
+   "producto": "South Park Alfombrilla Ratón XXL (Tambien Garfield) LICENCIA OFICIAL",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/south-park-alfombrilla-raton-xxl-tambien-garfield-2131567",
+   "precio_actual": 12.77,
+   "minimo": 12.77,
+   "maximo": 12.77,
+   "media": 12.77,
+   "muestras": 1,
+   "historial": [
+    12.77
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 14:17:01",
+   "slug": "south-park-alfombrilla-raton-xxl-tambien-garfield-licencia-oficial"
+  },
   {
    "producto": "Apple iPhone 18 Pro MAX 1 TB - Burdeos",
    "tienda": "Amazon",
