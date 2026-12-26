@@ -1,6 +1,120 @@
 {
- "generado": "2026-12-26T21:17:01.885469+00:00",
+ "generado": "2026-12-26T22:17:02.762783+00:00",
  "productos": [
+  {
+   "producto": "Batería externa Belkin BoostCharge 20.000 mAh, 30 W, cable USB-C integrado (rosa)",
+   "tienda": "Neobyte",
+   "url": "https://www.chollometro.com/ofertas/bateria-externa-belkin-boostcharge-20000-mah-30-w-cable-usb-c-integrado-rosa-2131963",
+   "precio_actual": 24.9,
+   "minimo": 24.9,
+   "maximo": 24.9,
+   "media": 24.9,
+   "muestras": 1,
+   "historial": [
+    24.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 22:17:02",
+   "slug": "bateria-externa-belkin-boostcharge-20-000-mah-30-w-cable-usb-c-integrado-rosa"
+  },
+  {
+   "producto": "Drone GPS con Camara para Adulto Principiante, Pantalla 4.5\" LCD HD",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/drone-gps-con-camara-para-adulto-principiante-pantalla-45-lcd-hd-2131964",
+   "precio_actual": 139.99,
+   "minimo": 139.99,
+   "maximo": 139.99,
+   "media": 139.99,
+   "muestras": 1,
+   "historial": [
+    139.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 22:17:02",
+   "slug": "drone-gps-con-camara-para-adulto-principiante-pantalla-4-5-lcd-hd"
+  },
+  {
+   "producto": "DURACELL Optimum AA Pilas Alcalinas (Paquete de 12) 1.5V, LR06 | 200% más POWER BOOST ACTIVES",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/duracell-optimum-aa-pilas-alcalinas-paquete-de-12-15v-lr06-200-mas-power-boost-actives-2131973",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 22:17:02",
+   "slug": "duracell-optimum-aa-pilas-alcalinas-paquete-de-12-1-5v-lr06-200-mas-power-boost"
+  },
+  {
+   "producto": "DURACELL Optimum AAA Pilas Alcalinas (Paquete de 12) 1.5V, LR03 | 200% más POWER BOOST ACTIVES",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/duracell-optimum-aaa-pilas-alcalinas-paquete-de-12-15v-lr03-200-mas-power-boost-actives-2131976",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 22:17:02",
+   "slug": "duracell-optimum-aaa-pilas-alcalinas-paquete-de-12-1-5v-lr03-200-mas-power-boost"
+  },
+  {
+   "producto": "MSI Radix AXE6600 WiFi 6E Router Gaming Tres Bandas - WLAN Rápida de hasta 6600 Mbps (6GHz, 5GHz, 2.4GHz",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/msi-radix-axe6600-wifi-6e-router-gaming-tres-bandas-wlan-rapida-de-hasta-6600-mbps-6ghz-5ghz-24ghz-wireless-2131956",
+   "precio_actual": 79.99,
+   "minimo": 79.99,
+   "maximo": 79.99,
+   "media": 79.99,
+   "muestras": 1,
+   "historial": [
+    79.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 22:17:02",
+   "slug": "msi-radix-axe6600-wifi-6e-router-gaming-tres-bandas-wlan-rapida-de-hasta-6600-mb"
+  },
+  {
+   "producto": "Tocadiscos \"Qlearsoul One-Q\" (Aplicar cupón 30 euros y 15% descuento al tramitar)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/tocadiscos-qlearsoul-one-q-aplicar-cupon-30-euros-y-15-descuento-al-tramitar-2131966",
+   "precio_actual": 169.98,
+   "minimo": 169.98,
+   "maximo": 169.98,
+   "media": 169.98,
+   "muestras": 1,
+   "historial": [
+    169.98
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 22:17:02",
+   "slug": "tocadiscos-qlearsoul-one-q-aplicar-cupon-30-euros-y-15-descuento-al-tramitar"
+  },
   {
    "producto": "Amazon Echo Dot Max (última generación), Grafito Altavoz con sonido envolvente, Controlador de hogar digital",
    "tienda": "Amazon",
