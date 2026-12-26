@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-26T20:17:02.452187+00:00",
+ "generado": "2026-12-26T21:17:01.885469+00:00",
  "productos": [
+  {
+   "producto": "Amazon Echo Dot Max (última generación), Grafito Altavoz con sonido envolvente, Controlador de hogar digital",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/amazon-echo-dot-max-ultima-generacion-grafito-altavoz-con-sonido-envolvente-controlador-de-hogar-digital-integrado-2131933",
+   "precio_actual": 54.99,
+   "minimo": 54.99,
+   "maximo": 54.99,
+   "media": 54.99,
+   "muestras": 1,
+   "historial": [
+    54.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 21:17:01",
+   "slug": "amazon-echo-dot-max-ultima-generacion-grafito-altavoz-con-sonido-envolvente-cont"
+  },
+  {
+   "producto": "Monitor - Xiaomi A27i 2026, 27\" Full-HD, 144 Hz, 6 ms, IPS, 300 nits, Diseño delgado y minimalista",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/monitor-xiaomi-a27i-2026-27-full-hd-144-hz-6-ms-ips-300-nits-diseno-delgado-y-minimalista-2131945",
+   "precio_actual": 76.41,
+   "minimo": 76.41,
+   "maximo": 76.41,
+   "media": 76.41,
+   "muestras": 1,
+   "historial": [
+    76.41
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 21:17:01",
+   "slug": "monitor-xiaomi-a27i-2026-27-full-hd-144-hz-6-ms-ips-300-nits-diseno-delgado-y-mi"
+  },
+  {
+   "producto": "msi mag 346CQDF E20 Monitor Gaming Curvo 34\" UWQHD (3440x1440) 1500R",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/msi-mag-346cqdf-e20-monitor-gaming-curvo-34-uwqhd-3440x1440-1500r-2131940",
+   "precio_actual": 249.0,
+   "minimo": 249.0,
+   "maximo": 249.0,
+   "media": 249.0,
+   "muestras": 1,
+   "historial": [
+    249.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 21:17:01",
+   "slug": "msi-mag-346cqdf-e20-monitor-gaming-curvo-34-uwqhd-3440x1440-1500r"
+  },
+  {
+   "producto": "Samsung Galaxy Buds3 FE, Auriculares Inalámbricos, Audio 360, Cancelación de Ruido y Llamadas Claras, Función",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/samsung-galaxy-buds3-fe-auriculares-inalambricos-audio-360-cancelacion-de-ruido-y-llamadas-claras-funcion-gemini-ai-negro-tb-en-gris-2131936",
+   "precio_actual": 99.0,
+   "minimo": 99.0,
+   "maximo": 99.0,
+   "media": 99.0,
+   "muestras": 1,
+   "historial": [
+    99.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 21:17:01",
+   "slug": "samsung-galaxy-buds3-fe-auriculares-inalambricos-audio-360-cancelacion-de-ruido"
+  },
+  {
+   "producto": "Sonic Super Stars PC",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/sonic-super-stars-pc-2131925",
+   "precio_actual": 5.59,
+   "minimo": 5.59,
+   "maximo": 5.59,
+   "media": 5.59,
+   "muestras": 1,
+   "historial": [
+    5.59
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-26 21:17:01",
+   "slug": "sonic-super-stars-pc"
+  },
   {
    "producto": "Mando con cable Logitech F310 para PC (XInput/DirectInput, cable 1,8 m) - Azul/Gris",
    "tienda": "Amazon",
