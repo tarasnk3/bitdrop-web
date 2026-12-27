@@ -1,6 +1,139 @@
 {
- "generado": "2026-12-27T14:17:02.553920+00:00",
+ "generado": "2026-12-27T15:17:02.746737+00:00",
  "productos": [
+  {
+   "producto": "Auriculares inalámbricos Jabra Evolve3 75 Gris Cálido (ANC adaptativa, IA ClearVoice, 110h música, 180g)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/auriculares-inalambricos-jabra-evolve3-75-gris-calido-anc-adaptativa-ia-clearvoice-110h-musica-180g-2132735",
+   "precio_actual": 220.95,
+   "minimo": 220.95,
+   "maximo": 220.95,
+   "media": 220.95,
+   "muestras": 1,
+   "historial": [
+    220.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 15:17:02",
+   "slug": "auriculares-inalambricos-jabra-evolve3-75-gris-calido-anc-adaptativa-ia-clearvoi"
+  },
+  {
+   "producto": "Funda con teclado Logitech Combo Touch iPad Pro 13\" M4/M5 Grafito ES (Extraíble, Trackpad, Retroiluminado)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/funda-con-teclado-logitech-combo-touch-ipad-pro-13-m4m5-grafito-es-extraible-trackpad-retroiluminado-2132748",
+   "precio_actual": 149.09,
+   "minimo": 149.09,
+   "maximo": 149.09,
+   "media": 149.09,
+   "muestras": 1,
+   "historial": [
+    149.09
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 15:17:02",
+   "slug": "funda-con-teclado-logitech-combo-touch-ipad-pro-13-m4-m5-grafito-es-extraible-tr"
+  },
+  {
+   "producto": "Funda para Móvil Uniphone con Logo - Tipo Bandolera - de Piel.",
+   "tienda": "Privalia",
+   "url": "https://www.chollometro.com/ofertas/funda-para-movil-uniphone-con-logo-tipo-bandolera-de-piel-2132716",
+   "precio_actual": 8.99,
+   "minimo": 8.99,
+   "maximo": 8.99,
+   "media": 8.99,
+   "muestras": 1,
+   "historial": [
+    8.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 15:17:02",
+   "slug": "funda-para-movil-uniphone-con-logo-tipo-bandolera-de-piel"
+  },
+  {
+   "producto": "LEGO Party! - PS5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/lego-party-ps5-2132741",
+   "precio_actual": 18.0,
+   "minimo": 18.0,
+   "maximo": 18.0,
+   "media": 18.0,
+   "muestras": 1,
+   "historial": [
+    18.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 15:17:02",
+   "slug": "lego-party-ps5"
+  },
+  {
+   "producto": "Monitores de estudio PreSonus Eris 3.5BT Gen 2 Blancos (50W Clase AB, Bluetooth 5.0, 3,5\", TRS/RCA/Aux)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/monitores-de-estudio-presonus-eris-35bt-gen-2-blancos-50w-clase-ab-bluetooth-50-35-trsrcaaux-2132737",
+   "precio_actual": 103.31,
+   "minimo": 103.31,
+   "maximo": 103.31,
+   "media": 103.31,
+   "muestras": 1,
+   "historial": [
+    103.31
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 15:17:02",
+   "slug": "monitores-de-estudio-presonus-eris-3-5bt-gen-2-blancos-50w-clase-ab-bluetooth-5"
+  },
+  {
+   "producto": "Nikon Z50II - Cámara mirrorless DX - Kit con Objetivo NIKKOR Z DX 16-50 mm",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/nikon-z50ii-camara-mirrorless-dx-kit-con-objetivo-nikkor-z-dx-16-50-mm-2132743",
+   "precio_actual": 894.0,
+   "minimo": 894.0,
+   "maximo": 894.0,
+   "media": 894.0,
+   "muestras": 1,
+   "historial": [
+    894.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 15:17:02",
+   "slug": "nikon-z50ii-camara-mirrorless-dx-kit-con-objetivo-nikkor-z-dx-16-50-mm"
+  },
+  {
+   "producto": "Sony LinkBuds Fit – Auriculares Bluetooth",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/sony-linkbuds-fit-auriculares-bluetooth-2132733",
+   "precio_actual": 89.0,
+   "minimo": 89.0,
+   "maximo": 89.0,
+   "media": 89.0,
+   "muestras": 1,
+   "historial": [
+    89.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 15:17:02",
+   "slug": "sony-linkbuds-fit-auriculares-bluetooth"
+  },
   {
    "producto": "Disipador CPU Thermalright Peerless Assassin 120 Digital Black ARGB, doble torre, 6 heatpipes, 2x120 mm PWM",
    "tienda": "Amazon",
