@@ -1,6 +1,82 @@
 {
- "generado": "2026-12-27T21:17:02.585664+00:00",
+ "generado": "2026-12-27T22:17:02.714401+00:00",
  "productos": [
+  {
+   "producto": "Aireador de vino eléctrico vertedor recargable Con base,Acero inox Decantador vertedor recargable USB",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/aireador-de-vino-electrico-vertedor-recargable-con-baseacero-inox-decantador-vertedor-recargable-usb-sacacorchos-tapones-de-vino-al-vacio-2133186",
+   "precio_actual": 17.99,
+   "minimo": 17.99,
+   "maximo": 17.99,
+   "media": 17.99,
+   "muestras": 1,
+   "historial": [
+    17.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 22:17:02",
+   "slug": "aireador-de-vino-electrico-vertedor-recargable-con-base-acero-inox-decantador-ve"
+  },
+  {
+   "producto": "Black Desert",
+   "tienda": "PlayStation Store",
+   "url": "https://www.chollometro.com/ofertas/black-desert-2133178",
+   "precio_actual": 1.99,
+   "minimo": 1.99,
+   "maximo": 1.99,
+   "media": 1.99,
+   "muestras": 1,
+   "historial": [
+    1.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 22:17:02",
+   "slug": "black-desert"
+  },
+  {
+   "producto": "Cableguys Fall Guys Soporte Mando y Movil",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/cableguys-fall-guys-soporte-mando-y-movil-2133213",
+   "precio_actual": 13.95,
+   "minimo": 13.95,
+   "maximo": 13.95,
+   "media": 13.95,
+   "muestras": 1,
+   "historial": [
+    13.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 22:17:02",
+   "slug": "cableguys-fall-guys-soporte-mando-y-movil"
+  },
+  {
+   "producto": "Soporte de pared articulado Hama para TV de 32\" a 75\", giro 180°, VESA 600x400, hasta 40 kg, desde la APP y",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/soporte-de-pared-articulado-hama-para-tv-de-32-a-75-giro-180-vesa-600x400-hasta-40-kg-desde-la-app-y-recogida-gratis-en-tienda-2133195",
+   "precio_actual": 10.58,
+   "minimo": 10.58,
+   "maximo": 10.58,
+   "media": 10.58,
+   "muestras": 1,
+   "historial": [
+    10.58
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 22:17:02",
+   "slug": "soporte-de-pared-articulado-hama-para-tv-de-32-a-75-giro-180-vesa-600x400-hasta"
+  },
   {
    "producto": "Auriculares Gaming Lexip X Warner Game of Thrones Targaryen - Inalámbricos, Bluetooth/Jack 3.5mm, Micrófono",
    "tienda": "LDLC",
