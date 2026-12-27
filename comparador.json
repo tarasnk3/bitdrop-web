@@ -1,6 +1,82 @@
 {
- "generado": "2026-12-27T11:17:02.385767+00:00",
+ "generado": "2026-12-27T14:17:02.553920+00:00",
  "productos": [
+  {
+   "producto": "Disipador CPU Thermalright Peerless Assassin 120 Digital Black ARGB, doble torre, 6 heatpipes, 2x120 mm PWM",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/disipador-cpu-thermalright-peerless-assassin-120-digital-black-argb-doble-torre-6-heatpipes-2x120-mm-pwm-am5lga1851-2132634",
+   "precio_actual": 33.93,
+   "minimo": 33.93,
+   "maximo": 33.93,
+   "media": 33.93,
+   "muestras": 1,
+   "historial": [
+    33.93
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 14:17:02",
+   "slug": "disipador-cpu-thermalright-peerless-assassin-120-digital-black-argb-doble-torre"
+  },
+  {
+   "producto": "Patrulla Canina Mundo Dino",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/patrulla-canina-mundo-dino-2132656",
+   "precio_actual": 24.9,
+   "minimo": 24.9,
+   "maximo": 24.9,
+   "media": 24.9,
+   "muestras": 1,
+   "historial": [
+    24.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 14:17:02",
+   "slug": "patrulla-canina-mundo-dino"
+  },
+  {
+   "producto": "Soporte Cable Guy Disney Pesadilla antes de Navidad Rey Calabaza",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/soporte-cable-guy-disney-pesadilla-antes-de-navidad-rey-calabaza-2132646",
+   "precio_actual": 17.95,
+   "minimo": 17.95,
+   "maximo": 17.95,
+   "media": 17.95,
+   "muestras": 1,
+   "historial": [
+    17.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 14:17:02",
+   "slug": "soporte-cable-guy-disney-pesadilla-antes-de-navidad-rey-calabaza"
+  },
+  {
+   "producto": "TOCOL Funda para iPhone 13 (6,1\"), Compatible con MagSafe, Titanio Negro",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/tocol-funda-para-iphone-13-61-compatible-con-magsafe-titanio-negro-2132641",
+   "precio_actual": 8.11,
+   "minimo": 8.11,
+   "maximo": 8.11,
+   "media": 8.11,
+   "muestras": 1,
+   "historial": [
+    8.11
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 14:17:02",
+   "slug": "tocol-funda-para-iphone-13-6-1-compatible-con-magsafe-titanio-negro"
+  },
   {
    "producto": "Portátil Samsung Galaxy Book 6 Copilot Intel Core Ultra 5-325/ 32gb/ 512gb Ssd/ 14´/ Windows 11 Pro",
    "tienda": "Game",
