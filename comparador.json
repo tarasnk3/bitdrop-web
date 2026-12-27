@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-27T07:17:02.003714+00:00",
+ "generado": "2026-12-27T08:17:02.133057+00:00",
  "productos": [
+  {
+   "producto": "Canon Powershot V10 Vlogging Kit + Accesorios, Cámara Vlogging y Streaming, Sensor 1\" 20,9 MP, Vídeo 4K",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/canon-powershot-v10-vlogging-kit-accesorios-camara-vlogging-y-streaming-sensor-1-209-mp-video-4k-objetivo-19mm-conectividad-wifi-2132194",
+   "precio_actual": 229.9,
+   "minimo": 229.9,
+   "maximo": 229.9,
+   "media": 229.9,
+   "muestras": 1,
+   "historial": [
+    229.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 08:17:01",
+   "slug": "canon-powershot-v10-vlogging-kit-accesorios-camara-vlogging-y-streaming-sensor-1"
+  },
+  {
+   "producto": "Invicta I-Tech 2 ITECH-004 - Reloj Inteligente para Hombre de 45 mm",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/invicta-i-tech-2-itech-004-reloj-inteligente-para-hombre-de-45-mm-2132197",
+   "precio_actual": 129.0,
+   "minimo": 129.0,
+   "maximo": 129.0,
+   "media": 129.0,
+   "muestras": 1,
+   "historial": [
+    129.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 08:17:01",
+   "slug": "invicta-i-tech-2-itech-004-reloj-inteligente-para-hombre-de-45-mm"
+  },
+  {
+   "producto": "Sony BRAVIA 2 II 55 Pulgadas TV 4K Smart TV",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/sony-bravia-2-ii-55-pulgadas-tv-4k-smart-tv-2132193",
+   "precio_actual": 559.0,
+   "minimo": 559.0,
+   "maximo": 559.0,
+   "media": 559.0,
+   "muestras": 1,
+   "historial": [
+    559.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 08:17:01",
+   "slug": "sony-bravia-2-ii-55-pulgadas-tv-4k-smart-tv"
+  },
+  {
+   "producto": "Tapo C410 KIT - Cámara Exterior WiFi 2,4 GHz, Panel Solar, 2K 3MP",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/tapo-c410-kit-camara-exterior-wifi-24-ghz-panel-solar-2k-3mp-2132213",
+   "precio_actual": 54.99,
+   "minimo": 54.99,
+   "maximo": 54.99,
+   "media": 54.99,
+   "muestras": 1,
+   "historial": [
+    54.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 08:17:01",
+   "slug": "tapo-c410-kit-camara-exterior-wifi-2-4-ghz-panel-solar-2k-3mp"
+  },
+  {
+   "producto": "Xiaomi REDMI Note 17 4G 6GB 256GB 6.99\" Negro",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/xiaomi-redmi-note-17-4g-6gb-256gb-699-negro-2132202",
+   "precio_actual": 219.0,
+   "minimo": 219.0,
+   "maximo": 219.0,
+   "media": 219.0,
+   "muestras": 1,
+   "historial": [
+    219.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 08:17:01",
+   "slug": "xiaomi-redmi-note-17-4g-6gb-256gb-6-99-negro"
+  },
   {
    "producto": "Altavoz Bluetooth Edifier D32, 60W RMS, Hi-Res Audio, LDAC, Wi-Fi, AirPlay 2 y 11h de autonomía (Marrón)",
    "tienda": "PcComponentes",
