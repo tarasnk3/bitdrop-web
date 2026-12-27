@@ -1,6 +1,120 @@
 {
- "generado": "2026-12-27T20:17:02.266152+00:00",
+ "generado": "2026-12-27T21:17:02.585664+00:00",
  "productos": [
+  {
+   "producto": "Auriculares Gaming Lexip X Warner Game of Thrones Targaryen - Inalámbricos, Bluetooth/Jack 3.5mm, Micrófono",
+   "tienda": "LDLC",
+   "url": "https://www.chollometro.com/ofertas/lexip-x-warner-game-of-thrones-headset-targaryen-2133147",
+   "precio_actual": 45.75,
+   "minimo": 45.75,
+   "maximo": 45.75,
+   "media": 45.75,
+   "muestras": 1,
+   "historial": [
+    45.75
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 21:17:02",
+   "slug": "auriculares-gaming-lexip-x-warner-game-of-thrones-targaryen-inalambricos-bluetoo"
+  },
+  {
+   "producto": "Cable USB-C a USB-C Subblim Optimus 1 m, 60 W, nailon trenzado",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/cable-usb-c-a-usb-c-subblim-optimus-1-m-60-w-nailon-trenzado-minimo-historico-en-pccomponentes-2133139",
+   "precio_actual": 3.29,
+   "minimo": 3.29,
+   "maximo": 3.29,
+   "media": 3.29,
+   "muestras": 1,
+   "historial": [
+    3.29
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 21:17:02",
+   "slug": "cable-usb-c-a-usb-c-subblim-optimus-1-m-60-w-nailon-trenzado"
+  },
+  {
+   "producto": "Lenovo H410 Wireless Bluetooth Negro PC - PS5 - PS4 - Switch - Movil - Auriculares Gaming",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/lenovo-h410-wireless-bluetooth-negro-pc-ps5-ps4-switch-movil-auriculares-gaming-2133163",
+   "precio_actual": 49.99,
+   "minimo": 49.99,
+   "maximo": 49.99,
+   "media": 49.99,
+   "muestras": 1,
+   "historial": [
+    49.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 21:17:02",
+   "slug": "lenovo-h410-wireless-bluetooth-negro-pc-ps5-ps4-switch-movil-auriculares-gaming"
+  },
+  {
+   "producto": "Nintendo - Funda Plegable (Nintendo Switch Lite)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/nintendo-funda-plegable-nintendo-switch-lite-2133151",
+   "precio_actual": 23.95,
+   "minimo": 23.95,
+   "maximo": 23.95,
+   "media": 23.95,
+   "muestras": 1,
+   "historial": [
+    23.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 21:17:02",
+   "slug": "nintendo-funda-plegable-nintendo-switch-lite"
+  },
+  {
+   "producto": "Sigma Nikon F1.4 DC DN Z de 16 mm",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/sigma-nikon-f14-dc-dn-z-de-16-mm-2133143",
+   "precio_actual": 395.26,
+   "minimo": 395.26,
+   "maximo": 395.26,
+   "media": 395.26,
+   "muestras": 1,
+   "historial": [
+    395.26
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 21:17:02",
+   "slug": "sigma-nikon-f1-4-dc-dn-z-de-16-mm"
+  },
+  {
+   "producto": "Thrustmaster TCA Officer Pack Airbus Edition para PC: joystick y acelerador",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/thrustmaster-tca-officer-pack-airbus-edition-para-pc-joystick-y-acelerador-por-13999-eur-en-amazon-2133159",
+   "precio_actual": 139.99,
+   "minimo": 139.99,
+   "maximo": 139.99,
+   "media": 139.99,
+   "muestras": 1,
+   "historial": [
+    139.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 21:17:02",
+   "slug": "thrustmaster-tca-officer-pack-airbus-edition-para-pc-joystick-y-acelerador"
+  },
   {
    "producto": "Disney Dreamlight Valley - Ultimate Edition - PC (Clave Steam)",
    "tienda": "Instant Gaming",
