@@ -1,6 +1,82 @@
 {
- "generado": "2026-12-27T19:17:02.559946+00:00",
+ "generado": "2026-12-27T20:17:02.266152+00:00",
  "productos": [
+  {
+   "producto": "Disney Dreamlight Valley - Ultimate Edition - PC (Clave Steam)",
+   "tienda": "Instant Gaming",
+   "url": "https://www.chollometro.com/ofertas/disney-dreamlight-valley-ultimate-edition-pc-clave-steam-2133108",
+   "precio_actual": 36.99,
+   "minimo": 36.99,
+   "maximo": 36.99,
+   "media": 36.99,
+   "muestras": 1,
+   "historial": [
+    36.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 20:17:02",
+   "slug": "disney-dreamlight-valley-ultimate-edition-pc-clave-steam"
+  },
+  {
+   "producto": "Eldrador Creatures Shadowfall Nintendo Switch",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/eldrador-creatures-shadowfall-nintendo-switch-2133110",
+   "precio_actual": 19.99,
+   "minimo": 19.99,
+   "maximo": 19.99,
+   "media": 19.99,
+   "muestras": 1,
+   "historial": [
+    19.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 20:17:02",
+   "slug": "eldrador-creatures-shadowfall-nintendo-switch"
+  },
+  {
+   "producto": "Hellraiser: Revival [PS5] en Mediamarkt Goya Madrid",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/hellraiser-revival-ps5-en-mediamarkt-goya-madrid-2133097",
+   "precio_actual": 25.99,
+   "minimo": 25.99,
+   "maximo": 25.99,
+   "media": 25.99,
+   "muestras": 1,
+   "historial": [
+    25.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 20:17:02",
+   "slug": "hellraiser-revival-ps5-en-mediamarkt-goya-madrid"
+  },
+  {
+   "producto": "Proyector portátil XGIMI Elfin Flip Plus - Full HD, 500 lúmenes ISO, Google TV con Netflix, autoenfoque",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/proyector-portatil-xgimi-elfin-flip-plus-full-hd-500-lumenes-iso-google-tv-con-netflix-autoenfoque-dolby-audio-soporte-150-hdmi-2133109",
+   "precio_actual": 247.2,
+   "minimo": 247.2,
+   "maximo": 247.2,
+   "media": 247.2,
+   "muestras": 1,
+   "historial": [
+    247.2
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 20:17:02",
+   "slug": "proyector-portatil-xgimi-elfin-flip-plus-full-hd-500-lumenes-iso-google-tv-con-n"
+  },
   {
    "producto": "Castlevania Anniversary Collection Classic Edition Limited Run Games 106 Nintendo Switch",
    "tienda": "Amazon",
