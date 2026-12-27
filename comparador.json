@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-27T09:17:02.726634+00:00",
+ "generado": "2026-12-27T10:17:02.027138+00:00",
  "productos": [
+  {
+   "producto": "ASUS ROG Ryujin III WB-Bloque de Agua para CPU (Asetek con 178 Aletas de y Placa de refrigeraci³n de aleaci³n",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/asus-rog-ryujin-iii-wb-bloque-de-agua-para-cpu-asetek-con-178-aletas-de-y-placa-de-refrigeraci3n-de-aleaci3n-de-cobre-ventilador-vr-2132383",
+   "precio_actual": 143.07,
+   "minimo": 143.07,
+   "maximo": 143.07,
+   "media": 143.07,
+   "muestras": 1,
+   "historial": [
+    143.07
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 10:17:01",
+   "slug": "asus-rog-ryujin-iii-wb-bloque-de-agua-para-cpu-asetek-con-178-aletas-de-y-placa"
+  },
+  {
+   "producto": "CMF Headphone Pro Negro",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/cmf-headphone-pro-negro-2132400",
+   "precio_actual": 49.99,
+   "minimo": 49.99,
+   "maximo": 49.99,
+   "media": 49.99,
+   "muestras": 1,
+   "historial": [
+    49.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 10:17:01",
+   "slug": "cmf-headphone-pro-negro"
+  },
+  {
+   "producto": "GLORIOUS GMMK 3 Pro Full Size Barebones Carcasa Teclado Modular - US QWERTY",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/glorious-gmmk-3-pro-full-size-barebones-carcasa-teclado-modular-us-qwerty-2132404",
+   "precio_actual": 74.0,
+   "minimo": 74.0,
+   "maximo": 74.0,
+   "media": 74.0,
+   "muestras": 1,
+   "historial": [
+    74.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 10:17:01",
+   "slug": "glorious-gmmk-3-pro-full-size-barebones-carcasa-teclado-modular-us-qwerty"
+  },
+  {
+   "producto": "Regleta Belkin BSV400CA2M de 4 tomas con protección contra sobretensiones (525 J, cable de 2 m)",
+   "tienda": "LDLC",
+   "url": "https://www.chollometro.com/ofertas/regleta-belkin-bsv400ca2m-de-4-tomas-con-proteccion-contra-sobretensiones-525-j-cable-de-2-m-2132388",
+   "precio_actual": 19.94,
+   "minimo": 19.94,
+   "maximo": 19.94,
+   "media": 19.94,
+   "muestras": 1,
+   "historial": [
+    19.94
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 10:17:01",
+   "slug": "regleta-belkin-bsv400ca2m-de-4-tomas-con-proteccion-contra-sobretensiones-525-j"
+  },
+  {
+   "producto": "Ventilador Corsair iCUE LINK QX120 RGB de 120 mm negro",
+   "tienda": "Coolmod",
+   "url": "https://www.chollometro.com/ofertas/ventilador-corsair-icue-link-qx120-rgb-de-120-mm-negro-2132379",
+   "precio_actual": 19.95,
+   "minimo": 19.95,
+   "maximo": 19.95,
+   "media": 19.95,
+   "muestras": 1,
+   "historial": [
+    19.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 10:17:01",
+   "slug": "ventilador-corsair-icue-link-qx120-rgb-de-120-mm-negro"
+  },
   {
    "producto": "Alwa'S Collection (Alwa'S Awakening + Alwa'S Legacy) (Nintendo Switch)",
    "tienda": "Amazon",
