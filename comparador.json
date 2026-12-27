@@ -1,6 +1,234 @@
 {
- "generado": "2026-12-27T00:17:02.627960+00:00",
+ "generado": "2026-12-27T07:17:02.003714+00:00",
  "productos": [
+  {
+   "producto": "Altavoz Bluetooth Edifier D32, 60W RMS, Hi-Res Audio, LDAC, Wi-Fi, AirPlay 2 y 11h de autonomía (Marrón)",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/altavoz-bluetooth-edifier-d32-60w-rms-hi-res-audio-ldac-wi-fi-airplay-2-y-11h-de-autonomia-marron-2132135",
+   "precio_actual": 109.27,
+   "minimo": 109.27,
+   "maximo": 109.27,
+   "media": 109.27,
+   "muestras": 1,
+   "historial": [
+    109.27
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 07:17:01",
+   "slug": "altavoz-bluetooth-edifier-d32-60w-rms-hi-res-audio-ldac-wi-fi-airplay-2-y-11h-de"
+  },
+  {
+   "producto": "Canon CL-546 FINE cartucho de tinta color original 9 ml para PIXMA TS3350, TS3150, MG2550S y más",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/canon-cl-546-fine-cartucho-de-tinta-color-original-9-ml-para-pixma-ts3350-ts3150-mg2550s-y-mas-2132155",
+   "precio_actual": 10.91,
+   "minimo": 10.91,
+   "maximo": 10.91,
+   "media": 10.91,
+   "muestras": 1,
+   "historial": [
+    10.91
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 07:17:01",
+   "slug": "canon-cl-546-fine-cartucho-de-tinta-color-original-9-ml-para-pixma-ts3350-ts3150"
+  },
+  {
+   "producto": "Empire of the Ants Limited Edition - PS5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/empire-of-the-ants-limited-edition-ps5-2132125",
+   "precio_actual": 23.79,
+   "minimo": 23.79,
+   "maximo": 23.79,
+   "media": 23.79,
+   "muestras": 1,
+   "historial": [
+    23.79
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 07:17:01",
+   "slug": "empire-of-the-ants-limited-edition-ps5"
+  },
+  {
+   "producto": "Headset gaming inalámbricos Corsair HS80 Max Negro",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/headset-gaming-inalambricos-corsair-hs80-max-negro-2132152",
+   "precio_actual": 109.99,
+   "minimo": 109.99,
+   "maximo": 109.99,
+   "media": 109.99,
+   "muestras": 1,
+   "historial": [
+    109.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 07:17:01",
+   "slug": "headset-gaming-inalambricos-corsair-hs80-max-negro"
+  },
+  {
+   "producto": "LG 39GX90SB-W - Smart Monitor OLED 39\", WQHD (3440 x 1440)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/lg-39gx90sb-w-smart-monitor-oled-39-wqhd-3440-x-1440-2132129",
+   "precio_actual": 1099.0,
+   "minimo": 1099.0,
+   "maximo": 1099.0,
+   "media": 1099.0,
+   "muestras": 1,
+   "historial": [
+    1099.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 07:17:01",
+   "slug": "lg-39gx90sb-w-smart-monitor-oled-39-wqhd-3440-x-1440"
+  },
+  {
+   "producto": "Luigi's Mansion 2 HD Edición Estándar",
+   "tienda": "Outlet PC",
+   "url": "https://www.chollometro.com/ofertas/luigis-mansion-2-hd-edicion-estandar-2131165",
+   "precio_actual": 29.99,
+   "minimo": 29.99,
+   "maximo": 29.99,
+   "media": 29.99,
+   "muestras": 1,
+   "historial": [
+    29.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 07:17:01",
+   "slug": "luigi-s-mansion-2-hd-edicion-estandar"
+  },
+  {
+   "producto": "Lumo2 Edición Estándar (PS5)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/lumo2-edicion-estandar-ps5-2132153",
+   "precio_actual": 23.42,
+   "minimo": 23.42,
+   "maximo": 23.42,
+   "media": 23.42,
+   "muestras": 1,
+   "historial": [
+    23.42
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 07:17:01",
+   "slug": "lumo2-edicion-estandar-ps5"
+  },
+  {
+   "producto": "Mochila para dron Lowepro DroneGuard BP 250 negra",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/mochila-para-dron-lowepro-droneguard-bp-250-negra-2132149",
+   "precio_actual": 86.68,
+   "minimo": 86.68,
+   "maximo": 86.68,
+   "media": 86.68,
+   "muestras": 1,
+   "historial": [
+    86.68
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 07:17:01",
+   "slug": "mochila-para-dron-lowepro-droneguard-bp-250-negra"
+  },
+  {
+   "producto": "Playseat Floor Mat XL Alfombrilla Antideslizante para Sillas (RAC.0012) - PcComponentes",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/playseat-floor-mat-xl-alfombrilla-antideslizante-para-sillas-rac0012-pccomponentes-2132120",
+   "precio_actual": 29.0,
+   "minimo": 29.0,
+   "maximo": 29.0,
+   "media": 29.0,
+   "muestras": 1,
+   "historial": [
+    29.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 07:17:01",
+   "slug": "playseat-floor-mat-xl-alfombrilla-antideslizante-para-sillas-rac-0012-pccomponen"
+  },
+  {
+   "producto": "Protector OtterBox Watch Bumper para Apple Watch SE/6/5/4 de 44 mm, rosa",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/protector-otterbox-watch-bumper-para-apple-watch-se654-de-44-mm-rosa-2132139",
+   "precio_actual": 6.09,
+   "minimo": 6.09,
+   "maximo": 6.09,
+   "media": 6.09,
+   "muestras": 1,
+   "historial": [
+    6.09
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 07:17:01",
+   "slug": "protector-otterbox-watch-bumper-para-apple-watch-se-6-5-4-de-44-mm-rosa"
+  },
+  {
+   "producto": "Saros PlayStation 5",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/saros-playstation-5-2132151",
+   "precio_actual": 39.9,
+   "minimo": 39.9,
+   "maximo": 39.9,
+   "media": 39.9,
+   "muestras": 1,
+   "historial": [
+    39.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 07:17:01",
+   "slug": "saros-playstation-5"
+  },
+  {
+   "producto": "Warhammer 40.000 Space Marine II Ps5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/warhammer-40000-space-marine-ii-ps5-2132126",
+   "precio_actual": 19.99,
+   "minimo": 19.99,
+   "maximo": 19.99,
+   "media": 19.99,
+   "muestras": 1,
+   "historial": [
+    19.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 07:17:01",
+   "slug": "warhammer-40-000-space-marine-ii-ps5"
+  },
   {
    "producto": "A Quiet Place: The Road Ahead - Juego PS5 - Version ESPAÑA",
    "tienda": "Miravia",
