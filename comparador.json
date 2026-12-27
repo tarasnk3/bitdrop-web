@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-27T10:17:02.027138+00:00",
+ "generado": "2026-12-27T11:17:02.385767+00:00",
  "productos": [
+  {
+   "producto": "Portátil Samsung Galaxy Book 6 Copilot Intel Core Ultra 5-325/ 32gb/ 512gb Ssd/ 14´/ Windows 11 Pro",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/portatil-samsung-galaxy-book-6-copilot-intel-core-ultra-5-325-32gb-512gb-ssd-14-windows-11-pro-2132491",
+   "precio_actual": 999.99,
+   "minimo": 999.99,
+   "maximo": 999.99,
+   "media": 999.99,
+   "muestras": 1,
+   "historial": [
+    999.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 11:17:02",
+   "slug": "portatil-samsung-galaxy-book-6-copilot-intel-core-ultra-5-325-32gb-512gb-ssd-14"
+  },
+  {
+   "producto": "Resident Evil Requiem PS5 (digital) -50% en PlayStation Store",
+   "tienda": "PlayStation Store",
+   "url": "https://www.chollometro.com/ofertas/resident-evil-requiem-ps5-digital-50-en-playstation-store-2132503",
+   "precio_actual": 39.99,
+   "minimo": 39.99,
+   "maximo": 39.99,
+   "media": 39.99,
+   "muestras": 1,
+   "historial": [
+    39.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 11:17:02",
+   "slug": "resident-evil-requiem-ps5-digital-50-en-playstation-store"
+  },
+  {
+   "producto": "Suunto Race 2 Reloj Deportivo GPS, Pantalla AMOLED 1.5” con 115+ Modos Navegación Mejorada",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/suunto-race-2-reloj-deportivo-gps-pantalla-amoled-15-con-115-modos-navegacion-mejorada-2132459",
+   "precio_actual": 449.1,
+   "minimo": 449.1,
+   "maximo": 449.1,
+   "media": 449.1,
+   "muestras": 1,
+   "historial": [
+    449.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 11:17:02",
+   "slug": "suunto-race-2-reloj-deportivo-gps-pantalla-amoled-1-5-con-115-modos-navegacion-m"
+  },
+  {
+   "producto": "TP-Link Archer TX35U Plus - Adaptador WiFi USB, AX1800, 1800 Mbps, WiFi 6",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/tp-link-archer-tx35u-plus-adaptador-wifi-usb-ax1800-1800-mbps-wifi-6-2132488",
+   "precio_actual": 17.99,
+   "minimo": 17.99,
+   "maximo": 17.99,
+   "media": 17.99,
+   "muestras": 1,
+   "historial": [
+    17.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 11:17:02",
+   "slug": "tp-link-archer-tx35u-plus-adaptador-wifi-usb-ax1800-1800-mbps-wifi-6"
+  },
+  {
+   "producto": "Warhammer 40,000: Space Marine 2 (PC/Steam) -76%",
+   "tienda": "Steam",
+   "url": "https://www.chollometro.com/ofertas/warhammer-40000-space-marine-2-pcsteam-76-2132506",
+   "precio_actual": 14.39,
+   "minimo": 14.39,
+   "maximo": 14.39,
+   "media": 14.39,
+   "muestras": 1,
+   "historial": [
+    14.39
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-27 11:17:02",
+   "slug": "warhammer-40-000-space-marine-2-pc-steam-76"
+  },
   {
    "producto": "ASUS ROG Ryujin III WB-Bloque de Agua para CPU (Asetek con 178 Aletas de y Placa de refrigeraci³n de aleaci³n",
    "tienda": "Amazon",
