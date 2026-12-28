@@ -1,6 +1,63 @@
 {
- "generado": "2026-12-28T08:17:02.145386+00:00",
+ "generado": "2026-12-28T09:17:02.517920+00:00",
  "productos": [
+  {
+   "producto": "Fire TV Stick 4K Plus",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/fire-tv-stick-4k-plus-2133643",
+   "precio_actual": 18.87,
+   "minimo": 18.87,
+   "maximo": 18.87,
+   "media": 18.87,
+   "muestras": 1,
+   "historial": [
+    18.87
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 09:17:02",
+   "slug": "fire-tv-stick-4k-plus"
+  },
+  {
+   "producto": "Judgment para PS5",
+   "tienda": "Carrefour",
+   "url": "https://www.chollometro.com/ofertas/judgment-para-ps5-2133637",
+   "precio_actual": 14.99,
+   "minimo": 14.99,
+   "maximo": 14.99,
+   "media": 14.99,
+   "muestras": 1,
+   "historial": [
+    14.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 09:17:02",
+   "slug": "judgment-para-ps5"
+  },
+  {
+   "producto": "Ratón Logitech MX Master 3S Inalámbrico Bluetooth 8000 DPI Grafito Silencioso Ergonómico",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/raton-logitech-mx-master-3s-inalambrico-bluetooth-8000-dpi-grafito-silencioso-ergonomico-2133619",
+   "precio_actual": 64.99,
+   "minimo": 64.99,
+   "maximo": 64.99,
+   "media": 64.99,
+   "muestras": 1,
+   "historial": [
+    64.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 09:17:02",
+   "slug": "raton-logitech-mx-master-3s-inalambrico-bluetooth-8000-dpi-grafito-silencioso-er"
+  },
   {
    "producto": "Auriculares inalámbricos - Sonos Ace, Supraaurales, Inalámbricos, 30 horas de autonomía, Cancelación de",
    "tienda": "MediaMarkt",
