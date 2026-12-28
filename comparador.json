@@ -1,6 +1,120 @@
 {
- "generado": "2026-12-28T13:17:02.261058+00:00",
+ "generado": "2026-12-28T14:17:02.748994+00:00",
  "productos": [
+  {
+   "producto": "2-Pack 45W Cargador USB C con 2M Cable",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/2-pack-45w-cargador-usb-c-con-2m-cable-2133956",
+   "precio_actual": 9.11,
+   "minimo": 9.11,
+   "maximo": 9.11,
+   "media": 9.11,
+   "muestras": 1,
+   "historial": [
+    9.11
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 14:17:02",
+   "slug": "2-pack-45w-cargador-usb-c-con-2m-cable"
+  },
+  {
+   "producto": "Fisura – Cámara de un Solo Uso Original “Not a Tourist”. Cámara desechable con Flash. 17 exposiciones en",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/fisura-camara-de-un-solo-uso-original-not-a-tourist-camara-desechable-con-flash-17-exposiciones-en-blanco-y-negro-colgador-incluido-2133981",
+   "precio_actual": 17.95,
+   "minimo": 17.95,
+   "maximo": 17.95,
+   "media": 17.95,
+   "muestras": 1,
+   "historial": [
+    17.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 14:17:02",
+   "slug": "fisura-camara-de-un-solo-uso-original-not-a-tourist-camara-desechable-con-flash"
+  },
+  {
+   "producto": "HP 730 Amarillo Cartucho de Tinta Original",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/hp-730-amarillo-cartucho-de-tinta-original-2133962",
+   "precio_actual": 130.89,
+   "minimo": 130.89,
+   "maximo": 130.89,
+   "media": 130.89,
+   "muestras": 1,
+   "historial": [
+    130.89
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 14:17:02",
+   "slug": "hp-730-amarillo-cartucho-de-tinta-original"
+  },
+  {
+   "producto": "Lector Adaptador M.2 NVMe a SATA, Lector de Disco Duro USB-C de 4 bahías y 10 Gbps, SSD/HDD de 2,5/3,5, Win o",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/lector-adaptador-m2-nvme-a-sata-lector-de-disco-duro-usb-c-de-4-bahias-y-10-gbps-ssdhdd-de-2535-win-o-mac-2133979",
+   "precio_actual": 16.0,
+   "minimo": 16.0,
+   "maximo": 16.0,
+   "media": 16.0,
+   "muestras": 1,
+   "historial": [
+    16.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 14:17:02",
+   "slug": "lector-adaptador-m-2-nvme-a-sata-lector-de-disco-duro-usb-c-de-4-bahias-y-10-gbp"
+  },
+  {
+   "producto": "Monitor Acer Vero B277UG 27\" QHD IPS 120 Hz, USB-C 90 W",
+   "tienda": "Visunext",
+   "url": "https://www.chollometro.com/ofertas/monitor-acer-vero-b277ug-27-qhd-ips-120-hz-usb-c-90-w-2133978",
+   "precio_actual": 241.87,
+   "minimo": 241.87,
+   "maximo": 241.87,
+   "media": 241.87,
+   "muestras": 1,
+   "historial": [
+    241.87
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 14:17:02",
+   "slug": "monitor-acer-vero-b277ug-27-qhd-ips-120-hz-usb-c-90-w"
+  },
+  {
+   "producto": "Universal Audio Apollo Twin X QUAD with UAD Analog Classics Pro",
+   "tienda": "Madridhifi",
+   "url": "https://www.chollometro.com/ofertas/universal-audio-apollo-twin-x-quad-with-uad-analog-classics-pro-2133960",
+   "precio_actual": 1588.0,
+   "minimo": 1588.0,
+   "maximo": 1588.0,
+   "media": 1588.0,
+   "muestras": 1,
+   "historial": [
+    1588.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 14:17:02",
+   "slug": "universal-audio-apollo-twin-x-quad-with-uad-analog-classics-pro"
+  },
   {
    "producto": "Cámara vlog Canon EOS R50 V + RF-S 14-30mm IS STM PZ (APS-C 24,2MP, 4K 60p, Canon Log 3, pantalla táctil)",
    "tienda": "Amazon",
