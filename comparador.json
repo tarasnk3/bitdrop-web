@@ -1,6 +1,120 @@
 {
- "generado": "2026-12-27T23:17:02.881164+00:00",
+ "generado": "2026-12-28T00:17:02.154474+00:00",
  "productos": [
+  {
+   "producto": "Amazfit Cheetah 2 Ultra Reloj Inteligente GPS Running 47mm, Batería 30 Días Cristal Zafiro",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/amazfit-cheetah-2-ultra-reloj-inteligente-gps-running-47mm-bateria-30-dias-cristal-zafiro-2133335",
+   "precio_actual": 494.5,
+   "minimo": 494.5,
+   "maximo": 494.5,
+   "media": 494.5,
+   "muestras": 1,
+   "historial": [
+    494.5
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 00:17:01",
+   "slug": "amazfit-cheetah-2-ultra-reloj-inteligente-gps-running-47mm-bateria-30-dias-crist"
+  },
+  {
+   "producto": "Cámara compacta para vlogging Canon PowerShot V10 Negro Kit - Negro",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/camara-compacta-para-vlogging-canon-powershot-v10-negro-kit-negro-2133328",
+   "precio_actual": 229.0,
+   "minimo": 229.0,
+   "maximo": 229.0,
+   "media": 229.0,
+   "muestras": 1,
+   "historial": [
+    229.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 00:17:01",
+   "slug": "camara-compacta-para-vlogging-canon-powershot-v10-negro-kit-negro"
+  },
+  {
+   "producto": "Canon RF-S 10-18mm F4.5-6.3 IS STM Objetivo Portátil Calidad Imagen Gran angular para paisajes y arquitectura",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/canon-rf-s-10-18mm-f45-63-is-stm-objetivo-portatil-calidad-imagen-gran-angular-para-paisajes-y-arquitectura-2133322",
+   "precio_actual": 281.0,
+   "minimo": 281.0,
+   "maximo": 281.0,
+   "media": 281.0,
+   "muestras": 1,
+   "historial": [
+    281.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 00:17:01",
+   "slug": "canon-rf-s-10-18mm-f4-5-6-3-is-stm-objetivo-portatil-calidad-imagen-gran-angular"
+  },
+  {
+   "producto": "Philips Ultra 9V, baterías alcalinas 6LR61, Esenciales para detectores de Humo y radios, Paquete de 20",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/philips-ultra-9v-baterias-alcalinas-6lr61-esenciales-para-detectores-de-humo-y-radios-paquete-de-20-2133318",
+   "precio_actual": 17.9,
+   "minimo": 17.9,
+   "maximo": 17.9,
+   "media": 17.9,
+   "muestras": 1,
+   "historial": [
+    17.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 00:17:01",
+   "slug": "philips-ultra-9v-baterias-alcalinas-6lr61-esenciales-para-detectores-de-humo-y-r"
+  },
+  {
+   "producto": "Placa base ASRock H610M-HDV/M.2+ D5 Socket 1700 DDR5",
+   "tienda": "Coolmod",
+   "url": "https://www.chollometro.com/ofertas/placa-base-asrock-h610m-hdvm2-d5-socket-1700-ddr5-envio-no-incluido-2133315",
+   "precio_actual": 42.96,
+   "minimo": 42.96,
+   "maximo": 42.96,
+   "media": 42.96,
+   "muestras": 1,
+   "historial": [
+    42.96
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 00:17:01",
+   "slug": "placa-base-asrock-h610m-hdv-m-2-d5-socket-1700-ddr5"
+  },
+  {
+   "producto": "Termómetro LCD marca OTIO para interiores blanco",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/termometro-lcd-marca-otio-para-interiores-blanco-2133336",
+   "precio_actual": 4.4,
+   "minimo": 4.4,
+   "maximo": 4.4,
+   "media": 4.4,
+   "muestras": 1,
+   "historial": [
+    4.4
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 00:17:01",
+   "slug": "termometro-lcd-marca-otio-para-interiores-blanco"
+  },
   {
    "producto": "Razer Basilisk V3 Pro 35K Phantom Green Edition",
    "tienda": "Amazon",
