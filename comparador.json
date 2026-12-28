@@ -1,6 +1,158 @@
 {
- "generado": "2026-12-28T17:17:02.274414+00:00",
+ "generado": "2026-12-28T18:17:02.041526+00:00",
  "productos": [
+  {
+   "producto": "Auriculares de diadema con micrófono USB-C NGS VOX805",
+   "tienda": "bixoto",
+   "url": "https://www.chollometro.com/ofertas/auriculares-de-diadema-con-microfono-usb-c-ngs-vox805-2134262",
+   "precio_actual": 10.9,
+   "minimo": 10.9,
+   "maximo": 10.9,
+   "media": 10.9,
+   "muestras": 1,
+   "historial": [
+    10.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 18:17:01",
+   "slug": "auriculares-de-diadema-con-microfono-usb-c-ngs-vox805"
+  },
+  {
+   "producto": "FC 26 switch 2",
+   "tienda": "",
+   "url": "https://www.chollometro.com/ofertas/fifa-26-switch-2134264",
+   "precio_actual": 19.9,
+   "minimo": 19.9,
+   "maximo": 19.9,
+   "media": 19.9,
+   "muestras": 1,
+   "historial": [
+    19.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 18:17:01",
+   "slug": "fc-26-switch-2"
+  },
+  {
+   "producto": "Microsoft Surface Laptop 7 (Core Ultra 5, 16 GB / 256 GB, QWERTY ES)",
+   "tienda": "Electroprecio",
+   "url": "https://www.chollometro.com/ofertas/microsoft-surface-laptop-7-core-ultra-5-16-gb-256-gb-qwerty-es-2134271",
+   "precio_actual": 1093.0,
+   "minimo": 1093.0,
+   "maximo": 1093.0,
+   "media": 1093.0,
+   "muestras": 1,
+   "historial": [
+    1093.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 18:17:01",
+   "slug": "microsoft-surface-laptop-7-core-ultra-5-16-gb-256-gb-qwerty-es"
+  },
+  {
+   "producto": "Nioh 3 para PS5",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/nioh-3-para-ps5-2134259",
+   "precio_actual": 27.9,
+   "minimo": 27.9,
+   "maximo": 27.9,
+   "media": 27.9,
+   "muestras": 1,
+   "historial": [
+    27.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 18:17:01",
+   "slug": "nioh-3-para-ps5"
+  },
+  {
+   "producto": "OPPO Find N5 5G 16GB/512GB Negro 8,12 pulgadas 120Hz 50MP 5600mAh 80W NFC",
+   "tienda": "PowerPlanetOnline",
+   "url": "https://www.chollometro.com/ofertas/oppo-find-n5-5g-16gb512gb-negro-812-pulgadas-120hz-50mp-5600mah-80w-nfc-2134297",
+   "precio_actual": 1229.0,
+   "minimo": 1229.0,
+   "maximo": 1229.0,
+   "media": 1229.0,
+   "muestras": 1,
+   "historial": [
+    1229.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 18:17:01",
+   "slug": "oppo-find-n5-5g-16gb-512gb-negro-8-12-pulgadas-120hz-50mp-5600mah-80w-nfc"
+  },
+  {
+   "producto": "Portátil Acer Aspire Lite 15 AL15-54P-56UT (Intel Core Ultra 5 115U, 16GB LPDDR5, 512GB SSD, 15,6\" FHD)",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/portatil-acer-aspire-lite-15-al15-54p-56ut-intel-core-ultra-5-115u-16gb-lpddr5-512gb-ssd-156-fhd-2134260",
+   "precio_actual": 629.0,
+   "minimo": 629.0,
+   "maximo": 629.0,
+   "media": 629.0,
+   "muestras": 1,
+   "historial": [
+    629.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 18:17:01",
+   "slug": "portatil-acer-aspire-lite-15-al15-54p-56ut-intel-core-ultra-5-115u-16gb-lpddr5-5"
+  },
+  {
+   "producto": "Portátil Acer Swift Air 14V, Intel Core 5 320, 8GB, 512GB SSD, 14\", W11 - Verde / Plata",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/portatil-acer-swift-air-14v-intel-core-5-320-8gb-512gb-ssd-14-w11-verde-plata-2134272",
+   "precio_actual": 629.1,
+   "minimo": 629.1,
+   "maximo": 629.1,
+   "media": 629.1,
+   "muestras": 1,
+   "historial": [
+    629.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 18:17:01",
+   "slug": "portatil-acer-swift-air-14v-intel-core-5-320-8gb-512gb-ssd-14-w11-verde-plata"
+  },
+  {
+   "producto": "Robot aspirador - iRobot F155440, 14.6 V, 90 min de autonomía, 70 dB(A), Verde",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/robot-aspirador-irobot-f155440-146-v-90-min-de-autonomia-70-dba-verde-2134287",
+   "precio_actual": 199.0,
+   "minimo": 199.0,
+   "maximo": 199.0,
+   "media": 199.0,
+   "muestras": 1,
+   "historial": [
+    199.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 18:17:01",
+   "slug": "robot-aspirador-irobot-f155440-14-6-v-90-min-de-autonomia-70-db-a-verde"
+  },
   {
    "producto": "Brazo para monitor MSI MPG MT201RG con RGB (hasta 49 pulgadas y 20 kg)",
    "tienda": "MSI (Tienda)",
