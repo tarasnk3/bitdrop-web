@@ -1,6 +1,120 @@
 {
- "generado": "2026-12-28T12:17:02.787418+00:00",
+ "generado": "2026-12-28T12:44:19.640743+00:00",
  "productos": [
+  {
+   "producto": "Canon RF 100-400mm F5.6-8 IS USM Teleobjetivo Portátil 635g",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/canon-rf-100-400mm-f56-8-is-usm-teleobjetivo-portatil-635g-2133884",
+   "precio_actual": 582.0,
+   "minimo": 582.0,
+   "maximo": 582.0,
+   "media": 582.0,
+   "muestras": 1,
+   "historial": [
+    582.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 12:44:19",
+   "slug": "canon-rf-100-400mm-f5-6-8-is-usm-teleobjetivo-portatil-635g"
+  },
+  {
+   "producto": "EasySMX X05 Pro Mando Inalámbrico para PC",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/easysmx-x05-pro-mando-inalambrico-para-pc-gatillos-de-2-etapas-mejorados-botones-silenciosos-joysticks-hall-sondeo-1000hz-2133841",
+   "precio_actual": 27.07,
+   "minimo": 27.07,
+   "maximo": 27.07,
+   "media": 27.07,
+   "muestras": 1,
+   "historial": [
+    27.07
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 12:44:19",
+   "slug": "easysmx-x05-pro-mando-inalambrico-para-pc"
+  },
+  {
+   "producto": "Nintendo Switch 2 Hello Kitty Party Land Day One Edition (Game Key Card)",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/nintendo-switch-2-hello-kitty-party-land-day-one-edition-game-key-card-2133882",
+   "precio_actual": 34.9,
+   "minimo": 34.9,
+   "maximo": 34.9,
+   "media": 34.9,
+   "muestras": 1,
+   "historial": [
+    34.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 12:44:19",
+   "slug": "nintendo-switch-2-hello-kitty-party-land-day-one-edition-game-key-card"
+  },
+  {
+   "producto": "Nintendo Switch Hollow Knight",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/nintendo-switch-hollow-knight-2133885",
+   "precio_actual": 20.5,
+   "minimo": 20.5,
+   "maximo": 20.5,
+   "media": 20.5,
+   "muestras": 1,
+   "historial": [
+    20.5
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 12:44:19",
+   "slug": "nintendo-switch-hollow-knight"
+  },
+  {
+   "producto": "PS5 Anomalith",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/ps5-anomalith-2133887",
+   "precio_actual": 41.7,
+   "minimo": 41.7,
+   "maximo": 41.7,
+   "media": 41.7,
+   "muestras": 1,
+   "historial": [
+    41.7
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 12:44:19",
+   "slug": "ps5-anomalith"
+  },
+  {
+   "producto": "Sonos Sub 4 – Subwoofer inalámbrico (Negro o Blanco)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/sonos-sub-4-subwoofer-inalambrico-negro-o-blanco-2133901",
+   "precio_actual": 679.15,
+   "minimo": 679.15,
+   "maximo": 679.15,
+   "media": 679.15,
+   "muestras": 1,
+   "historial": [
+    679.15
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 12:44:19",
+   "slug": "sonos-sub-4-subwoofer-inalambrico-negro-o-blanco"
+  },
   {
    "producto": "Base de carga inalámbrica 4 en 1 HYPER HJ3004WHGL Qi2 45W USB-C plata/blanco, envío gratis",
    "tienda": "PcComponentes",
