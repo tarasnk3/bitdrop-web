@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-28T06:17:02.285068+00:00",
+ "generado": "2026-12-28T07:17:01.996080+00:00",
  "productos": [
+  {
+   "producto": "Altavoz Bluetooth Bose SoundLink Flex (2.ª Gen.) Arenisca (IP67, 12h, PositionIQ, Bluetooth 5.3, USB-C)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/altavoz-bluetooth-bose-soundlink-flex-2a-gen-arenisca-ip67-12h-positioniq-bluetooth-53-usb-c-2133460",
+   "precio_actual": 91.11,
+   "minimo": 91.11,
+   "maximo": 91.11,
+   "media": 91.11,
+   "muestras": 1,
+   "historial": [
+    91.11
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 07:17:01",
+   "slug": "altavoz-bluetooth-bose-soundlink-flex-2-gen-arenisca-ip67-12h-positioniq-bluetoo"
+  },
+  {
+   "producto": "Clair Obscur Expedition 33 PS5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/clair-obscur-expedition-33-ps5-2133470",
+   "precio_actual": 39.99,
+   "minimo": 39.99,
+   "maximo": 39.99,
+   "media": 39.99,
+   "muestras": 1,
+   "historial": [
+    39.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 07:17:01",
+   "slug": "clair-obscur-expedition-33-ps5"
+  },
+  {
+   "producto": "Kit Funda + Grips FR-TEC Rosa accesorio videoconsola (recogida en tienda gratis)",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/kit-funda-grips-fr-tec-rosa-accesorio-videoconsola-recogida-en-tienda-gratis-2133445",
+   "precio_actual": 4.95,
+   "minimo": 4.95,
+   "maximo": 4.95,
+   "media": 4.95,
+   "muestras": 1,
+   "historial": [
+    4.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 07:17:01",
+   "slug": "kit-funda-grips-fr-tec-rosa-accesorio-videoconsola-recogida-en-tienda-gratis"
+  },
+  {
+   "producto": "The Nightmare Box Vol 1 PS5 /The Nightmare Box Vol 2 PS5",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/the-nightmare-box-vol-1-ps5-the-nightmare-box-vol-2-ps5-2133465",
+   "precio_actual": 14.99,
+   "minimo": 14.99,
+   "maximo": 14.99,
+   "media": 14.99,
+   "muestras": 1,
+   "historial": [
+    14.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 07:17:01",
+   "slug": "the-nightmare-box-vol-1-ps5-the-nightmare-box-vol-2-ps5"
+  },
+  {
+   "producto": "USB-C KVM Switch para 2 Ordenadores y 1 Monitor (4K@60Hz), Conmutador KVM con 2 Puertos USB A y 1 Puerto USB C",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/usb-c-kvm-switch-para-2-ordenadores-y-1-monitor-4k-at-60hz-conmutador-kvm-con-2-puertos-usb-a-y-1-puerto-usb-c-2133450",
+   "precio_actual": 15.38,
+   "minimo": 15.38,
+   "maximo": 15.38,
+   "media": 15.38,
+   "muestras": 1,
+   "historial": [
+    15.38
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 07:17:01",
+   "slug": "usb-c-kvm-switch-para-2-ordenadores-y-1-monitor-4k-60hz-conmutador-kvm-con-2-pue"
+  },
   {
    "producto": "Auriculares gaming JBL Quantum 350 Wireless negro con micrófono",
    "tienda": "El Corte Inglés",
