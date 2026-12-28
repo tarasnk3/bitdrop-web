@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-28T16:17:02.324556+00:00",
+ "generado": "2026-12-28T17:17:02.274414+00:00",
  "productos": [
+  {
+   "producto": "Brazo para monitor MSI MPG MT201RG con RGB (hasta 49 pulgadas y 20 kg)",
+   "tienda": "MSI (Tienda)",
+   "url": "https://www.chollometro.com/ofertas/brazo-para-monitor-msi-mpg-mt201rg-con-rgb-hasta-49-pulgadas-y-20-kg-2134231",
+   "precio_actual": 69.0,
+   "minimo": 69.0,
+   "maximo": 69.0,
+   "media": 69.0,
+   "muestras": 1,
+   "historial": [
+    69.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 17:17:02",
+   "slug": "brazo-para-monitor-msi-mpg-mt201rg-con-rgb-hasta-49-pulgadas-y-20-kg"
+  },
+  {
+   "producto": "Convertible HP OmniBook 5 Flip 14-fp0004nsx (Intel Core 5 120U, 16GB LPDDR5, 512GB SSD, 14\" 2K táctil)",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/convertible-hp-omnibook-5-flip-14-fp0004nsx-intel-core-5-120u-16gb-lpddr5-512gb-ssd-14-2k-tactil-2134199",
+   "precio_actual": 899.1,
+   "minimo": 899.1,
+   "maximo": 899.1,
+   "media": 899.1,
+   "muestras": 1,
+   "historial": [
+    899.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 17:17:02",
+   "slug": "convertible-hp-omnibook-5-flip-14-fp0004nsx-intel-core-5-120u-16gb-lpddr5-512gb"
+  },
+  {
+   "producto": "Convertible Lenovo IdeaPad 5 2-en-1 14\" (Intel Core 5 315, 16GB DDR5, 512GB SSD, WUXGA táctil, W11)",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/convertible-lenovo-ideapad-5-2-en-1-14-intel-core-5-315-16gb-ddr5-512gb-ssd-wuxga-tactil-w11-2134197",
+   "precio_actual": 809.1,
+   "minimo": 809.1,
+   "maximo": 809.1,
+   "media": 809.1,
+   "muestras": 1,
+   "historial": [
+    809.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 17:17:02",
+   "slug": "convertible-lenovo-ideapad-5-2-en-1-14-intel-core-5-315-16gb-ddr5-512gb-ssd-wuxg"
+  },
+  {
+   "producto": "Portátil HP 15-fd1011nsx, Intel Core 7 150U, 16GB, 512GB SSD, 15,6\", W11 - Plata",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/portatil-hp-15-fd1011nsx-intel-core-7-150u-16gb-512gb-ssd-156-w11-plata-2134226",
+   "precio_actual": 629.1,
+   "minimo": 629.1,
+   "maximo": 629.1,
+   "media": 629.1,
+   "muestras": 1,
+   "historial": [
+    629.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 17:17:02",
+   "slug": "portatil-hp-15-fd1011nsx-intel-core-7-150u-16gb-512gb-ssd-15-6-w11-plata"
+  },
+  {
+   "producto": "Portátil HP OmniBook 3 16-bu0000ns (Intel Core 5 120U, 16GB DDR5, 512GB SSD, 16\" WUXGA 2K, W11) - Azul",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/portatil-hp-omnibook-3-16-bu0000ns-intel-core-5-120u-16gb-ddr5-512gb-ssd-16-wuxga-2k-w11-azul-2134202",
+   "precio_actual": 629.1,
+   "minimo": 629.1,
+   "maximo": 629.1,
+   "media": 629.1,
+   "muestras": 1,
+   "historial": [
+    629.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 17:17:02",
+   "slug": "portatil-hp-omnibook-3-16-bu0000ns-intel-core-5-120u-16gb-ddr5-512gb-ssd-16-wuxg"
+  },
   {
    "producto": "ASUS TUF Gaming VG249Q5A 23.8\" FullHD 200Hz Fast IPS G-SYNC FreeSync Altavoces",
    "tienda": "PcComponentes",
