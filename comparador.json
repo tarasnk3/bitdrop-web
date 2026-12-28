@@ -1,6 +1,197 @@
 {
- "generado": "2026-12-28T15:17:02.151669+00:00",
+ "generado": "2026-12-28T16:17:02.324556+00:00",
  "productos": [
+  {
+   "producto": "ASUS TUF Gaming VG249Q5A 23.8\" FullHD 200Hz Fast IPS G-SYNC FreeSync Altavoces",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/asus-tuf-gaming-vg249q5a-238-fullhd-200hz-fast-ips-g-sync-freesync-altavoces-2134118",
+   "precio_actual": 94.53,
+   "minimo": 94.53,
+   "maximo": 94.53,
+   "media": 94.53,
+   "muestras": 1,
+   "historial": [
+    94.53
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 16:17:02",
+   "slug": "asus-tuf-gaming-vg249q5a-23-8-fullhd-200hz-fast-ips-g-sync-freesync-altavoces"
+  },
+  {
+   "producto": "Cámara de seguridad IP Full HD 1080p Dahua F2C-PV – Interior y exterior (pared/techo)",
+   "tienda": "Electronica Barata",
+   "url": "https://www.chollometro.com/ofertas/camara-de-seguridad-ip-full-hd-1080p-dahua-f2c-pv-interior-y-exterior-paredtecho-2134139",
+   "precio_actual": 15.6,
+   "minimo": 15.6,
+   "maximo": 15.6,
+   "media": 15.6,
+   "muestras": 1,
+   "historial": [
+    15.6
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 16:17:02",
+   "slug": "camara-de-seguridad-ip-full-hd-1080p-dahua-f2c-pv-interior-y-exterior-pared-tech"
+  },
+  {
+   "producto": "FC 27 EDICION STANDARD juego digital PlayStation Store para PS4 y PS5",
+   "tienda": "PlayStation Store",
+   "url": "https://www.chollometro.com/ofertas/fc-27-edicion-standard-juego-digital-playstation-store-para-ps4-y-ps5-2134138",
+   "precio_actual": 31.99,
+   "minimo": 31.99,
+   "maximo": 31.99,
+   "media": 31.99,
+   "muestras": 1,
+   "historial": [
+    31.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 16:17:02",
+   "slug": "fc-27-edicion-standard-juego-digital-playstation-store-para-ps4-y-ps5"
+  },
+  {
+   "producto": "Ghost of Tsushima Director's Cut PS5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/ghost-of-tsushima-directors-cut-ps5-2134127",
+   "precio_actual": 34.9,
+   "minimo": 34.9,
+   "maximo": 34.9,
+   "media": 34.9,
+   "muestras": 1,
+   "historial": [
+    34.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 16:17:02",
+   "slug": "ghost-of-tsushima-director-s-cut-ps5"
+  },
+  {
+   "producto": "Google Fitbit Air Screenless Activity Tracker with Fitness Tracker, Heart Rate and Sleep Monitor",
+   "tienda": "Amazon.it",
+   "url": "https://www.chollometro.com/ofertas/google-fitbit-air-screenless-activity-tracker-with-fitness-tracker-heart-rate-and-sleep-monitor-2134116",
+   "precio_actual": 72.46,
+   "minimo": 72.46,
+   "maximo": 72.46,
+   "media": 72.46,
+   "muestras": 1,
+   "historial": [
+    72.46
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 16:17:02",
+   "slug": "google-fitbit-air-screenless-activity-tracker-with-fitness-tracker-heart-rate-an"
+  },
+  {
+   "producto": "Lenovo V530 Intel Core i5 i5-8400 4 GB DDR4-SDRAM 1 TB Unidad de disco duro W10 Pro SFF",
+   "tienda": "Econocom Store",
+   "url": "https://www.chollometro.com/ofertas/saltar-al-comienzo-de-la-galeria-de-imagenes-lenovo-v530-intel-core-i5-i5-8400-4-gb-ddr4-sdram-1-tb-unidad-de-disco-duro-w10-pro-sff-2134146",
+   "precio_actual": 126.24,
+   "minimo": 126.24,
+   "maximo": 126.24,
+   "media": 126.24,
+   "muestras": 1,
+   "historial": [
+    126.24
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 16:17:02",
+   "slug": "lenovo-v530-intel-core-i5-i5-8400-4-gb-ddr4-sdram-1-tb-unidad-de-disco-duro-w10"
+  },
+  {
+   "producto": "Logitech M185 Ratón Inalámbrico, 2.4GHz con Mini Receptor USB",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/logitech-m185-raton-inalambrico-24ghz-con-mini-receptor-usb-2134130",
+   "precio_actual": 7.84,
+   "minimo": 7.84,
+   "maximo": 7.84,
+   "media": 7.84,
+   "muestras": 1,
+   "historial": [
+    7.84
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 16:17:02",
+   "slug": "logitech-m185-raton-inalambrico-2-4ghz-con-mini-receptor-usb"
+  },
+  {
+   "producto": "Predator: Hunting Grounds (PS5)",
+   "tienda": "tradeinn",
+   "url": "https://www.chollometro.com/ofertas/predator-hunting-grounds-ps5-2134144",
+   "precio_actual": 18.99,
+   "minimo": 18.99,
+   "maximo": 18.99,
+   "media": 18.99,
+   "muestras": 1,
+   "historial": [
+    18.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 16:17:02",
+   "slug": "predator-hunting-grounds-ps5"
+  },
+  {
+   "producto": "Star Fox Nintendo Switch 2",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/star-fox-nintendo-switch-2-2134122",
+   "precio_actual": 45.9,
+   "minimo": 39.99,
+   "maximo": 45.9,
+   "media": 42.95,
+   "muestras": 2,
+   "historial": [
+    39.99,
+    45.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": -6.9,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 16:17:02",
+   "slug": "star-fox-nintendo-switch-2"
+  },
+  {
+   "producto": "Switch y PS5 - Unpetrified: Echoes of Nature",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/switch-y-ps5-unpetrified-echoes-of-nature-2134128",
+   "precio_actual": 20.99,
+   "minimo": 20.99,
+   "maximo": 20.99,
+   "media": 20.99,
+   "muestras": 1,
+   "historial": [
+    20.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 16:17:02",
+   "slug": "switch-y-ps5-unpetrified-echoes-of-nature"
+  },
   {
    "producto": "Altavoces de exteriores por bluetooth",
    "tienda": "Amazon",
@@ -2831,25 +3022,6 @@
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-27 00:17:02",
    "slug": "logitech-g-g305-lightspeed-raton-gaming-inalambrico-hero-12k-blanco"
-  },
-  {
-   "producto": "Star Fox Nintendo Switch 2",
-   "tienda": "Game",
-   "url": "https://www.chollometro.com/ofertas/star-fox-nintendo-switch-2-2132033",
-   "precio_actual": 39.99,
-   "minimo": 39.99,
-   "maximo": 39.99,
-   "media": 39.99,
-   "muestras": 1,
-   "historial": [
-    39.99
-   ],
-   "puntuacion": null,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-27 00:17:02",
-   "slug": "star-fox-nintendo-switch-2"
   },
   {
    "producto": "THERMALRIGHT TR Trofeo Visión LCD Negro 17,4 cm (6,86\") de pantalla LCD a todo color (resolución 1280 x 480)",
