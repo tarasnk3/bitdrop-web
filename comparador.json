@@ -1,6 +1,139 @@
 {
- "generado": "2026-12-28T07:17:01.996080+00:00",
+ "generado": "2026-12-28T08:17:02.145386+00:00",
  "productos": [
+  {
+   "producto": "Auriculares inalámbricos - Sonos Ace, Supraaurales, Inalámbricos, 30 horas de autonomía, Cancelación de",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/auriculares-inalambricos-sonos-ace-supraaurales-inalambricos-30-horas-de-autonomia-cancelacion-de-ruido-negro-2133529",
+   "precio_actual": 169.0,
+   "minimo": 169.0,
+   "maximo": 169.0,
+   "media": 169.0,
+   "muestras": 1,
+   "historial": [
+    169.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 08:17:01",
+   "slug": "auriculares-inalambricos-sonos-ace-supraaurales-inalambricos-30-horas-de-autonom"
+  },
+  {
+   "producto": "Cámara mirrorless Canon EOS R100 + RF-S 18-45mm (APS-C 24,1MP, 4K, visor OLED, Dual Pixel AF, Wi-Fi/BT)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/camara-mirrorless-canon-eos-r100-rf-s-18-45mm-aps-c-241mp-4k-visor-oled-dual-pixel-af-wi-fibt-2133509",
+   "precio_actual": 413.0,
+   "minimo": 413.0,
+   "maximo": 413.0,
+   "media": 413.0,
+   "muestras": 1,
+   "historial": [
+    413.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 08:17:01",
+   "slug": "camara-mirrorless-canon-eos-r100-rf-s-18-45mm-aps-c-24-1mp-4k-visor-oled-dual-pi"
+  },
+  {
+   "producto": "D-Link DIS-H30-24 Fuente de Alimentación 30W Compatible con Switch DIS-100G / DIS-300G",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/d-link-dis-h30-24-fuente-de-alimentacion-30w-compatible-con-switch-dis-100g-dis-300g-2133508",
+   "precio_actual": 22.32,
+   "minimo": 22.32,
+   "maximo": 22.32,
+   "media": 22.32,
+   "muestras": 1,
+   "historial": [
+    22.32
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 08:17:01",
+   "slug": "d-link-dis-h30-24-fuente-de-alimentacion-30w-compatible-con-switch-dis-100g-dis"
+  },
+  {
+   "producto": "EA SPORTS FC27 PS5",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/ea-sports-fc27-ps5-2133506",
+   "precio_actual": 36.99,
+   "minimo": 36.99,
+   "maximo": 36.99,
+   "media": 36.99,
+   "muestras": 1,
+   "historial": [
+    36.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 08:17:01",
+   "slug": "ea-sports-fc27-ps5"
+  },
+  {
+   "producto": "Logitech M240 Silencioso Bluetooth Ratón, inalámbrico, Compacto Portátil, seguimiento suave, batería 18",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/logitech-m240-silencioso-bluetooth-raton-inalambrico-compacto-portatil-seguimiento-suave-bateria-18-meses-windows-macos-chromeos-2133518",
+   "precio_actual": 11.35,
+   "minimo": 11.35,
+   "maximo": 11.35,
+   "media": 11.35,
+   "muestras": 1,
+   "historial": [
+    11.35
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 08:17:01",
+   "slug": "logitech-m240-silencioso-bluetooth-raton-inalambrico-compacto-portatil-seguimien"
+  },
+  {
+   "producto": "Placa base GIGABYTE H610M D3W DDR4 Micro-ATX LGA1700 para Intel Core 14ª gen, M.2 PCIe 3.0 y USB 3.2",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/placa-base-gigabyte-h610m-d3w-ddr4-micro-atx-lga1700-para-intel-core-14a-gen-m2-pcie-30-y-usb-32-2133520",
+   "precio_actual": 46.82,
+   "minimo": 46.82,
+   "maximo": 46.82,
+   "media": 46.82,
+   "muestras": 1,
+   "historial": [
+    46.82
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 08:17:01",
+   "slug": "placa-base-gigabyte-h610m-d3w-ddr4-micro-atx-lga1700-para-intel-core-14-gen-m-2"
+  },
+  {
+   "producto": "SteelSeries Aeon Pro - Mando Inalámbrico para XBOX, PC y movil. Base QuickSwitch, 2 baterías Infinite Power",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/steelseries-aeon-pro-mando-inalambrico-para-xbox-pc-y-movil-base-quickswitch-2-baterias-infinite-power-sticks-y-gatillos-efecto-hall-2133513",
+   "precio_actual": 214.29,
+   "minimo": 214.29,
+   "maximo": 214.29,
+   "media": 214.29,
+   "muestras": 1,
+   "historial": [
+    214.29
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-28 08:17:01",
+   "slug": "steelseries-aeon-pro-mando-inalambrico-para-xbox-pc-y-movil-base-quickswitch-2-b"
+  },
   {
    "producto": "Altavoz Bluetooth Bose SoundLink Flex (2.ª Gen.) Arenisca (IP67, 12h, PositionIQ, Bluetooth 5.3, USB-C)",
    "tienda": "Amazon",
