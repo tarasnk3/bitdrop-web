@@ -17,6 +17,16 @@ Cada ejecucion:
    otros buscadores) de las URLs publicas cambiadas.
 4. Una vez por semana deja una copia de seguridad de la base de datos
    (se conservan las 4 ultimas).
+5. Vigilancia de productos populares (aprobada por Taras el 2026-12-27):
+   reexamina TODO el historial, no solo el feed de hoy, buscando caidas
+   excepcionales (minimo historico con 3+ muestras o mas del 40 % por
+   debajo del precio habitual/media). Maximo una candidata al dia y sin
+   repetir producto en 14 dias. La candidata se guarda SOLO en local
+   (datos/alerta-candidata.json) y se registra en el log: la Pi no
+   publica en Telegram (el token vive en el bot de GitHub) y nada sale
+   solo hasta que Taras vea la primera prueba y apruebe la via de
+   publicacion. Prueba sin consumir cupo:
+   python3 motor.py --vigilancia-prueba
 
 Sin dependencias externas: solo la libreria estandar de Python 3.
 El bot de GitHub sigue publicando; la Pi solo observa y recuerda.
@@ -30,6 +40,7 @@ import os
 import re
 import sqlite3
 import statistics
+import sys
 import time
 import unicodedata
 import urllib.error
@@ -1217,7 +1228,145 @@ def publicar_archivos(archivos):
     )
 
 
+# ── Vigilancia de productos populares (2026-12-27) ──────────────────
+# Lista acordada: Echo, AirPods, mandos PS5/Xbox, SSD y relojes
+# inteligentes. Se busca sobre el titulo normalizado (sin acentos).
+VIGILANCIA_POPULARES = (
+    "echo dot", "echo spot", "echo pop", "echo show", "echo studio",
+    "airpods", "dualsense", "mando ps5", "mando playstation",
+    "mando xbox", "ssd", "smartwatch", "reloj inteligente",
+)
+VIGILANCIA_AHORRO_MINIMO_PCT = 40.0   # mas del 40 % bajo el habitual
+VIGILANCIA_PRECIO_MINIMO = 15.0       # mismo ticket minimo que el bot
+VIGILANCIA_DIAS_SIN_REPETIR = 14
+VIGILANCIA_ESTADO = os.path.join(BASE, "datos", "vigilancia-estado.json")
+VIGILANCIA_CANDIDATA = os.path.join(BASE, "datos", "alerta-candidata.json")
+
+
+def es_popular(titulo):
+    texto = _sin_acentos(titulo or "")
+    return any(p in texto for p in VIGILANCIA_POPULARES)
+
+
+def motivo_excepcional(p):
+    """Motivo si la caida es excepcional, o None. Sin inventar datos:
+    minimo historico exige 3+ muestras y precio por debajo de la media
+    (una serie plana no es una caida); la via del 40 % compara contra
+    la media guardada, que es el precio habitual que conocemos."""
+    actual = p.get("precio_actual")
+    media = p.get("media")
+    if not _precio_valido(actual) or not _precio_valido(media):
+        return None
+    if actual < VIGILANCIA_PRECIO_MINIMO:
+        return None
+    ahorro = (media - actual) / media * 100
+    if ahorro > VIGILANCIA_AHORRO_MINIMO_PCT:
+        return f"{ahorro:.0f}% por debajo de su precio habitual"
+    if (p.get("muestras", 0) >= 3 and p.get("es_minimo_historico")
+            and actual < media):
+        return "minimo historico en nuestro historial"
+    return None
+
+
+def seleccionar_candidata(productos, estado, hoy):
+    """La mejor candidata de hoy o None. Respeta maximo una al dia y
+    no repetir producto en 14 dias (estado: {ultima_fecha, productos})."""
+    if (estado or {}).get("ultima_fecha") == hoy.isoformat():
+        return None
+    vistos = (estado or {}).get("productos") or {}
+    candidatas = []
+    for p in productos or []:
+        if not es_popular(p.get("producto")):
+            continue
+        motivo = motivo_excepcional(p)
+        if not motivo:
+            continue
+        clave = p.get("slug") or clave_titulo(p.get("producto", ""))
+        ultima = vistos.get(clave)
+        if ultima:
+            try:
+                dias = (hoy - datetime.strptime(ultima, "%Y-%m-%d").date()).days
+            except ValueError:
+                dias = VIGILANCIA_DIAS_SIN_REPETIR
+            if dias < VIGILANCIA_DIAS_SIN_REPETIR:
+                continue
+        media = p.get("media") or p.get("precio_actual")
+        ahorro = (media - p["precio_actual"]) / media * 100 if media else 0
+        candidatas.append((ahorro, clave, motivo, p))
+    if not candidatas:
+        return None
+    candidatas.sort(key=lambda c: c[0], reverse=True)
+    ahorro, clave, motivo, p = candidatas[0]
+    return {
+        "fecha": hoy.isoformat(),
+        "clave": clave,
+        "producto": p.get("producto"),
+        "tienda": p.get("tienda"),
+        "url": p.get("url"),
+        "precio_actual": p.get("precio_actual"),
+        "precio_habitual_media": p.get("media"),
+        "minimo": p.get("minimo"),
+        "muestras": p.get("muestras"),
+        "ahorro_vs_media_pct": round(ahorro, 1),
+        "motivo": motivo,
+        "slug": p.get("slug"),
+        # La publicacion sigue necesitando foto valida y el filtro de
+        # calidad del bot; la Pi solo detecta, no publica.
+        "estado": "candidata_sin_publicar",
+    }
+
+
+def _leer_json(ruta, defecto):
+    try:
+        with open(ruta, encoding="utf-8") as f:
+            datos = json.load(f)
+        return datos if isinstance(datos, dict) else defecto
+    except (OSError, ValueError):
+        return defecto
+
+
+def _escribir_json_atomico(ruta, datos):
+    os.makedirs(os.path.dirname(ruta), exist_ok=True)
+    temporal = ruta + ".tmp"
+    with open(temporal, "w", encoding="utf-8") as f:
+        json.dump(datos, f, ensure_ascii=False, indent=1)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(temporal, ruta)
+
+
+def vigilancia(productos, hoy=None, prueba=False):
+    """Evalua el historial completo. En modo prueba no consume el cupo
+    del dia ni marca el producto: sirve para ensenar la primera prueba
+    a Taras antes de que nada se publique solo."""
+    hoy = hoy or datetime.now().date()
+    estado = _leer_json(VIGILANCIA_ESTADO, {})
+    candidata = seleccionar_candidata(productos, estado, hoy)
+    populares = [p for p in (productos or []) if es_popular(p.get("producto"))]
+    if candidata and not prueba:
+        estado["ultima_fecha"] = hoy.isoformat()
+        estado.setdefault("productos", {})[candidata["clave"]] = hoy.isoformat()
+        _escribir_json_atomico(VIGILANCIA_ESTADO, estado)
+        _escribir_json_atomico(VIGILANCIA_CANDIDATA, candidata)
+    return {
+        "prueba": prueba,
+        "fecha": hoy.isoformat(),
+        "productos_vigilados": len(populares),
+        "candidata": candidata,
+    }
+
+
+def vigilancia_prueba():
+    datos = _leer_json(SALIDA, {})
+    resultado = vigilancia(datos.get("productos") or [], prueba=True)
+    print(json.dumps(resultado, ensure_ascii=False, indent=1))
+    return resultado
+
+
 def main():
+    if "--vigilancia-prueba" in sys.argv[1:]:
+        vigilancia_prueba()
+        return
     con = abrir_db()
     ofertas = []
     for nombre, fuente in (
@@ -1232,6 +1381,18 @@ def main():
             log(f"{nombre} no disponible: {e}")
     nuevos = guardar(con, ofertas)
     datos = generar_comparador(con)
+    try:
+        vig = vigilancia(datos["productos"])
+        if vig["candidata"]:
+            c = vig["candidata"]
+            log(f"vigilancia: candidata SIN publicar {c['producto']} "
+                f"{c['precio_actual']} EUR ({c['motivo']}); "
+                f"guardada en datos/alerta-candidata.json")
+        else:
+            log(f"vigilancia: {vig['productos_vigilados']} populares, "
+                "sin caida excepcional hoy")
+    except Exception as e:
+        log(f"vigilancia no evaluada: {e}")
     copia_semanal(con)
     con.close()
     total = len(datos["productos"])
