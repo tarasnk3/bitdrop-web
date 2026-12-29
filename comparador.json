@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-29T17:17:02.874362+00:00",
+ "generado": "2026-12-29T18:17:02.330410+00:00",
  "productos": [
+  {
+   "producto": "Altavoz bluetooth - Sonos Era 100sl, Alimentación por Cable, WiFi 6, Control Táctil Intuitivo, Sonido",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/altavoz-bluetooth-sonos-era-100sl-alimentacion-por-cable-wifi-6-control-tactil-intuitivo-sonido-estereo-negro-2135614",
+   "precio_actual": 135.0,
+   "minimo": 135.0,
+   "maximo": 135.0,
+   "media": 135.0,
+   "muestras": 1,
+   "historial": [
+    135.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 18:17:02",
+   "slug": "altavoz-bluetooth-sonos-era-100sl-alimentacion-por-cable-wifi-6-control-tactil-i"
+  },
+  {
+   "producto": "Correa oficial Samsung Athleisure verde salvia para Galaxy Watch8 (talla M/L)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/correa-oficial-samsung-athleisure-verde-salvia-para-galaxy-watch8-talla-ml-2135621",
+   "precio_actual": 23.03,
+   "minimo": 23.03,
+   "maximo": 23.03,
+   "media": 23.03,
+   "muestras": 1,
+   "historial": [
+    23.03
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 18:17:02",
+   "slug": "correa-oficial-samsung-athleisure-verde-salvia-para-galaxy-watch8-talla-m-l"
+  },
+  {
+   "producto": "EasySMX X05 Mando Inalámbrico para PC, Joysticks y Gatillos de Efecto Hall RGB 2.4G/Bluetooth/Cable Turbo",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/easysmx-x05-mando-inalambrico-para-pc-joysticks-y-gatillos-de-efecto-hall-rgb-24gbluetoothcable-turbo-doble-vibracion-pcsteamswitch-2135629",
+   "precio_actual": 21.59,
+   "minimo": 21.59,
+   "maximo": 21.59,
+   "media": 21.59,
+   "muestras": 1,
+   "historial": [
+    21.59
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 18:17:02",
+   "slug": "easysmx-x05-mando-inalambrico-para-pc-joysticks-y-gatillos-de-efecto-hall-rgb-2"
+  },
+  {
+   "producto": "TV Neo QLED Mini LED 214cm (85\") Samsung TQ85QN80HAUXXC 4K Smart TV con Vision AI Football Mode 144Hz",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/tv-neo-qled-mini-led-214cm-85-samsung-tq85qn80hauxxc-4k-smart-tv-con-vision-ai-football-mode-144hz-2135620",
+   "precio_actual": 1259.1,
+   "minimo": 1259.1,
+   "maximo": 1259.1,
+   "media": 1259.1,
+   "muestras": 1,
+   "historial": [
+    1259.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 18:17:02",
+   "slug": "tv-neo-qled-mini-led-214cm-85-samsung-tq85qn80hauxxc-4k-smart-tv-con-vision-ai-f"
+  },
+  {
+   "producto": "TV RGB Mini LED 139 cm (55\") LG 55MRGB88B6B 4K, Smart TV, AI, MRGB88",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/tv-rgb-mini-led-139-cm-55-lg-55mrgb88b6b-4k-smart-tv-ai-mrgb88-2135627",
+   "precio_actual": 674.1,
+   "minimo": 674.1,
+   "maximo": 674.1,
+   "media": 674.1,
+   "muestras": 1,
+   "historial": [
+    674.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 18:17:02",
+   "slug": "tv-rgb-mini-led-139-cm-55-lg-55mrgb88b6b-4k-smart-tv-ai-mrgb88"
+  },
   {
    "producto": "CORSAIR Vengeance DDR5 32GB (2 x 16GB) hasta 6000MHz AMD Intel RAM",
    "tienda": "Amazon",
