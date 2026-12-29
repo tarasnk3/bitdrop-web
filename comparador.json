@@ -1,6 +1,139 @@
 {
- "generado": "2026-12-29T12:17:02.878481+00:00",
+ "generado": "2026-12-29T13:17:02.129172+00:00",
  "productos": [
+  {
+   "producto": "Corsair Sf850 SFX",
+   "tienda": "Carrefour",
+   "url": "https://www.chollometro.com/ofertas/corsair-sf850-sfx-2135218",
+   "precio_actual": 103.72,
+   "minimo": 103.72,
+   "maximo": 103.72,
+   "media": 103.72,
+   "muestras": 1,
+   "historial": [
+    103.72
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 13:17:01",
+   "slug": "corsair-sf850-sfx"
+  },
+  {
+   "producto": "Lenovo IdeaPad Slim 3 15AMN8, 15.6\" Full-HD, AMD Ryzen 5 40, 8GB RAM, 512GB SSD, Radeon 610M, Sin sistema",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/lenovo-ideapad-slim-3-15amn8-156-full-hd-amd-ryzen-5-40-8gb-ram-512gb-ssd-radeon-610m-sin-sistema-operativo-sin-cargador-2135249",
+   "precio_actual": 399.0,
+   "minimo": 399.0,
+   "maximo": 399.0,
+   "media": 399.0,
+   "muestras": 1,
+   "historial": [
+    399.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 13:17:01",
+   "slug": "lenovo-ideapad-slim-3-15amn8-15-6-full-hd-amd-ryzen-5-40-8gb-ram-512gb-ssd-radeo"
+  },
+  {
+   "producto": "Lenovo IdeaPad Slim 3 15IWC11, 15.3\" WUXGA, Intel Core 5 315, 8GB RAM, 512GB SSD, HD Graphics, Sin sistema",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/lenovo-ideapad-slim-3-15iwc11-153-wuxga-intel-core-5-315-8gb-ram-512gb-ssd-hd-graphics-sin-sistema-operativo-sin-cargador-gris-2135246",
+   "precio_actual": 429.0,
+   "minimo": 429.0,
+   "maximo": 429.0,
+   "media": 429.0,
+   "muestras": 1,
+   "historial": [
+    429.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 13:17:01",
+   "slug": "lenovo-ideapad-slim-3-15iwc11-15-3-wuxga-intel-core-5-315-8gb-ram-512gb-ssd-hd-g"
+  },
+  {
+   "producto": "Mando con cable Steelplay para PS4 y PC, botones programables, cable de 3 m y salida de auriculares (rojo)",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/mando-con-cable-steelplay-para-ps4-y-pc-botones-programables-cable-de-3-m-y-salida-de-auriculares-rojo-2135240",
+   "precio_actual": 15.99,
+   "minimo": 15.99,
+   "maximo": 15.99,
+   "media": 15.99,
+   "muestras": 1,
+   "historial": [
+    15.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 13:17:01",
+   "slug": "mando-con-cable-steelplay-para-ps4-y-pc-botones-programables-cable-de-3-m-y-sali"
+  },
+  {
+   "producto": "Nintendo Switch Mario + Rabbids Kingdom Battle (Code in a Box)",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/nintendo-switch-mario-rabbids-kingdom-battle-code-in-a-box-2135216",
+   "precio_actual": 12.4,
+   "minimo": 12.4,
+   "maximo": 12.4,
+   "media": 12.4,
+   "muestras": 1,
+   "historial": [
+    12.4
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 13:17:01",
+   "slug": "nintendo-switch-mario-rabbids-kingdom-battle-code-in-a-box"
+  },
+  {
+   "producto": "NOX Infinity Beta Semitorre ATX/M-ATX/ITX con Ventana de Cristal Templado y Frontal Mesh Negro",
+   "tienda": "Outlet PC",
+   "url": "https://www.chollometro.com/ofertas/nox-infinity-beta-semitorre-atxm-atxitx-con-ventana-de-cristal-templado-y-frontal-mesh-negro-2135228",
+   "precio_actual": 19.99,
+   "minimo": 19.99,
+   "maximo": 19.99,
+   "media": 19.99,
+   "muestras": 1,
+   "historial": [
+    19.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 13:17:01",
+   "slug": "nox-infinity-beta-semitorre-atx-m-atx-itx-con-ventana-de-cristal-templado-y-fron"
+  },
+  {
+   "producto": "NOX Infinity Gamma Semitorre ATX ARGB, cristal templado, ventilador 120mm, negro.",
+   "tienda": "Outlet PC",
+   "url": "https://www.chollometro.com/ofertas/nox-infinity-gamma-semitorre-atx-argb-cristal-templado-ventilador-120mm-negro-nox-infinity-beta-1999eur-2135235",
+   "precio_actual": 24.99,
+   "minimo": 24.99,
+   "maximo": 24.99,
+   "media": 24.99,
+   "muestras": 1,
+   "historial": [
+    24.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 13:17:01",
+   "slug": "nox-infinity-gamma-semitorre-atx-argb-cristal-templado-ventilador-120mm-negro"
+  },
   {
    "producto": "ASUS PRIME H610M-A-CSM",
    "tienda": "PcComponentes",
