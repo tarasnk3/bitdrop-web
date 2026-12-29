@@ -1,6 +1,63 @@
 {
- "generado": "2026-12-29T16:17:02.183038+00:00",
+ "generado": "2026-12-29T17:17:02.874362+00:00",
  "productos": [
+  {
+   "producto": "CORSAIR Vengeance DDR5 32GB (2 x 16GB) hasta 6000MHz AMD Intel RAM",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/corsair-vengeance-ddr5-32gb-2-x-16gb-hasta-6000mhz-amd-intel-ram-2135537",
+   "precio_actual": 429.99,
+   "minimo": 429.99,
+   "maximo": 429.99,
+   "media": 429.99,
+   "muestras": 1,
+   "historial": [
+    429.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 17:17:02",
+   "slug": "corsair-vengeance-ddr5-32gb-2-x-16gb-hasta-6000mhz-amd-intel-ram"
+  },
+  {
+   "producto": "LC-Power LC-M44-DFHD-120 Monitor UltraWide Full HD 43,8 IPS",
+   "tienda": "bixoto",
+   "url": "https://www.chollometro.com/ofertas/lc-power-lc-m44-dfhd-120-monitor-ultrawide-full-hd-438-ips-2135541",
+   "precio_actual": 505.79,
+   "minimo": 505.79,
+   "maximo": 505.79,
+   "media": 505.79,
+   "muestras": 1,
+   "historial": [
+    505.79
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 17:17:02",
+   "slug": "lc-power-lc-m44-dfhd-120-monitor-ultrawide-full-hd-43-8-ips"
+  },
+  {
+   "producto": "Router-Starlink Mini X-MU-MIMO-Kit compacto y Portátil, WiFi Integrado - Internet de Alta Velocidad y Baja",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/router-starlink-mini-x-mu-mimo-kit-compacto-y-portatil-wifi-integrado-internet-de-alta-velocidad-y-baja-latencia-en-cualquier-lugar-2135552",
+   "precio_actual": 169.0,
+   "minimo": 169.0,
+   "maximo": 169.0,
+   "media": 169.0,
+   "muestras": 1,
+   "historial": [
+    169.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 17:17:02",
+   "slug": "router-starlink-mini-x-mu-mimo-kit-compacto-y-portatil-wifi-integrado-internet-d"
+  },
   {
    "producto": "Fuente de Alimentación Zolyd PM1000 1000W 80 Plus Platinum Full Modular ATX 3.1 (PCIe 5.0, Negra)",
    "tienda": "You Get",
