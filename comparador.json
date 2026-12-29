@@ -1,6 +1,158 @@
 {
- "generado": "2026-12-28T21:17:02.392510+00:00",
+ "generado": "2026-12-29T00:17:02.299557+00:00",
  "productos": [
+  {
+   "producto": "4kg de PLA Blanco, Negro, Rojo y Azul",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/4kg-de-pla-blanco-negro-rojo-y-azul-2134654",
+   "precio_actual": 36.09,
+   "minimo": 36.09,
+   "maximo": 36.09,
+   "media": 36.09,
+   "muestras": 1,
+   "historial": [
+    36.09
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 00:17:02",
+   "slug": "4kg-de-pla-blanco-negro-rojo-y-azul"
+  },
+  {
+   "producto": "Canon EOS R10 Cámara Mirrorless APS-C 24.2MP + RF-S 18-45mm IS STM",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/canon-eos-r10-camara-mirrorless-aps-c-242mp-rf-s-18-45mm-is-stm-2134633",
+   "precio_actual": 806.0,
+   "minimo": 806.0,
+   "maximo": 806.0,
+   "media": 806.0,
+   "muestras": 1,
+   "historial": [
+    806.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 00:17:02",
+   "slug": "canon-eos-r10-camara-mirrorless-aps-c-24-2mp-rf-s-18-45mm-is-stm"
+  },
+  {
+   "producto": "Canon RF 75-300mm F4-5.6 Teleobjetivo Zoom Deportes Vida Silvestre",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/canon-rf-75-300mm-f4-56-teleobjetivo-zoom-deportes-vida-silvestre-2134631",
+   "precio_actual": 227.0,
+   "minimo": 227.0,
+   "maximo": 227.0,
+   "media": 227.0,
+   "muestras": 1,
+   "historial": [
+    227.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 00:17:02",
+   "slug": "canon-rf-75-300mm-f4-5-6-teleobjetivo-zoom-deportes-vida-silvestre"
+  },
+  {
+   "producto": "Canon RF 85mm F2 Macro IS STM Objetivo Retrato, Apertura f/2 Luminosa",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/canon-rf-85mm-f2-macro-is-stm-objetivo-retrato-apertura-f2-luminosa-2134634",
+   "precio_actual": 531.0,
+   "minimo": 531.0,
+   "maximo": 531.0,
+   "media": 531.0,
+   "muestras": 1,
+   "historial": [
+    531.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 00:17:02",
+   "slug": "canon-rf-85mm-f2-macro-is-stm-objetivo-retrato-apertura-f-2-luminosa"
+  },
+  {
+   "producto": "EasySMX Elite D10 Mando Inalámbrico PC con Base de Carga Joysticks TMR Gatillos Hall de Modo Dual Botones",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/easysmx-elite-d10-mando-inalambrico-pc-con-base-de-carga-joysticks-tmr-gatillos-hall-de-modo-dual-botones-mecanicos-sondeo-1000-hz-rgb-2134626",
+   "precio_actual": 43.79,
+   "minimo": 43.79,
+   "maximo": 43.79,
+   "media": 43.79,
+   "muestras": 1,
+   "historial": [
+    43.79
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 00:17:02",
+   "slug": "easysmx-elite-d10-mando-inalambrico-pc-con-base-de-carga-joysticks-tmr-gatillos"
+  },
+  {
+   "producto": "Oura Ring 5 Silver y Black también",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/oura-ring-5-silvery-black-tambien-2134637",
+   "precio_actual": 299.0,
+   "minimo": 299.0,
+   "maximo": 299.0,
+   "media": 299.0,
+   "muestras": 1,
+   "historial": [
+    299.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 00:17:02",
+   "slug": "oura-ring-5-silver-y-black-tambien"
+  },
+  {
+   "producto": "Quadle | Nintendo Switch | Digital (descatalogado en Steam)",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/quadle-nintendo-switch-digital-descatalogado-en-steam-2134658",
+   "precio_actual": 3.49,
+   "minimo": 3.49,
+   "maximo": 3.49,
+   "media": 3.49,
+   "muestras": 1,
+   "historial": [
+    3.49
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 00:17:02",
+   "slug": "quadle-nintendo-switch-digital-descatalogado-en-steam"
+  },
+  {
+   "producto": "Silla gaming Vertagear SL1800 con soporte lumbar ContourMax (negra y rojo burdeos)",
+   "tienda": "Pixmania",
+   "url": "https://www.chollometro.com/ofertas/silla-gaming-vertagear-sl1800-con-soporte-lumbar-contourmax-negra-y-rojo-burdeos-2134645",
+   "precio_actual": 139.99,
+   "minimo": 139.99,
+   "maximo": 139.99,
+   "media": 139.99,
+   "muestras": 1,
+   "historial": [
+    139.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 00:17:02",
+   "slug": "silla-gaming-vertagear-sl1800-con-soporte-lumbar-contourmax-negra-y-rojo-burdeos"
+  },
   {
    "producto": "Auriculares Defender Eclipse RGB inalámbricos USB para gaming con aislamiento cerrado",
    "tienda": "PcComponentes",
