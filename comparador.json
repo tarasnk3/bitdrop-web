@@ -1,6 +1,44 @@
 {
- "generado": "2026-12-29T15:17:02.923783+00:00",
+ "generado": "2026-12-29T16:17:02.183038+00:00",
  "productos": [
+  {
+   "producto": "Fuente de Alimentación Zolyd PM1000 1000W 80 Plus Platinum Full Modular ATX 3.1 (PCIe 5.0, Negra)",
+   "tienda": "You Get",
+   "url": "https://www.chollometro.com/ofertas/fuente-de-alimentacion-zolyd-pm1000-1000w-80-plus-platinum-full-modular-atx-31-pcie-50-negra-2135455",
+   "precio_actual": 129.9,
+   "minimo": 129.9,
+   "maximo": 129.9,
+   "media": 129.9,
+   "muestras": 1,
+   "historial": [
+    129.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 16:17:01",
+   "slug": "fuente-de-alimentacion-zolyd-pm1000-1000w-80-plus-platinum-full-modular-atx-3-1"
+  },
+  {
+   "producto": "Televisor Samsung TQ65QN700C 65\" Neo QLED 8K Smart TV",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/televisor-samsung-tq65qn700c-65-neo-qled-8k-smart-tv-2135441",
+   "precio_actual": 1914.17,
+   "minimo": 1914.17,
+   "maximo": 1914.17,
+   "media": 1914.17,
+   "muestras": 1,
+   "historial": [
+    1914.17
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 16:17:01",
+   "slug": "televisor-samsung-tq65qn700c-65-neo-qled-8k-smart-tv"
+  },
   {
    "producto": "Auriculares gaming inalámbricos Corsair HS80 MAX Wireless Blanco (2,4GHz/BT, Dolby Atmos, 130h batería, micro",
    "tienda": "Amazon",
