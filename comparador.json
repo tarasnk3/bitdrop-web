@@ -1,6 +1,120 @@
 {
- "generado": "2026-12-29T14:17:02.574574+00:00",
+ "generado": "2026-12-29T15:17:02.923783+00:00",
  "productos": [
+  {
+   "producto": "Auriculares gaming inalámbricos Corsair HS80 MAX Wireless Blanco (2,4GHz/BT, Dolby Atmos, 130h batería, micro",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/auriculares-gaming-inalambricos-corsair-hs80-max-wireless-blanco-24ghzbt-dolby-atmos-130h-bateria-micro-broadcast-icue-y-multi-2135336",
+   "precio_actual": 109.99,
+   "minimo": 109.99,
+   "maximo": 109.99,
+   "media": 109.99,
+   "muestras": 1,
+   "historial": [
+    109.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 15:17:02",
+   "slug": "auriculares-gaming-inalambricos-corsair-hs80-max-wireless-blanco-2-4ghz-bt-dolby"
+  },
+  {
+   "producto": "Cámara Evil Canon EOS R6 Mark II Cuerpo",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/camara-evil-canon-eos-r6-mark-ii-cuerpo-2135354",
+   "precio_actual": 1569.1,
+   "minimo": 1569.1,
+   "maximo": 1569.1,
+   "media": 1569.1,
+   "muestras": 1,
+   "historial": [
+    1569.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 15:17:02",
+   "slug": "camara-evil-canon-eos-r6-mark-ii-cuerpo"
+  },
+  {
+   "producto": "Hellraiser Revival Day One Edition PlayStation 5",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/hellraiser-revival-day-one-edition-playstation-5-2135363",
+   "precio_actual": 29.9,
+   "minimo": 29.9,
+   "maximo": 29.9,
+   "media": 29.9,
+   "muestras": 1,
+   "historial": [
+    29.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 15:17:02",
+   "slug": "hellraiser-revival-day-one-edition-playstation-5"
+  },
+  {
+   "producto": "Monitor Gaming ASUS TUF Gaming VG279Q5A 27\" Full HD Fast IPS 200Hz 0,3ms (G-SYNC, FreeSync, HDR10)",
+   "tienda": "Ocasionia",
+   "url": "https://www.chollometro.com/ofertas/monitor-gaming-asus-tuf-gaming-vg279q5a-27-full-hd-fast-ips-200hz-03ms-g-sync-freesync-hdr10-2135366",
+   "precio_actual": 121.47,
+   "minimo": 121.47,
+   "maximo": 121.47,
+   "media": 121.47,
+   "muestras": 1,
+   "historial": [
+    121.47
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 15:17:02",
+   "slug": "monitor-gaming-asus-tuf-gaming-vg279q5a-27-full-hd-fast-ips-200hz-0-3ms-g-sync-f"
+  },
+  {
+   "producto": "Panasonic Smart TV 55 Pulgadas W80C 4K Vivid QLED+, Fire TV [2026]",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/panasonic-smart-tv-55-pulgadas-w80c-4k-vivid-qled-fire-tv-2026-2135332",
+   "precio_actual": 449.1,
+   "minimo": 449.1,
+   "maximo": 449.1,
+   "media": 449.1,
+   "muestras": 1,
+   "historial": [
+    449.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 15:17:02",
+   "slug": "panasonic-smart-tv-55-pulgadas-w80c-4k-vivid-qled-fire-tv-2026"
+  },
+  {
+   "producto": "Panasonic Smart TV 65 pulgadas W95C 4K QD-Mini LED, Google TV [2026]",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/panasonic-smart-tv-65-pulgadas-w95c-4k-qd-mini-led-google-tv-2026-2135362",
+   "precio_actual": 989.1,
+   "minimo": 989.1,
+   "maximo": 989.1,
+   "media": 989.1,
+   "muestras": 1,
+   "historial": [
+    989.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 15:17:02",
+   "slug": "panasonic-smart-tv-65-pulgadas-w95c-4k-qd-mini-led-google-tv-2026"
+  },
   {
    "producto": "Apple iMac Chip M4, Pantalla Retina de 24\" SSD de 512 GB",
    "tienda": "Amazon",
