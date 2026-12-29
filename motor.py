@@ -60,6 +60,9 @@ REINTENTOS = 3
 ESPERAS = (2, 5, 10)  # segundos entre reintentos
 SITIO = "https://tarasnk3.github.io/bitdrop-web/"
 TELEGRAM = "https://t.me/bitdrop_es"
+# Enlaces de invitacion por fuente (medicion de suscriptores, 2026-12-29).
+TELEGRAM_COMPARADOR = "https://t.me/+W1N7kF4DdyQyYWQ0"
+TELEGRAM_GUIAS = "https://t.me/+ZzpTSQPT1sVjMGU0"
 OG_IMAGEN = SITIO + "og-image.png"
 # Guias evergreen (carpeta guia/): el motor las regenera desde los datos
 # actuales y las publica en el mismo commit cuando cambian.
@@ -263,7 +266,7 @@ MENU_CSS = (
 )
 
 
-def menu_html(prefijo=""):
+def menu_html(prefijo="", telegram=TELEGRAM):
     """Cabecera identica en todas las secciones.
 
     prefijo: '' en la raiz, '../' desde guia/ y producto/.
@@ -275,7 +278,7 @@ def menu_html(prefijo=""):
         f'<a href="{prefijo}comparador.html">Comparador</a>'
         f'<a href="{prefijo}index.html#guias">Guías</a>'
         f'<a href="{prefijo}alertas.html">Sigue los precios</a>'
-        f'<a href="{TELEGRAM}">Telegram</a>'
+        f'<a href="{telegram}">Telegram</a>'
         "</nav>"
     )
 
@@ -650,7 +653,7 @@ footer{{color:var(--muted);margin-top:38px;line-height:1.6;font-size:14px}}
 </head>
 <body>
 <main class="wrap">
-{menu_html("../")}
+{menu_html("../", TELEGRAM_COMPARADOR)}
 <header>
 <div class="logo">bitDrop · Comparador</div>
 <h1>{esc(nombre)}: precio hoy y mínimo histórico</h1>
@@ -667,7 +670,7 @@ footer{{color:var(--muted);margin-top:38px;line-height:1.6;font-size:14px}}
 <section class="card" aria-label="Recibir chollos">
 <h2 style="margin-top:0">¿Quieres que te avisemos de chollos así?</h2>
 <p>En el canal de Telegram publicamos pocas ofertas al día, solo con descuento demostrado y foto de producto.</p>
-<p style="margin-top:14px"><a class="cta" href="{TELEGRAM}">Unirme gratis en Telegram</a>
+<p style="margin-top:14px"><a class="cta" href="{TELEGRAM_COMPARADOR}">Unirme gratis en Telegram</a>
 <a class="cta secondary" href="../comparador.html">Comparar otro precio</a></p>
 </section>
 <footer>
@@ -925,7 +928,7 @@ footer{{color:var(--muted);margin-top:38px;line-height:1.6;font-size:14px}}
 </head>
 <body>
 <main class="wrap">
-{menu_html("../")}
+{menu_html("../", TELEGRAM_GUIAS)}
 <header>
 <div class="logo">bitDrop · Guías</div>
 <h1>{esc(titulo)}</h1>
@@ -936,7 +939,7 @@ footer{{color:var(--muted);margin-top:38px;line-height:1.6;font-size:14px}}
 <section class="card">
 <h2>¿Quieres que te avisemos de chollos así?</h2>
 <p>En el canal de Telegram publicamos pocas ofertas al día, solo con descuento demostrado y foto de producto.</p>
-<p><a class="cta" href="{TELEGRAM}">Unirme gratis en Telegram</a> <a class="cta secondary" href="../comparador.html">Comparar un precio</a></p>
+<p><a class="cta" href="{TELEGRAM_GUIAS}">Unirme gratis en Telegram</a> <a class="cta secondary" href="../comparador.html">Comparar un precio</a></p>
 </section>
 <footer>
 <p><a href="../">bitDrop</a> · <a href="../comparador.html">Comparador ¿es buen precio?</a> · <a href="../alertas.html">Sigue los precios</a> · Canal de Telegram: <a href="{TELEGRAM}">@bitdrop_es</a></p>
