@@ -1,6 +1,63 @@
 {
- "generado": "2026-12-29T13:17:02.129172+00:00",
+ "generado": "2026-12-29T13:45:47.978363+00:00",
  "productos": [
+  {
+   "producto": "Sony ZV-1 II - Cámara híbrida compacta para fotografías HR y vídeo 4K",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/sony-zv-1-ii-camara-hibrida-compacta-para-fotografias-hr-y-video-4k-2135264",
+   "precio_actual": 600.97,
+   "minimo": 600.97,
+   "maximo": 600.97,
+   "media": 600.97,
+   "muestras": 1,
+   "historial": [
+    600.97
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 13:45:47",
+   "slug": "sony-zv-1-ii-camara-hibrida-compacta-para-fotografias-hr-y-video-4k"
+  },
+  {
+   "producto": "Thermaltake CT140 Reverse ARGB Sync (Pack de 2)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/thermaltake-ct140-reverse-argb-sync-pack-de-2-ventilador-pc-pwm-140mm-argb-5v-diseno-de-flujo-invertido-conexion-daisy-chain-2135260",
+   "precio_actual": 16.79,
+   "minimo": 16.79,
+   "maximo": 16.79,
+   "media": 16.79,
+   "muestras": 1,
+   "historial": [
+    16.79
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 13:45:47",
+   "slug": "thermaltake-ct140-reverse-argb-sync-pack-de-2"
+  },
+  {
+   "producto": "TV LED 55\" - Sony BRAVIA 2 II, Direct LED, 4K HDR Processor X1, Smart TV (Google TV), TDT HD, DVB-T2, Dolby",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/tv-led-55-sony-bravia-2-ii-direct-led-4k-hdr-processor-x1-smart-tv-google-tv-tdt-hd-dvb-t2-dolby-atmos-chromecast-eco-55s25m2-2135256",
+   "precio_actual": 566.0,
+   "minimo": 566.0,
+   "maximo": 566.0,
+   "media": 566.0,
+   "muestras": 1,
+   "historial": [
+    566.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 13:45:47",
+   "slug": "tv-led-55-sony-bravia-2-ii-direct-led-4k-hdr-processor-x1-smart-tv-google-tv-tdt"
+  },
   {
    "producto": "Corsair Sf850 SFX",
    "tienda": "Carrefour",
