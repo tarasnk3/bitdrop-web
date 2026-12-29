@@ -1,6 +1,63 @@
 {
- "generado": "2026-12-29T00:17:02.299557+00:00",
+ "generado": "2026-12-29T01:17:02.824434+00:00",
  "productos": [
+  {
+   "producto": "Daggerhood | Nintendo Switch | Digital",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/daggerhood-nintendo-switch-digital-2134665",
+   "precio_actual": 1.0,
+   "minimo": 1.0,
+   "maximo": 1.0,
+   "media": 1.0,
+   "muestras": 1,
+   "historial": [
+    1.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 01:17:02",
+   "slug": "daggerhood-nintendo-switch-digital"
+  },
+  {
+   "producto": "Echoes of Aincrad para PS5",
+   "tienda": "tradeinn",
+   "url": "https://www.chollometro.com/ofertas/echoes-of-aincrad-para-ps5-2134676",
+   "precio_actual": 24.99,
+   "minimo": 24.99,
+   "maximo": 24.99,
+   "media": 24.99,
+   "muestras": 1,
+   "historial": [
+    24.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 01:17:02",
+   "slug": "echoes-of-aincrad-para-ps5"
+  },
+  {
+   "producto": "O-VOID: Console Edition | Nintendo Switch | Digital",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/o-void-console-edition-nintendo-switch-digital-2134670",
+   "precio_actual": 1.24,
+   "minimo": 1.24,
+   "maximo": 1.24,
+   "media": 1.24,
+   "muestras": 1,
+   "historial": [
+    1.24
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 01:17:02",
+   "slug": "o-void-console-edition-nintendo-switch-digital"
+  },
   {
    "producto": "4kg de PLA Blanco, Negro, Rojo y Azul",
    "tienda": "Amazon",
