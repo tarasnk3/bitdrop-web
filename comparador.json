@@ -1,6 +1,158 @@
 {
- "generado": "2026-12-29T19:17:02.646617+00:00",
+ "generado": "2026-12-29T20:17:02.041640+00:00",
  "productos": [
+  {
+   "producto": "Altavoz Dorado Bluetooth LED con 2 Micrófonos Karaoke KPOP Demon Hunters",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/altavoz-dorado-bluetooth-led-con-2-microfonos-karaoke-kpop-demon-hunters-2135768",
+   "precio_actual": 64.99,
+   "minimo": 64.99,
+   "maximo": 64.99,
+   "media": 64.99,
+   "muestras": 1,
+   "historial": [
+    64.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 20:17:01",
+   "slug": "altavoz-dorado-bluetooth-led-con-2-microfonos-karaoke-kpop-demon-hunters"
+  },
+  {
+   "producto": "Dell Alienware AW410K Teclado Mecánico RGB USB Inglés",
+   "tienda": "bixoto",
+   "url": "https://www.chollometro.com/ofertas/dell-alienware-aw410k-teclado-mecanico-rgb-usb-ingles-2135767",
+   "precio_actual": 46.5,
+   "minimo": 46.5,
+   "maximo": 46.5,
+   "media": 46.5,
+   "muestras": 1,
+   "historial": [
+    46.5
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 20:17:01",
+   "slug": "dell-alienware-aw410k-teclado-mecanico-rgb-usb-ingles"
+  },
+  {
+   "producto": "Eveready Gold de Energizer - Pilas AA (Paquete de 40) - 1,5V Baterías Alcalinas",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/eveready-gold-de-energizer-pilas-aa-paquete-de-40-15v-baterias-alcalinas-2135757",
+   "precio_actual": 10.16,
+   "minimo": 10.16,
+   "maximo": 10.16,
+   "media": 10.16,
+   "muestras": 1,
+   "historial": [
+    10.16
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 20:17:01",
+   "slug": "eveready-gold-de-energizer-pilas-aa-paquete-de-40-1-5v-baterias-alcalinas"
+  },
+  {
+   "producto": "Eveready Gold de Energizer - Pilas AAA (Paquete de 40) - 1,5V Baterías Alcalinas -",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/eveready-gold-de-energizer-pilas-aaa-paquete-de-40-15v-baterias-alcalinas-2135759",
+   "precio_actual": 10.34,
+   "minimo": 10.34,
+   "maximo": 10.34,
+   "media": 10.34,
+   "muestras": 1,
+   "historial": [
+    10.34
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 20:17:01",
+   "slug": "eveready-gold-de-energizer-pilas-aaa-paquete-de-40-1-5v-baterias-alcalinas"
+  },
+  {
+   "producto": "LEXIBOOK, Set de Altavoces Estéreo Bluetooth iParty, BTS500ZLXB 2 altavoces, micrófono incluido, efectos de",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/lexibook-set-de-altavoces-estereo-bluetooth-iparty-bts500zlxb-2-altavoces-microfono-incluido-efectos-de-luz-tws-bluetooth-50-2135784",
+   "precio_actual": 82.8,
+   "minimo": 82.8,
+   "maximo": 82.8,
+   "media": 82.8,
+   "muestras": 1,
+   "historial": [
+    82.8
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 20:17:01",
+   "slug": "lexibook-set-de-altavoces-estereo-bluetooth-iparty-bts500zlxb-2-altavoces-microf"
+  },
+  {
+   "producto": "LG PU600U - Proyector CineBeam, 4K UHD, Láser RGB 3 Canales, hasta 120\"",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/lg-pu600u-proyector-cinebeam-4k-uhd-laser-rgb-3-canales-hasta-120-2135771",
+   "precio_actual": 567.81,
+   "minimo": 567.81,
+   "maximo": 567.81,
+   "media": 567.81,
+   "muestras": 1,
+   "historial": [
+    567.81
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 20:17:01",
+   "slug": "lg-pu600u-proyector-cinebeam-4k-uhd-laser-rgb-3-canales-hasta-120"
+  },
+  {
+   "producto": "Panasonic Smart TV 65 Pulgadas W80C 4K Vivid QLED+, Fire TV [2026]",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/panasonic-smart-tv-65-pulgadas-w80c-4k-vivid-qled-fire-tv-2026-2135777",
+   "precio_actual": 584.1,
+   "minimo": 584.1,
+   "maximo": 584.1,
+   "media": 584.1,
+   "muestras": 1,
+   "historial": [
+    584.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 20:17:01",
+   "slug": "panasonic-smart-tv-65-pulgadas-w80c-4k-vivid-qled-fire-tv-2026"
+  },
+  {
+   "producto": "Philips Ultra Alkaline AA/AAA, versátil Lote de baterías para Cualquier Dispositivo, Paquete de 40",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/philips-ultra-alkaline-aaaaa-versatil-lote-de-baterias-para-cualquier-dispositivo-paquete-de-40-2135773",
+   "precio_actual": 11.89,
+   "minimo": 11.89,
+   "maximo": 11.89,
+   "media": 11.89,
+   "muestras": 1,
+   "historial": [
+    11.89
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 20:17:01",
+   "slug": "philips-ultra-alkaline-aa-aaa-versatil-lote-de-baterias-para-cualquier-dispositi"
+  },
   {
    "producto": "Disipador CPU Thermalright Royal Pretor 130 Black (Full Black), doble torre, 6 heatpipes, 259 W de disipación",
    "tienda": "Amazon",
