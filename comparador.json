@@ -1,6 +1,158 @@
 {
- "generado": "2026-12-29T11:17:02.518084+00:00",
+ "generado": "2026-12-29T12:17:02.878481+00:00",
  "productos": [
+  {
+   "producto": "ASUS PRIME H610M-A-CSM",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/asus-prime-h610m-a-csm-2135158",
+   "precio_actual": 39.99,
+   "minimo": 39.99,
+   "maximo": 39.99,
+   "media": 39.99,
+   "muestras": 1,
+   "historial": [
+    39.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 12:17:02",
+   "slug": "asus-prime-h610m-a-csm"
+  },
+  {
+   "producto": "Hollow Knight (Nintendo Switch)",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/hollow-knight-nintendo-switch-2135154",
+   "precio_actual": 7.49,
+   "minimo": 7.49,
+   "maximo": 7.49,
+   "media": 7.49,
+   "muestras": 1,
+   "historial": [
+    7.49
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 12:17:02",
+   "slug": "hollow-knight-nintendo-switch"
+  },
+  {
+   "producto": "Mando inalámbrico Lexip multiplataforma (RF USB, 2 joysticks programables, vibración, salida auriculares y",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/mando-inalambrico-lexip-multiplataforma-rf-usb-2-joysticks-programables-vibracion-salida-auriculares-y-diseno-multicolor-2135152",
+   "precio_actual": 24.99,
+   "minimo": 24.99,
+   "maximo": 24.99,
+   "media": 24.99,
+   "muestras": 1,
+   "historial": [
+    24.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 12:17:02",
+   "slug": "mando-inalambrico-lexip-multiplataforma-rf-usb-2-joysticks-programables-vibracio"
+  },
+  {
+   "producto": "Reloj Deportivo GPS Garmin Forerunner 55 Negro",
+   "tienda": "tradeinn",
+   "url": "https://www.chollometro.com/ofertas/reloj-deportivo-gps-garmin-forerunner-55-negro-2135157",
+   "precio_actual": 121.99,
+   "minimo": 121.99,
+   "maximo": 121.99,
+   "media": 121.99,
+   "muestras": 1,
+   "historial": [
+    121.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 12:17:02",
+   "slug": "reloj-deportivo-gps-garmin-forerunner-55-negro"
+  },
+  {
+   "producto": "Samsung Galaxy Watch9 44mm Bluetooth Plateado (Snapdragon Wear Elite, 445mAh, 1,5\" Super AMOLED Zafiro, Wear",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/samsung-galaxy-watch9-44mm-bluetooth-plateado-snapdragon-wear-elite-445mah-15-super-amoled-zafiro-wear-os-nfc-y-salud-avanzada-2135159",
+   "precio_actual": 329.51,
+   "minimo": 329.51,
+   "maximo": 329.51,
+   "media": 329.51,
+   "muestras": 1,
+   "historial": [
+    329.51
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 12:17:02",
+   "slug": "samsung-galaxy-watch9-44mm-bluetooth-plateado-snapdragon-wear-elite-445mah-1-5-s"
+  },
+  {
+   "producto": "Smartwatch GPS Garmin Instinct 3 AMOLED 45 mm Amarillo (1,2\", 18 días batería, linterna LED, doble banda",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/smartwatch-gps-garmin-instinct-3-amoled-45-mm-amarillo-12-18-dias-bateria-linterna-led-doble-banda-satiq-garmin-pay-y-10-atm-2135155",
+   "precio_actual": 283.49,
+   "minimo": 283.49,
+   "maximo": 283.49,
+   "media": 283.49,
+   "muestras": 1,
+   "historial": [
+    283.49
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 12:17:02",
+   "slug": "smartwatch-gps-garmin-instinct-3-amoled-45-mm-amarillo-1-2-18-dias-bateria-linte"
+  },
+  {
+   "producto": "Smartwatch GPS Garmin Vívoactive 6 Blanco (42mm, 1,2\" AMOLED, 11 días batería, 8GB, Garmin Pay, +80 deportes",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/smartwatch-gps-garmin-vivoactive-6-blanco-42mm-12-amoled-11-dias-bateria-8gb-garmin-pay-80-deportes-sueno-avanzado-y-5-atm-2135161",
+   "precio_actual": 201.19,
+   "minimo": 201.19,
+   "maximo": 201.19,
+   "media": 201.19,
+   "muestras": 1,
+   "historial": [
+    201.19
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 12:17:02",
+   "slug": "smartwatch-gps-garmin-vivoactive-6-blanco-42mm-1-2-amoled-11-dias-bateria-8gb-ga"
+  },
+  {
+   "producto": "Trípode de vídeo Vanguard Alta Pro 3VRL 303AT",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/tripode-de-video-vanguard-alta-pro-3vrl-303at-2135181",
+   "precio_actual": 124.25,
+   "minimo": 124.25,
+   "maximo": 124.25,
+   "media": 124.25,
+   "muestras": 1,
+   "historial": [
+    124.25
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 12:17:02",
+   "slug": "tripode-de-video-vanguard-alta-pro-3vrl-303at"
+  },
   {
    "producto": "COLMI AERO Anillo Inteligente",
    "tienda": "PowerPlanetOnline",
