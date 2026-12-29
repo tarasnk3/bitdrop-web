@@ -68,8 +68,11 @@ GUIAS = (
     "guia/juegos-ps5-baratos.html",
     "guia/perifericos-gaming-oferta.html",
 )
+# Guias manuales de temporada: el motor no las regenera ni las borra
+# (el diff nunca borra guia/*); solo las lista en el sitemap.
+GUIAS_MANUALES = ("guia/rebajas-enero.html",)
 # Paginas fijas que el motor lista en el sitemap (alertas.html es estatica).
-PAGINAS_FIJAS = GUIAS + ("alertas.html",)
+PAGINAS_FIJAS = GUIAS + GUIAS_MANUALES + ("alertas.html",)
 REPO = "tarasnk3/bitdrop-web"
 # Clave IndexNow: publica por diseno (vive en <clave>.txt en la web),
 # no es un secreto. Sirve para avisar a Bing y otros buscadores.
