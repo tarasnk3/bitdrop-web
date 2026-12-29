@@ -1,6 +1,120 @@
 {
- "generado": "2026-12-29T20:17:02.041640+00:00",
+ "generado": "2026-12-29T21:17:01.920649+00:00",
  "productos": [
+  {
+   "producto": "ASUS TUF Gaming VG27VQ3B - Monitor Gaming de 27 Pulgadas Full HD, Curvo, 180 Hz, ELMB Sync, FreeSync, 1 ms de",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/asus-tuf-gaming-vg27vq3b-monitor-gaming-de-27-pulgadas-full-hd-curvo-180-hz-elmb-sync-freesync-1-ms-de-tiempo-de-respuesta-2135832",
+   "precio_actual": 125.57,
+   "minimo": 125.57,
+   "maximo": 125.57,
+   "media": 125.57,
+   "muestras": 1,
+   "historial": [
+    125.57
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 21:17:01",
+   "slug": "asus-tuf-gaming-vg27vq3b-monitor-gaming-de-27-pulgadas-full-hd-curvo-180-hz-elmb"
+  },
+  {
+   "producto": "HEYSTOP Funda Compatible con Kit de Accesorios de Nintendo Switch 2 Estuche de Viaje para Switch 2 Carcasa",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/heystop-funda-compatible-con-kit-de-accesorios-de-nintendo-switch-2-estuche-de-viaje-para-switch-2-carcasa-protectora-proteccion-de-pantalla-2135834",
+   "precio_actual": 12.63,
+   "minimo": 12.63,
+   "maximo": 12.63,
+   "media": 12.63,
+   "muestras": 1,
+   "historial": [
+    12.63
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 21:17:01",
+   "slug": "heystop-funda-compatible-con-kit-de-accesorios-de-nintendo-switch-2-estuche-de-v"
+  },
+  {
+   "producto": "LEGO Harry Potter Collection para PS5",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/lego-harry-potter-collection-para-ps5-2135837",
+   "precio_actual": 19.99,
+   "minimo": 19.99,
+   "maximo": 19.99,
+   "media": 19.99,
+   "muestras": 1,
+   "historial": [
+    19.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 21:17:01",
+   "slug": "lego-harry-potter-collection-para-ps5"
+  },
+  {
+   "producto": "Project Motor Racing Year 1 Bundle - PC (Steam)",
+   "tienda": "Instant Gaming",
+   "url": "https://www.chollometro.com/ofertas/project-motor-racing-year-1-bundle-pc-steam-2135850",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 21:17:01",
+   "slug": "project-motor-racing-year-1-bundle-pc-steam"
+  },
+  {
+   "producto": "TCL 55T8D 55 Pulgadas QD-Mini LED 4K HDR10+ Smart TV Gaming 144Hz VRR FreeSync Premium, Game Master, Dolby",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/tcl-55t8d-55-pulgadas-qd-mini-led-4k-hdr10-smart-tv-gaming-144hz-vrr-freesync-premium-game-master-dolby-vision-atmos-2135828",
+   "precio_actual": 404.1,
+   "minimo": 404.1,
+   "maximo": 404.1,
+   "media": 404.1,
+   "muestras": 1,
+   "historial": [
+    404.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 21:17:01",
+   "slug": "tcl-55t8d-55-pulgadas-qd-mini-led-4k-hdr10-smart-tv-gaming-144hz-vrr-freesync-pr"
+  },
+  {
+   "producto": "Truxton Extreme PS5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/truxton-extreme-ps5-2135825",
+   "precio_actual": 25.34,
+   "minimo": 25.34,
+   "maximo": 25.34,
+   "media": 25.34,
+   "muestras": 1,
+   "historial": [
+    25.34
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 21:17:01",
+   "slug": "truxton-extreme-ps5"
+  },
   {
    "producto": "Altavoz Dorado Bluetooth LED con 2 Micrófonos Karaoke KPOP Demon Hunters",
    "tienda": "Game",
