@@ -1,6 +1,82 @@
 {
- "generado": "2026-12-29T06:17:02.079915+00:00",
+ "generado": "2026-12-29T07:17:01.940613+00:00",
  "productos": [
+  {
+   "producto": "Final Fantasy VII Rebirth PS5/Final Fantasy XVI ps5/Final Fantasy VII Remake Intergrade ps5",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/final-fantasy-vii-rebirth-ps5final-fantasy-xvi-ps5final-fantasy-vii-remake-intergrade-ps5-2134768",
+   "precio_actual": 14.99,
+   "minimo": 14.99,
+   "maximo": 14.99,
+   "media": 14.99,
+   "muestras": 1,
+   "historial": [
+    14.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 07:17:01",
+   "slug": "final-fantasy-vii-rebirth-ps5-final-fantasy-xvi-ps5-final-fantasy-vii-remake-int"
+  },
+  {
+   "producto": "Final Fantasy VII Remake Intergrade Nintendo Switch 2",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/final-fantasy-vii-remake-intergrade-nintendo-switch-2-2134770",
+   "precio_actual": 19.99,
+   "minimo": 19.99,
+   "maximo": 19.99,
+   "media": 19.99,
+   "muestras": 1,
+   "historial": [
+    19.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 07:17:01",
+   "slug": "final-fantasy-vii-remake-intergrade-nintendo-switch-2"
+  },
+  {
+   "producto": "Impresora multifunción 4 en 1 Canon PIXMA TR4756i Blanca (Wi-Fi, dúplex automático, ADF 20 hojas, fax, 8,8",
+   "tienda": "Carrefour",
+   "url": "https://www.chollometro.com/ofertas/impresora-multifuncion-4-en-1-canon-pixma-tr4756i-blanca-wi-fi-duplex-automatico-adf-20-hojas-fax-88-ipm-airprint-y-mopria-2134749",
+   "precio_actual": 49.0,
+   "minimo": 49.0,
+   "maximo": 49.0,
+   "media": 49.0,
+   "muestras": 1,
+   "historial": [
+    49.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 07:17:01",
+   "slug": "impresora-multifuncion-4-en-1-canon-pixma-tr4756i-blanca-wi-fi-duplex-automatico"
+  },
+  {
+   "producto": "Mando móvil 8BitDo FlipPad G Classic Edition (USB-C, iPhone/Android, plegable para juego vertical, sin",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/mando-movil-8bitdo-flippad-g-classic-edition-usb-c-iphoneandroid-plegable-para-juego-vertical-sin-bateria-d-pad-y-315-g-2134769",
+   "precio_actual": 21.99,
+   "minimo": 21.99,
+   "maximo": 21.99,
+   "media": 21.99,
+   "muestras": 1,
+   "historial": [
+    21.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 07:17:01",
+   "slug": "mando-movil-8bitdo-flippad-g-classic-edition-usb-c-iphone-android-plegable-para"
+  },
   {
    "producto": "Auriculares con cable Music Sound Headband Basic (Jack 3,5 mm, micrófono, plegables, Azul)",
    "tienda": "Amazon",
