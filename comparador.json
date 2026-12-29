@@ -1,6 +1,177 @@
 {
- "generado": "2026-12-29T09:17:02.237044+00:00",
+ "generado": "2026-12-29T10:17:02.944245+00:00",
  "productos": [
+  {
+   "producto": "Altavoz inalámbrico - JBL Boombox 3, 80 W, Bluetooth, Autonomía 24 horas, Black",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/jbl-boombox-3-80-w-bluetooth-24-h-de-autonomia-e-ip67-2135004",
+   "precio_actual": 299.0,
+   "minimo": 299.0,
+   "maximo": 299.0,
+   "media": 299.0,
+   "muestras": 1,
+   "historial": [
+    299.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 10:17:02",
+   "slug": "altavoz-inalambrico-jbl-boombox-3-80-w-bluetooth-autonomia-24-horas-black"
+  },
+  {
+   "producto": "DIGITUS Conmutador de Red PoE 10 Puertos Gigabit Ethernet 8X RJ45 + 2X SFP IP40 L2 gestionado",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/digitus-conmutador-de-red-poe-10-puertos-gigabit-ethernet-8x-rj45-2x-sfp-ip40-l2-gestionado-2135042",
+   "precio_actual": 169.38,
+   "minimo": 169.38,
+   "maximo": 169.38,
+   "media": 169.38,
+   "muestras": 1,
+   "historial": [
+    169.38
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 10:17:02",
+   "slug": "digitus-conmutador-de-red-poe-10-puertos-gigabit-ethernet-8x-rj45-2x-sfp-ip40-l2"
+  },
+  {
+   "producto": "Hello Kitty Island Adventure Edición Deluxe para Nintendo Switch",
+   "tienda": "Electronica Barata",
+   "url": "https://www.chollometro.com/ofertas/hello-kitty-island-adventure-edicion-deluxe-para-nintendo-switch-2135003",
+   "precio_actual": 15.77,
+   "minimo": 15.77,
+   "maximo": 15.77,
+   "media": 15.77,
+   "muestras": 1,
+   "historial": [
+    15.77
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 10:17:02",
+   "slug": "hello-kitty-island-adventure-edicion-deluxe-para-nintendo-switch"
+  },
+  {
+   "producto": "LG OLED GALLERY 65 PULGADAS A 1398,67 CON LGRECOMENDADOS10 + LG74932",
+   "tienda": "LG",
+   "url": "https://www.chollometro.com/ofertas/lg-oled-gallery-65-pulgadas-a-139867-con-lgrecomendados10-lg74932-2135010",
+   "precio_actual": 1398.67,
+   "minimo": 1398.67,
+   "maximo": 1398.67,
+   "media": 1398.67,
+   "muestras": 1,
+   "historial": [
+    1398.67
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 10:17:02",
+   "slug": "lg-oled-gallery-65-pulgadas-a-1398-67-con-lgrecomendados10-lg74932"
+  },
+  {
+   "producto": "Pack de regalo para bebés: León sonajero + Ovejita proyector VTech",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/pack-de-regalo-para-bebes-leon-sonajero-ovejita-proyector-vtech-2135022",
+   "precio_actual": 27.59,
+   "minimo": 27.59,
+   "maximo": 27.59,
+   "media": 27.59,
+   "muestras": 1,
+   "historial": [
+    27.59
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 10:17:02",
+   "slug": "pack-de-regalo-para-bebes-leon-sonajero-ovejita-proyector-vtech"
+  },
+  {
+   "producto": "SPC Stella 2 - Teléfono móvil para mayores, teclas grandes y base de carga, Gris",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/spc-stella-2-telefono-movil-para-mayores-teclas-grandes-y-base-de-carga-gris-2135015",
+   "precio_actual": 25.89,
+   "minimo": 25.89,
+   "maximo": 25.89,
+   "media": 25.89,
+   "muestras": 1,
+   "historial": [
+    25.89
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 10:17:02",
+   "slug": "spc-stella-2-telefono-movil-para-mayores-teclas-grandes-y-base-de-carga-gris"
+  },
+  {
+   "producto": "TCL 65T8D 65 Pulgadas QD-Mini LED 4K HDR10+ Smart TV Gaming 144Hz VRR",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/tcl-65t8d-65-pulgadas-qd-mini-led-4k-hdr10-smart-tv-gaming-144hz-vrr-2135037",
+   "precio_actual": 521.1,
+   "minimo": 521.1,
+   "maximo": 521.1,
+   "media": 521.1,
+   "muestras": 1,
+   "historial": [
+    521.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 10:17:02",
+   "slug": "tcl-65t8d-65-pulgadas-qd-mini-led-4k-hdr10-smart-tv-gaming-144hz-vrr"
+  },
+  {
+   "producto": "TV OLED 77\" Samsung TQ77S99HATXXC (S99H, 2026) 4K",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/tv-oled-77-samsung-tq77s99hatxxc-s99h-2026-4k-2135036",
+   "precio_actual": 2519.1,
+   "minimo": 2519.1,
+   "maximo": 2519.1,
+   "media": 2519.1,
+   "muestras": 1,
+   "historial": [
+    2519.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 10:17:02",
+   "slug": "tv-oled-77-samsung-tq77s99hatxxc-s99h-2026-4k"
+  },
+  {
+   "producto": "UNICO Bateria externa Power Bank 10.000 mAh, hasta 22,5 W, con cables integrados, pantalla digital",
+   "tienda": "AliExpress",
+   "url": "https://www.chollometro.com/ofertas/unico-bateria-externa-power-bank-10000-mah-hasta-225-w-con-cables-integrados-pantalla-digital-2135028",
+   "precio_actual": 10.95,
+   "minimo": 10.95,
+   "maximo": 10.95,
+   "media": 10.95,
+   "muestras": 1,
+   "historial": [
+    10.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-29 10:17:02",
+   "slug": "unico-bateria-externa-power-bank-10-000-mah-hasta-22-5-w-con-cables-integrados-p"
+  },
   {
    "producto": "Auriculares Bluetooth JVC HA-S95N cancelación de ruido híbrida y 50h de batería",
    "tienda": "Outlet PC",
