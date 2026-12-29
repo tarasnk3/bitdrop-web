@@ -52,6 +52,18 @@ a{color:var(--accent2)}
 @media (max-width:560px){.cta.secondary{margin-left:0}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .menu{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 22px;font-size:15px;font-weight:700}.menu a{color:var(--muted);text-decoration:none;padding:7px 12px;border:1px solid var(--border);border-radius:999px}.menu a:hover{color:var(--text);border-color:#35507a}
+.hub{margin-top:8px}
+.hub h2,.seccion-titulo{font-size:clamp(24px,4vw,32px);margin:36px 0 6px}
+.seccion-sub{color:var(--muted);line-height:1.6;margin:0;max-width:680px}
+.hub .card{display:block;text-decoration:none;color:var(--text);transition:border-color .15s}
+.hub .card:hover{border-color:#35507a}
+.hub .icono{font-size:26px;display:block;margin-bottom:10px}
+.hub .card h3{margin:0 0 8px}
+.hub .card .ir{color:var(--accent2);font-weight:800;display:inline-block;margin-top:12px}
+.guias-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:22px}
+.guias-grid .card{display:block;text-decoration:none;color:var(--text)}
+.guias-grid .card:hover{border-color:#35507a}
+.guias-grid .ir{color:var(--accent2);font-weight:800;display:inline-block;margin-top:12px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"bitDrop | Chollos Tech","url":"https://tarasnk3.github.io/bitdrop-web/","inLanguage":"es-ES","sameAs":["https://t.me/bitdrop_es","https://bsky.app/profile/bitdrop.bsky.social"]}
@@ -72,6 +84,19 @@ a{color:var(--accent2)}
 </nav>
 </header>
 
+<section class="hub" aria-labelledby="indice-titulo">
+<h2 id="indice-titulo">Todo bitDrop, en un vistazo</h2>
+<p class="seccion-sub">Somos un canal de chollos tech con web propia: el canal avisa, el comparador comprueba y las guías ayudan a elegir. Esto es todo lo que hay, agrupado:</p>
+<div class="grid">
+<a class="card" href="https://t.me/bitdrop_es"><span class="icono" aria-hidden="true">✈️</span><h3>Canal de Telegram</h3><p>Los chollos del día, pocos y con descuento demostrado y foto real. Gratis y sin ruido.</p><span class="ir">Unirme al canal →</span></a>
+<a class="card" href="comparador.html"><span class="icono" aria-hidden="true">📊</span><h3>Comparador ¿es buen precio?</h3><p>Pega un enlace de Amazon o PcComponentes y te decimos si el precio es bueno frente a su historial real: mínimo, media y veredicto.</p><span class="ir">Comprobar un precio →</span></a>
+<a class="card" href="index.html#guias"><span class="icono" aria-hidden="true">🧭</span><h3>Guías de compra</h3><p>Auriculares, juegos de PS5, periféricos gaming y rebajas de temporada, con precios comprobados en nuestro historial.</p><span class="ir">Ver las guías →</span></a>
+<a class="card" href="alertas.html"><span class="icono" aria-hidden="true">🔔</span><h3>Sigue los precios</h3><p>Cómo vigila nuestro motor los precios cada hora y cómo enterarte cuando algo baja de verdad.</p><span class="ir">Cómo funciona →</span></a>
+<a class="card" href="https://bsky.app/profile/bitdrop.bsky.social"><span class="icono" aria-hidden="true">🦋</span><h3>Bluesky</h3><p>Los mismos chollos en Bluesky, por si es tu red. @bitdrop.bsky.social</p><span class="ir">Seguir en Bluesky →</span></a>
+<a class="card" href="feed.xml"><span class="icono" aria-hidden="true">📰</span><h3>Feed RSS</h3><p>Los precios recientes en tu lector RSS favorito, sin depender de ninguna red social.</p><span class="ir">Suscribirme al feed →</span></a>
+</div>
+</section>
+
 <section aria-labelledby="ofertas-titulo">
 <h2 id="ofertas-titulo">Últimos chollos publicados</h2>
 <div class="grid" id="ofertas" aria-live="polite"><p>Cargando ofertas…</p></div>
@@ -89,12 +114,17 @@ a{color:var(--accent2)}
 <a href="comparador.html?q=iPhone">iPhone</a> ·
 <a href="comparador.html?q=smartwatch">smartwatch</a> ·
 <a href="comparador.html?q=SSD">SSD</a></p>
-<p style="margin-top:18px" id="guias">Guías con historial real:
-<a href="guia/auriculares-calidad-precio.html">auriculares calidad-precio</a> ·
-<a href="guia/juegos-ps5-baratos.html">juegos de PS5 baratos</a> ·
-<a href="guia/perifericos-gaming-oferta.html">periféricos gaming en oferta</a> ·
-<a href="guia/rebajas-enero.html">rebajas de enero y Reyes</a></p>
+</section>
 
+<section aria-labelledby="guias">
+<h2 class="seccion-titulo" id="guias">Guías con historial real</h2>
+<p class="seccion-sub">Selecciones hechas con los precios que nuestro motor ha visto de verdad, no con el precio tachado que pone la tienda.</p>
+<div class="guias-grid">
+<a class="card" href="guia/rebajas-enero.html"><h3>🎁 Rebajas de enero y Reyes</h3><p>Tecnología con precio comprobado para Reyes y las rebajas, ordenada por presupuesto.</p><span class="ir">Ver la guía →</span></a>
+<a class="card" href="guia/auriculares-calidad-precio.html"><h3>🎧 Auriculares calidad-precio</h3><p>Los auriculares que mejor salen en nuestro historial, sin pagar de más por la marca.</p><span class="ir">Ver la guía →</span></a>
+<a class="card" href="guia/juegos-ps5-baratos.html"><h3>🎮 Juegos de PS5 baratos</h3><p>Juegos de PlayStation 5 a buen precio según lo que hemos registrado.</p><span class="ir">Ver la guía →</span></a>
+<a class="card" href="guia/perifericos-gaming-oferta.html"><h3>⌨️ Periféricos gaming en oferta</h3><p>Teclados, ratones y demás periféricos con descuento demostrado.</p><span class="ir">Ver la guía →</span></a>
+</div>
 </section>
 
 <section class="grid" aria-label="Cómo selecciona bitDrop">
