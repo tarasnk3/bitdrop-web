@@ -1,6 +1,25 @@
 {
- "generado": "2026-12-30T09:17:02.304335+00:00",
+ "generado": "2026-12-30T10:17:02.497275+00:00",
  "productos": [
+  {
+   "producto": "Nacon Pro Compact Controller Xbox Series/Xbox/PC Blanco",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/nacon-pro-compact-controller-xbox-seriesxboxpc-blanco-2136409",
+   "precio_actual": 18.98,
+   "minimo": 18.98,
+   "maximo": 18.98,
+   "media": 18.98,
+   "muestras": 1,
+   "historial": [
+    18.98
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 10:17:02",
+   "slug": "nacon-pro-compact-controller-xbox-series-xbox-pc-blanco"
+  },
   {
    "producto": "Auriculares deportivos de conducción ósea inalámbricos OpenMove Shokz - Azul Y Gris",
    "tienda": "El Corte Inglés",
