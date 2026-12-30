@@ -1,6 +1,120 @@
 {
- "generado": "2026-12-30T22:17:02.082073+00:00",
+ "generado": "2026-12-30T23:17:02.375309+00:00",
  "productos": [
+  {
+   "producto": "Corsair SF850 80 PLUS PLATINUM",
+   "tienda": "PCBox",
+   "url": "https://www.chollometro.com/ofertas/corsair-sf850-80-plus-platinum-2137238",
+   "precio_actual": 88.06,
+   "minimo": 88.06,
+   "maximo": 88.06,
+   "media": 88.06,
+   "muestras": 1,
+   "historial": [
+    88.06
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 23:17:02",
+   "slug": "corsair-sf850-80-plus-platinum"
+  },
+  {
+   "producto": "Garmin Fenix 7X Sapphire Solar Edition 51 mm Azul mineral Reloj Inteligente",
+   "tienda": "PowerPlanetOnline",
+   "url": "https://www.chollometro.com/ofertas/garmin-fenix-7x-sapphire-solar-edition-51-mm-azul-mineral-reloj-inteligente-2137254",
+   "precio_actual": 419.0,
+   "minimo": 419.0,
+   "maximo": 419.0,
+   "media": 419.0,
+   "muestras": 1,
+   "historial": [
+    419.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 23:17:02",
+   "slug": "garmin-fenix-7x-sapphire-solar-edition-51-mm-azul-mineral-reloj-inteligente"
+  },
+  {
+   "producto": "Pack DJI Neo Vuela Más, dron mini con cámara 4K UHD para adultos",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/pack-dji-neo-vuela-mas-dron-mini-con-camara-4k-uhd-para-adultos-2137257",
+   "precio_actual": 236.5,
+   "minimo": 236.5,
+   "maximo": 236.5,
+   "media": 236.5,
+   "muestras": 1,
+   "historial": [
+    236.5
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 23:17:02",
+   "slug": "pack-dji-neo-vuela-mas-dron-mini-con-camara-4k-uhd-para-adultos"
+  },
+  {
+   "producto": "Portátil Dell Latitude 5320 13,3\" FHD, i5-1135G7, 16 GB RAM, 256 GB SSD, Windows 11 Pro (usado, grado B)",
+   "tienda": "eBay",
+   "url": "https://www.chollometro.com/ofertas/portatil-dell-latitude-5320-133-fhd-i5-1135g7-16-gb-ram-256-gb-ssd-windows-11-pro-usado-grado-b-2137251",
+   "precio_actual": 198.26,
+   "minimo": 198.26,
+   "maximo": 198.26,
+   "media": 198.26,
+   "muestras": 1,
+   "historial": [
+    198.26
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 23:17:02",
+   "slug": "portatil-dell-latitude-5320-13-3-fhd-i5-1135g7-16-gb-ram-256-gb-ssd-windows-11-p"
+  },
+  {
+   "producto": "Starlink Mini con un 30 % de descuento – Internet por satélite para zonas sin cobertura de fibra",
+   "tienda": "Starlink",
+   "url": "https://www.chollometro.com/ofertas/starlink-mini-con-un-30-de-descuento-internet-por-satelite-para-zonas-sin-cobertura-de-fibra-2137261",
+   "precio_actual": 167.3,
+   "minimo": 167.3,
+   "maximo": 167.3,
+   "media": 167.3,
+   "muestras": 1,
+   "historial": [
+    167.3
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 23:17:02",
+   "slug": "starlink-mini-con-un-30-de-descuento-internet-por-satelite-para-zonas-sin-cobert"
+  },
+  {
+   "producto": "Yoigo Fibra 600 Mb + teléfono fijo",
+   "tienda": "Yoigo",
+   "url": "https://www.chollometro.com/ofertas/yoigo-fibra-600-mb-telefono-fijo-2137242",
+   "precio_actual": 19.9,
+   "minimo": 19.9,
+   "maximo": 19.9,
+   "media": 19.9,
+   "muestras": 1,
+   "historial": [
+    19.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 23:17:02",
+   "slug": "yoigo-fibra-600-mb-telefono-fijo"
+  },
   {
    "producto": "Barra de sonido Sony BRAVIA Theatre Bar 7 5.1.2, Subwoofer inalámbrico, Sonido envolvente, Dolby Atmos, DTS",
    "tienda": "El Corte Inglés",
