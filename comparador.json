@@ -1,6 +1,177 @@
 {
- "generado": "2026-12-30T15:17:02.824174+00:00",
+ "generado": "2026-12-30T16:17:02.264765+00:00",
  "productos": [
+  {
+   "producto": "iPad Air 13\" M4 WiFi 256 GB - Azul, Gris Espacial y Morado",
+   "tienda": "ShopDutyFree.es",
+   "url": "https://www.chollometro.com/ofertas/ipad-air-13-m4-wifi-256-gb-azul-gris-espacial-y-morado-2136878",
+   "precio_actual": 929.26,
+   "minimo": 929.26,
+   "maximo": 929.26,
+   "media": 929.26,
+   "muestras": 1,
+   "historial": [
+    929.26
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 16:17:02",
+   "slug": "ipad-air-13-m4-wifi-256-gb-azul-gris-espacial-y-morado"
+  },
+  {
+   "producto": "iPhone 18 Pro 256 GB - Plata, Negro, Azul Glaciar y Burdeos",
+   "tienda": "ShopDutyFree.es",
+   "url": "https://www.chollometro.com/ofertas/iphone-18-pro-256-gb-plata-negro-azul-glaciar-y-burdeos-2136862",
+   "precio_actual": 1268.21,
+   "minimo": 1268.21,
+   "maximo": 1268.21,
+   "media": 1268.21,
+   "muestras": 1,
+   "historial": [
+    1268.21
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 16:17:02",
+   "slug": "iphone-18-pro-256-gb-plata-negro-azul-glaciar-y-burdeos"
+  },
+  {
+   "producto": "Philips 55PUS7001/12 TV 139.7 cm (55\") 4K Ultra HD Smart TV Wi-Fi Black",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/philips-55pus700112-tv-1397-cm-55-4k-ultra-hd-smart-tv-wi-fi-black-2136879",
+   "precio_actual": 379.0,
+   "minimo": 379.0,
+   "maximo": 379.0,
+   "media": 379.0,
+   "muestras": 1,
+   "historial": [
+    379.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 16:17:02",
+   "slug": "philips-55pus7001-12-tv-139-7-cm-55-4k-ultra-hd-smart-tv-wi-fi-black"
+  },
+  {
+   "producto": "POCO F9 Ultra 5G 12 GB 256 GB",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/poco-f9-ultra-5g-12-gb-256-gb-2136834",
+   "precio_actual": 524.19,
+   "minimo": 524.19,
+   "maximo": 524.19,
+   "media": 524.19,
+   "muestras": 1,
+   "historial": [
+    524.19
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 16:17:02",
+   "slug": "poco-f9-ultra-5g-12-gb-256-gb"
+  },
+  {
+   "producto": "POCO F9 Ultra 5G 16GB 512GB",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/poco-f9-ultra-5g-16gb-512gb-2136848",
+   "precio_actual": 590.38,
+   "minimo": 590.38,
+   "maximo": 590.38,
+   "media": 590.38,
+   "muestras": 1,
+   "historial": [
+    590.38
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 16:17:02",
+   "slug": "poco-f9-ultra-5g-16gb-512gb"
+  },
+  {
+   "producto": "PS5 Formation Z Deluxe Edition",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/ps5-formation-z-deluxe-edition-2136850",
+   "precio_actual": 60.99,
+   "minimo": 60.99,
+   "maximo": 60.99,
+   "media": 60.99,
+   "muestras": 1,
+   "historial": [
+    60.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 16:17:02",
+   "slug": "ps5-formation-z-deluxe-edition"
+  },
+  {
+   "producto": "RAM DDR5 TeamGroup T-Force Vulcan 16GB (2x8GB) 5200 CL40",
+   "tienda": "Neobyte",
+   "url": "https://www.chollometro.com/ofertas/ram-ddr5-teamgroup-t-force-vulcan-16gb-2x8gb-5200-cl40-2136846",
+   "precio_actual": 217.9,
+   "minimo": 217.9,
+   "maximo": 217.9,
+   "media": 217.9,
+   "muestras": 1,
+   "historial": [
+    217.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 16:17:02",
+   "slug": "ram-ddr5-teamgroup-t-force-vulcan-16gb-2x8gb-5200-cl40"
+  },
+  {
+   "producto": "Retro-Bit Official SEGA Saturn Cool Pad – Mando clásico para SEGA Saturn. Importación Inglesa",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/retro-bit-official-sega-saturn-cool-pad-mando-clasico-para-sega-saturn-importacion-inglesa-2136851",
+   "precio_actual": 20.82,
+   "minimo": 20.82,
+   "maximo": 20.82,
+   "media": 20.82,
+   "muestras": 1,
+   "historial": [
+    20.82
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 16:17:02",
+   "slug": "retro-bit-official-sega-saturn-cool-pad-mando-clasico-para-sega-saturn-importaci"
+  },
+  {
+   "producto": "XIAOMI TV F 55 2026, 55 Pulgadas (140 cm), 4K UHD, Smart TV, Fire OS8, Control por Voz Alexa",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/xiaomi-tv-f-55-2026-55-pulgadas-140-cm-4k-uhd-smart-tv-fire-os8-control-por-voz-alexa-2136876",
+   "precio_actual": 290.77,
+   "minimo": 290.77,
+   "maximo": 290.77,
+   "media": 290.77,
+   "muestras": 1,
+   "historial": [
+    290.77
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 16:17:02",
+   "slug": "xiaomi-tv-f-55-2026-55-pulgadas-140-cm-4k-uhd-smart-tv-fire-os8-control-por-voz-493ad359"
+  },
   {
    "producto": "Cargador USB C, 40 W 4 Puertos USB C Bloque de Carga rápida, Doble Puerto PD+QC Cargador multipuerto",
    "tienda": "Amazon",
@@ -4469,7 +4640,7 @@
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-28 15:17:01",
-   "slug": "xiaomi-tv-f-55-2026-55-pulgadas-140-cm-4k-uhd-smart-tv-fire-os8-control-por-voz"
+   "slug": "xiaomi-tv-f-55-2026-55-pulgadas-140-cm-4k-uhd-smart-tv-fire-os8-control-por-voz-f2fbd9ee"
   },
   {
    "producto": "2-Pack 45W Cargador USB C con 2M Cable",
