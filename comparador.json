@@ -1,6 +1,177 @@
 {
- "generado": "2026-12-30T10:17:02.497275+00:00",
+ "generado": "2026-12-30T11:17:02.779079+00:00",
  "productos": [
+  {
+   "producto": "Auriculares gaming JBL Quantum 950 Wireless, Carbono, Hi-Res, ANC, 3D Head Tracking, 2.4 GHz + BT 5.3",
+   "tienda": "LDLC",
+   "url": "https://www.chollometro.com/ofertas/auriculares-gaming-jbl-quantum-950-wireless-carbono-hi-res-anc-3d-head-tracking-24-ghz-bt-53-estacion-base-y-2-baterias-50-h-2136479",
+   "precio_actual": 159.76,
+   "minimo": 159.76,
+   "maximo": 159.76,
+   "media": 159.76,
+   "muestras": 1,
+   "historial": [
+    159.76
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 11:17:02",
+   "slug": "auriculares-gaming-jbl-quantum-950-wireless-carbono-hi-res-anc-3d-head-tracking"
+  },
+  {
+   "producto": "Mando Lexip Adventure Twin Pads Magic inalámbrico para Nintendo Switch/OLED",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/mando-lexip-adventure-twin-pads-magic-inalambrico-para-nintendo-switcholed-2136494",
+   "precio_actual": 19.99,
+   "minimo": 19.99,
+   "maximo": 19.99,
+   "media": 19.99,
+   "muestras": 1,
+   "historial": [
+    19.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 11:17:02",
+   "slug": "mando-lexip-adventure-twin-pads-magic-inalambrico-para-nintendo-switch-oled"
+  },
+  {
+   "producto": "Pedales logitech RS PEDALS",
+   "tienda": "Logitech",
+   "url": "https://www.chollometro.com/ofertas/pedales-logitech-rs-pedals-2136495",
+   "precio_actual": 119.99,
+   "minimo": 119.99,
+   "maximo": 119.99,
+   "media": 119.99,
+   "muestras": 1,
+   "historial": [
+    119.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 11:17:02",
+   "slug": "pedales-logitech-rs-pedals"
+  },
+  {
+   "producto": "Placa Base Gigabyte B550 X EAGLE WIFI6E AMD B550 AM4 DDR4 ATX Wi-Fi 6E 2.5GbE",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/placa-base-gigabyte-b550-x-eagle-wifi6e-amd-b550-am4-ddr4-atx-wi-fi-6e-25gbe-2136489",
+   "precio_actual": 117.87,
+   "minimo": 117.87,
+   "maximo": 117.87,
+   "media": 117.87,
+   "muestras": 1,
+   "historial": [
+    117.87
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 11:17:02",
+   "slug": "placa-base-gigabyte-b550-x-eagle-wifi6e-amd-b550-am4-ddr4-atx-wi-fi-6e-2-5gbe"
+  },
+  {
+   "producto": "Plaud Note Pin 64GB USB Plata Lunar - Accesorios Smartphone",
+   "tienda": "Coolmod",
+   "url": "https://www.chollometro.com/ofertas/plaud-note-pin-64gb-usb-plata-lunar-accesorios-smartphone-2136497",
+   "precio_actual": 99.95,
+   "minimo": 99.95,
+   "maximo": 99.95,
+   "media": 99.95,
+   "muestras": 1,
+   "historial": [
+    99.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 11:17:02",
+   "slug": "plaud-note-pin-64gb-usb-plata-lunar-accesorios-smartphone"
+  },
+  {
+   "producto": "RAM CORSAIR Vengeance DDR5 16GB 2x8 5200MT/s CL44 CMK8GX5M1E5200Z44",
+   "tienda": "PCBox",
+   "url": "https://www.chollometro.com/ofertas/ram-corsair-vengeance-ddr5-16gb-2x8-5200mts-cl44-cmk8gx5m1e5200z44-2136501",
+   "precio_actual": 169.22,
+   "minimo": 169.22,
+   "maximo": 169.22,
+   "media": 169.22,
+   "muestras": 1,
+   "historial": [
+    169.22
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 11:17:02",
+   "slug": "ram-corsair-vengeance-ddr5-16gb-2x8-5200mt-s-cl44-cmk8gx5m1e5200z44"
+  },
+  {
+   "producto": "Samsung Galaxy Buds4 Blancos",
+   "tienda": "PowerPlanetOnline",
+   "url": "https://www.chollometro.com/ofertas/samsung-galaxy-buds4-blancos-2136467",
+   "precio_actual": 129.0,
+   "minimo": 129.0,
+   "maximo": 129.0,
+   "media": 129.0,
+   "muestras": 1,
+   "historial": [
+    129.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 11:17:02",
+   "slug": "samsung-galaxy-buds4-blancos"
+  },
+  {
+   "producto": "Samsung Galaxy S26 Ultra 5G de 256 GB y 12 GB de RAM negro",
+   "tienda": "Alcampo",
+   "url": "https://www.chollometro.com/ofertas/samsung-galaxy-s26-ultra-5g-de-256-gb-y-12-gb-de-ram-negro-2136496",
+   "precio_actual": 899.0,
+   "minimo": 899.0,
+   "maximo": 899.0,
+   "media": 899.0,
+   "muestras": 1,
+   "historial": [
+    899.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 11:17:02",
+   "slug": "samsung-galaxy-s26-ultra-5g-de-256-gb-y-12-gb-de-ram-negro"
+  },
+  {
+   "producto": "Team group Vulcan Z 8GB | Memoria RAM DDR4 3200MHz CL16",
+   "tienda": "LIFE Informática",
+   "url": "https://www.chollometro.com/ofertas/team-group-vulcan-z-8gb-memoria-ram-ddr4-3200mhz-cl16-2136490",
+   "precio_actual": 18.0,
+   "minimo": 18.0,
+   "maximo": 18.0,
+   "media": 18.0,
+   "muestras": 1,
+   "historial": [
+    18.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 11:17:02",
+   "slug": "team-group-vulcan-z-8gb-memoria-ram-ddr4-3200mhz-cl16"
+  },
   {
    "producto": "Nacon Pro Compact Controller Xbox Series/Xbox/PC Blanco",
    "tienda": "PcComponentes",
