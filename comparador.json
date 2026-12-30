@@ -1,6 +1,63 @@
 {
- "generado": "2026-12-30T00:17:02.688470+00:00",
+ "generado": "2026-12-30T01:17:02.128220+00:00",
  "productos": [
+  {
+   "producto": "Auriculares de Diadema Bluetooth 5.4 ZIU Halo Negro/Rojo (Micrófono Integrado) RECOGIDA GRATIS",
+   "tienda": "Carrefour",
+   "url": "https://www.chollometro.com/ofertas/auriculares-de-diadema-bluetooth-54-ziu-halo-negrorojo-microfono-integrado-recogida-gratis-2136017",
+   "precio_actual": 6.9,
+   "minimo": 6.9,
+   "maximo": 6.9,
+   "media": 6.9,
+   "muestras": 1,
+   "historial": [
+    6.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 01:17:01",
+   "slug": "auriculares-de-diadema-bluetooth-5-4-ziu-halo-negro-rojo-microfono-integrado-rec"
+  },
+  {
+   "producto": "Auriculares - OnePlus Nord Buds 4, TWSCancelación Activa de Ruido de 52dB, Driver Dinámico de 12mm con",
+   "tienda": "Miravia",
+   "url": "https://www.chollometro.com/ofertas/auriculares-oneplus-nord-buds-4-twscancelacion-activa-de-ruido-de-52db-driver-dinamico-de-12mm-con-recubrimiento-de-titanio-2136009",
+   "precio_actual": 31.0,
+   "minimo": 31.0,
+   "maximo": 31.0,
+   "media": 31.0,
+   "muestras": 1,
+   "historial": [
+    31.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 01:17:01",
+   "slug": "auriculares-oneplus-nord-buds-4-twscancelacion-activa-de-ruido-de-52db-driver-di"
+  },
+  {
+   "producto": "Resident Evil Requiem para PS5 (juego digital)",
+   "tienda": "PlayStation Store",
+   "url": "https://www.chollometro.com/ofertas/resident-evil-requiem-para-ps5-juego-digital-2136016",
+   "precio_actual": 39.99,
+   "minimo": 39.99,
+   "maximo": 39.99,
+   "media": 39.99,
+   "muestras": 1,
+   "historial": [
+    39.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 01:17:01",
+   "slug": "resident-evil-requiem-para-ps5-juego-digital"
+  },
   {
    "producto": "Auriculares Xiaomi Buds 5 Pro",
    "tienda": "Miravia",
