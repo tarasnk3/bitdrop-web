@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-30T08:17:02.453889+00:00",
+ "generado": "2026-12-30T09:17:02.304335+00:00",
  "productos": [
+  {
+   "producto": "Auriculares deportivos de conducción ósea inalámbricos OpenMove Shokz - Azul Y Gris",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/auriculares-deportivos-de-conduccion-osea-inalambricos-openmove-shokz-azul-y-gris-2136277",
+   "precio_actual": 58.99,
+   "minimo": 58.99,
+   "maximo": 58.99,
+   "media": 58.99,
+   "muestras": 1,
+   "historial": [
+    58.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 09:17:02",
+   "slug": "auriculares-deportivos-de-conduccion-osea-inalambricos-openmove-shokz-azul-y-gri"
+  },
+  {
+   "producto": "Auriculares deportivos OpenRun Pro 2 Shokz - Negro",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/auriculares-deportivos-openrun-pro-2-shokz-negro-2136282",
+   "precio_actual": 149.99,
+   "minimo": 149.99,
+   "maximo": 149.99,
+   "media": 149.99,
+   "muestras": 1,
+   "historial": [
+    149.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 09:17:02",
+   "slug": "auriculares-deportivos-openrun-pro-2-shokz-negro"
+  },
+  {
+   "producto": "Auriculares True Wireless open-ear Shokz - Negro",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/auriculares-true-wireless-open-ear-shokz-negro-2136288",
+   "precio_actual": 69.99,
+   "minimo": 69.99,
+   "maximo": 69.99,
+   "media": 69.99,
+   "muestras": 1,
+   "historial": [
+    69.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 09:17:02",
+   "slug": "auriculares-true-wireless-open-ear-shokz-negro"
+  },
+  {
+   "producto": "Caja/Torre Airface RGB Blanco - Cougar",
+   "tienda": "Coolmod",
+   "url": "https://www.chollometro.com/ofertas/cajatorre-airface-rgb-blanco-cougar-2136300",
+   "precio_actual": 19.95,
+   "minimo": 19.95,
+   "maximo": 19.95,
+   "media": 19.95,
+   "muestras": 1,
+   "historial": [
+    19.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 09:17:02",
+   "slug": "caja-torre-airface-rgb-blanco-cougar"
+  },
+  {
+   "producto": "Caja/Torre MAG PANO 100R PZ ARGB Blanco - MSI",
+   "tienda": "Coolmod",
+   "url": "https://www.chollometro.com/ofertas/cajatorre-mag-pano-100r-pz-argb-blanco-msi-2136307",
+   "precio_actual": 49.95,
+   "minimo": 49.95,
+   "maximo": 49.95,
+   "media": 49.95,
+   "muestras": 1,
+   "historial": [
+    49.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 09:17:02",
+   "slug": "caja-torre-mag-pano-100r-pz-argb-blanco-msi"
+  },
   {
    "producto": "Amazon Echo Show 8 (pantalla 8,7\") en PcComponentes con envío gratis",
    "tienda": "PcComponentes",
