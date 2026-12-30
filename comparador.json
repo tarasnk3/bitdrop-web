@@ -1,6 +1,82 @@
 {
- "generado": "2026-12-30T06:17:02.174705+00:00",
+ "generado": "2026-12-30T07:17:02.339112+00:00",
  "productos": [
+  {
+   "producto": "APC RBC2 Reemplazo de Batería para SAI",
+   "tienda": "bixoto",
+   "url": "https://www.chollometro.com/ofertas/apc-rbc2-reemplazo-de-bateria-para-sai-2136150",
+   "precio_actual": 54.5,
+   "minimo": 54.5,
+   "maximo": 54.5,
+   "media": 54.5,
+   "muestras": 1,
+   "historial": [
+    54.5
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 07:17:02",
+   "slug": "apc-rbc2-reemplazo-de-bateria-para-sai"
+  },
+  {
+   "producto": "The Nightmare Box Vol 3 ps5",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/the-nightmare-box-vol-3-ps5-2136135",
+   "precio_actual": 19.99,
+   "minimo": 19.99,
+   "maximo": 19.99,
+   "media": 19.99,
+   "muestras": 1,
+   "historial": [
+    19.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 07:17:02",
+   "slug": "the-nightmare-box-vol-3-ps5"
+  },
+  {
+   "producto": "Tocadiscos Muse MT-106BT",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/tocadiscos-muse-mt-106bt-2136121",
+   "precio_actual": 97.5,
+   "minimo": 97.5,
+   "maximo": 97.5,
+   "media": 97.5,
+   "muestras": 1,
+   "historial": [
+    97.5
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 07:17:02",
+   "slug": "tocadiscos-muse-mt-106bt"
+  },
+  {
+   "producto": "Videoconsola retro 240 en 1",
+   "tienda": "Action",
+   "url": "https://www.chollometro.com/ofertas/videoconsola-retro-240-en-1-2136124",
+   "precio_actual": 5.95,
+   "minimo": 5.95,
+   "maximo": 5.95,
+   "media": 5.95,
+   "muestras": 1,
+   "historial": [
+    5.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 07:17:02",
+   "slug": "videoconsola-retro-240-en-1"
+  },
   {
    "producto": "Dock USB-C Razer Mercury de 11 puertos con carga de 85 W y HDMI 4K",
    "tienda": "PcComponentes",
