@@ -1,6 +1,44 @@
 {
- "generado": "2026-12-30T17:17:02.146947+00:00",
+ "generado": "2026-12-30T18:17:02.574703+00:00",
  "productos": [
+  {
+   "producto": "Altavoz inalámbrico - Sonos Era 100, Sonos Voice Control, Trueplay, Bluetooth, Blanco o Negro",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/altavoz-inalambrico-sonos-era-100-sonos-voice-control-trueplay-bluetooth-blanco-o-negro-2137000",
+   "precio_actual": 159.0,
+   "minimo": 159.0,
+   "maximo": 159.0,
+   "media": 159.0,
+   "muestras": 1,
+   "historial": [
+    159.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 18:17:02",
+   "slug": "altavoz-inalambrico-sonos-era-100-sonos-voice-control-trueplay-bluetooth-blanco"
+  },
+  {
+   "producto": "Apple AirTag, Rastreador inteligente, Paquete de 4, Compatible con iPhone o iPad, IP67 Resistencia a",
+   "tienda": "Miravia",
+   "url": "https://www.chollometro.com/ofertas/apple-airtag-rastreador-inteligente-paquete-de-4-compatible-con-iphone-o-ipad-ip67-resistencia-a-salpicaduras-agua-y-polvo-2137005",
+   "precio_actual": 76.33,
+   "minimo": 76.33,
+   "maximo": 76.33,
+   "media": 76.33,
+   "muestras": 1,
+   "historial": [
+    76.33
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 18:17:02",
+   "slug": "apple-airtag-rastreador-inteligente-paquete-de-4-compatible-con-iphone-o-ipad-ip"
+  },
   {
    "producto": "iPhone 18 Pro 512GB Plata",
    "tienda": "ShopDutyFree.es",
