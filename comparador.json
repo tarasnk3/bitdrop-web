@@ -1,6 +1,158 @@
 {
- "generado": "2026-12-30T20:17:02.428552+00:00",
+ "generado": "2026-12-30T21:17:02.273755+00:00",
  "productos": [
+  {
+   "producto": "Barra de sonido - Sony BRAVIA Theatre Bar 7+ S, Dolby Atmos, 10 altavoces, Wifi, 360 SpatialSound Mapping",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/barra-de-sonido-sony-bravia-theatre-bar-7-s-dolby-atmos-10-altavoces-wifi-360-spatialsound-mapping-505-w-apple-airplay-ht-a7100kit-2137155",
+   "precio_actual": 539.0,
+   "minimo": 539.0,
+   "maximo": 539.0,
+   "media": 539.0,
+   "muestras": 1,
+   "historial": [
+    539.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 21:17:02",
+   "slug": "barra-de-sonido-sony-bravia-theatre-bar-7-s-dolby-atmos-10-altavoces-wifi-360-sp"
+  },
+  {
+   "producto": "JVC HA-NP1T Nearphone auriculares open-ear tipo joya burdeos, 24 h, IPX4 y multipunto",
+   "tienda": "Alcampo",
+   "url": "https://www.chollometro.com/ofertas/jvc-ha-np1t-nearphone-auriculares-open-ear-tipo-joya-burdeos-24-h-ipx4-y-multipunto-2137164",
+   "precio_actual": 49.77,
+   "minimo": 49.77,
+   "maximo": 49.77,
+   "media": 49.77,
+   "muestras": 1,
+   "historial": [
+    49.77
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 21:17:02",
+   "slug": "jvc-ha-np1t-nearphone-auriculares-open-ear-tipo-joya-burdeos-24-h-ipx4-y-multipu"
+  },
+  {
+   "producto": "Meta Glasses, Gafas con IA Adventurer grandes, cámara 12 MP, vídeo 3K, 6 micros, Unisex, ajustables, varias",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/meta-glasses-gafas-con-ia-adventurer-grandes-camara-12-mp-video-3k-6-micros-unisex-ajustables-varias-lentes-tecnologia-bluetooth-2137174",
+   "precio_actual": 217.65,
+   "minimo": 217.65,
+   "maximo": 217.65,
+   "media": 217.65,
+   "muestras": 1,
+   "historial": [
+    217.65
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 21:17:02",
+   "slug": "meta-glasses-gafas-con-ia-adventurer-grandes-camara-12-mp-video-3k-6-micros-unis"
+  },
+  {
+   "producto": "Playstation PS5 Yakuza Like A Dragon",
+   "tienda": "tradeinn",
+   "url": "https://www.chollometro.com/ofertas/playstation-ps5-yakuza-like-a-dragon-2137151",
+   "precio_actual": 13.99,
+   "minimo": 13.99,
+   "maximo": 13.99,
+   "media": 13.99,
+   "muestras": 1,
+   "historial": [
+    13.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 21:17:02",
+   "slug": "playstation-ps5-yakuza-like-a-dragon"
+  },
+  {
+   "producto": "PS5 Cyberpunk 2077",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/ps5-cyberpunk-2077-2137168",
+   "precio_actual": 32.9,
+   "minimo": 32.9,
+   "maximo": 32.9,
+   "media": 32.9,
+   "muestras": 1,
+   "historial": [
+    32.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 21:17:02",
+   "slug": "ps5-cyberpunk-2077"
+  },
+  {
+   "producto": "PS5 Ghost of Tsushima (Director's Cut)",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/ps5-ghost-of-tsushima-directors-cut-2137157",
+   "precio_actual": 34.9,
+   "minimo": 34.9,
+   "maximo": 34.9,
+   "media": 34.9,
+   "muestras": 1,
+   "historial": [
+    34.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 21:17:02",
+   "slug": "ps5-ghost-of-tsushima-director-s-cut"
+  },
+  {
+   "producto": "Samsung L300 Galaxy Watch7, 40mm",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/samsung-l300-galaxy-watch7-40mm-2137160",
+   "precio_actual": 188.37,
+   "minimo": 188.37,
+   "maximo": 188.37,
+   "media": 188.37,
+   "muestras": 1,
+   "historial": [
+    188.37
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 21:17:02",
+   "slug": "samsung-l300-galaxy-watch7-40mm"
+  },
+  {
+   "producto": "Tales of Eternia Remastered (Nintendo Switch, físico)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/tales-of-eternia-remastered-switch-2137154",
+   "precio_actual": 26.01,
+   "minimo": 26.01,
+   "maximo": 26.01,
+   "media": 26.01,
+   "muestras": 1,
+   "historial": [
+    26.01
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 21:17:02",
+   "slug": "tales-of-eternia-remastered-nintendo-switch-fisico"
+  },
   {
    "producto": "Altavoces JBL Xtreme 5 Portátil 130W Bluetooth con Powerbank e iluminación, resistente al agua",
    "tienda": "PcComponentes",
