@@ -1,6 +1,63 @@
 {
- "generado": "2026-12-30T16:17:02.264765+00:00",
+ "generado": "2026-12-30T16:33:44.362906+00:00",
  "productos": [
+  {
+   "producto": "20 Metros Cable RJ-45 CAT7",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/20-metros-cable-rj-45-cat7-2136906",
+   "precio_actual": 6.77,
+   "minimo": 6.77,
+   "maximo": 6.77,
+   "media": 6.77,
+   "muestras": 1,
+   "historial": [
+    6.77
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 16:33:44",
+   "slug": "20-metros-cable-rj-45-cat7"
+  },
+  {
+   "producto": "Cámara Web HD 1080p con micrófono, cámara Externa USB para Ordenador de sobremesa, Mac, vídeo, conferencias",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/camara-web-hd-1080p-con-microfono-camara-externa-usb-para-ordenador-de-sobremesa-mac-video-conferencias-skype-xbox-one-youtube-obs-2136883",
+   "precio_actual": 13.17,
+   "minimo": 13.17,
+   "maximo": 13.17,
+   "media": 13.17,
+   "muestras": 1,
+   "historial": [
+    13.17
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 16:33:44",
+   "slug": "camara-web-hd-1080p-con-microfono-camara-externa-usb-para-ordenador-de-sobremesa"
+  },
+  {
+   "producto": "OnePlus Buds 4 Auriculares inalámbricos, 45 Horas de batería, cancelación de Ruido Inteligente, Controladores",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/oneplus-buds-4-auriculares-inalambricos-45-horas-de-bateria-cancelacion-de-ruido-inteligente-controladores-anc-duales-de-55-db-2136904",
+   "precio_actual": 84.67,
+   "minimo": 84.67,
+   "maximo": 84.67,
+   "media": 84.67,
+   "muestras": 1,
+   "historial": [
+    84.67
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 16:33:44",
+   "slug": "oneplus-buds-4-auriculares-inalambricos-45-horas-de-bateria-cancelacion-de-ruido"
+  },
   {
    "producto": "iPad Air 13\" M4 WiFi 256 GB - Azul, Gris Espacial y Morado",
    "tienda": "ShopDutyFree.es",
