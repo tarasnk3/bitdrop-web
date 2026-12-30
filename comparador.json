@@ -1,6 +1,44 @@
 {
- "generado": "2026-12-30T16:33:44.362906+00:00",
+ "generado": "2026-12-30T17:17:02.146947+00:00",
  "productos": [
+  {
+   "producto": "iPhone 18 Pro 512GB Plata",
+   "tienda": "ShopDutyFree.es",
+   "url": "https://www.chollometro.com/ofertas/iphone-18-pro-512gb-plata-2136920",
+   "precio_actual": 1484.11,
+   "minimo": 1484.11,
+   "maximo": 1484.11,
+   "media": 1484.11,
+   "muestras": 1,
+   "historial": [
+    1484.11
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 17:17:01",
+   "slug": "iphone-18-pro-512gb-plata"
+  },
+  {
+   "producto": "Soporte Tablet Coche Reposacabezas con Funda, Tablet Niño 4,7-13 Pulgadas para Switch Kindle, Tablet Infantil",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/soporte-tablet-coche-reposacabezas-con-funda-tablet-nino-47-13-pulgadas-para-switch-kindle-tablet-infantil-2136921",
+   "precio_actual": 6.99,
+   "minimo": 6.99,
+   "maximo": 6.99,
+   "media": 6.99,
+   "muestras": 1,
+   "historial": [
+    6.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 17:17:01",
+   "slug": "soporte-tablet-coche-reposacabezas-con-funda-tablet-nino-4-7-13-pulgadas-para-sw"
+  },
   {
    "producto": "20 Metros Cable RJ-45 CAT7",
    "tienda": "Amazon",
