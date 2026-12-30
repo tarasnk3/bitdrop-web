@@ -1,6 +1,120 @@
 {
- "generado": "2026-12-30T12:17:02.597450+00:00",
+ "generado": "2026-12-30T13:17:02.821636+00:00",
  "productos": [
+  {
+   "producto": "Accesorios Smartphone Plaud Note Inteligente con IA Luz Estelar",
+   "tienda": "Coolmod",
+   "url": "https://www.chollometro.com/ofertas/accesorios-smartphone-plaud-note-inteligente-con-ia-luz-estelar-2136663",
+   "precio_actual": 99.95,
+   "minimo": 99.95,
+   "maximo": 99.95,
+   "media": 99.95,
+   "muestras": 1,
+   "historial": [
+    99.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 13:17:02",
+   "slug": "accesorios-smartphone-plaud-note-inteligente-con-ia-luz-estelar"
+  },
+  {
+   "producto": "Approx Pantalla de Proyección Eléctrica 240x240 135 Pulgadas",
+   "tienda": "Coolmod",
+   "url": "https://www.chollometro.com/ofertas/approx-pantalla-de-proyeccion-electrica-240x240-135-pulgadas-2136634",
+   "precio_actual": 99.95,
+   "minimo": 99.95,
+   "maximo": 99.95,
+   "media": 99.95,
+   "muestras": 1,
+   "historial": [
+    99.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 13:17:02",
+   "slug": "approx-pantalla-de-proyeccion-electrica-240x240-135-pulgadas"
+  },
+  {
+   "producto": "Lies of P. PS5",
+   "tienda": "tradeinn",
+   "url": "https://www.chollometro.com/ofertas/lies-of-p-ps5-2136629",
+   "precio_actual": 26.99,
+   "minimo": 26.99,
+   "maximo": 26.99,
+   "media": 26.99,
+   "muestras": 1,
+   "historial": [
+    26.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 13:17:02",
+   "slug": "lies-of-p-ps5"
+  },
+  {
+   "producto": "Nintendo Switch 2 Metaphor ReFantazio (Game Key Card)",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/nintendo-switch-2-metaphor-refantazio-game-key-card-2136650",
+   "precio_actual": 34.9,
+   "minimo": 34.9,
+   "maximo": 34.9,
+   "media": 34.9,
+   "muestras": 1,
+   "historial": [
+    34.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 13:17:02",
+   "slug": "nintendo-switch-2-metaphor-refantazio-game-key-card"
+  },
+  {
+   "producto": "Placa Base ASRock Z790 PG Lightning Socket 1700",
+   "tienda": "Coolmod",
+   "url": "https://www.chollometro.com/ofertas/placa-base-asrock-z790-pg-lightning-socket-1700-2136646",
+   "precio_actual": 99.95,
+   "minimo": 99.95,
+   "maximo": 99.95,
+   "media": 99.95,
+   "muestras": 1,
+   "historial": [
+    99.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 13:17:02",
+   "slug": "placa-base-asrock-z790-pg-lightning-socket-1700"
+  },
+  {
+   "producto": "SwitchBot Hub 2, hub inteligente con Matter, mando infrarrojo y termohigrómetro",
+   "tienda": "Coolmod",
+   "url": "https://www.chollometro.com/ofertas/switchbot-hub-2-hub-inteligente-con-matter-mando-infrarrojo-y-termohigrometro-2136662",
+   "precio_actual": 29.95,
+   "minimo": 29.95,
+   "maximo": 29.95,
+   "media": 29.95,
+   "muestras": 1,
+   "historial": [
+    29.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 13:17:02",
+   "slug": "switchbot-hub-2-hub-inteligente-con-matter-mando-infrarrojo-y-termohigrometro"
+  },
   {
    "producto": "Assassin's Creed Shadows Nintendo Switch 2",
    "tienda": "El Corte Inglés",
