@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-30T14:17:02.104711+00:00",
+ "generado": "2026-12-30T15:17:02.824174+00:00",
  "productos": [
+  {
+   "producto": "Cargador USB C, 40 W 4 Puertos USB C Bloque de Carga rápida, Doble Puerto PD+QC Cargador multipuerto",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/cargador-usb-c-40-w-4-puertos-usb-c-bloque-de-carga-rapida-doble-puerto-pdqc-cargador-multipuerto-2136775",
+   "precio_actual": 9.88,
+   "minimo": 9.88,
+   "maximo": 9.88,
+   "media": 9.88,
+   "muestras": 1,
+   "historial": [
+    9.88
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 15:17:02",
+   "slug": "cargador-usb-c-40-w-4-puertos-usb-c-bloque-de-carga-rapida-doble-puerto-pd-qc-ca"
+  },
+  {
+   "producto": "GoPro Cámara deportiva HERO11 Black Mini",
+   "tienda": "tradeinn",
+   "url": "https://www.chollometro.com/ofertas/gopro-camara-deportiva-hero11-black-mini-2136741",
+   "precio_actual": 180.0,
+   "minimo": 180.0,
+   "maximo": 180.0,
+   "media": 180.0,
+   "muestras": 1,
+   "historial": [
+    180.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 15:17:02",
+   "slug": "gopro-camara-deportiva-hero11-black-mini"
+  },
+  {
+   "producto": "Mando inalámbrico 8BitDo Ultimate 2 [Nuevos usuarios]",
+   "tienda": "Alibaba",
+   "url": "https://www.chollometro.com/ofertas/mando-inalambrico-8bitdo-ultimate-2-nuevos-usuarios-2136756",
+   "precio_actual": 42.07,
+   "minimo": 42.07,
+   "maximo": 42.07,
+   "media": 42.07,
+   "muestras": 1,
+   "historial": [
+    42.07
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 15:17:02",
+   "slug": "mando-inalambrico-8bitdo-ultimate-2-nuevos-usuarios"
+  },
+  {
+   "producto": "Mibro OpenEar Pro Auriculares Inalámbricos de Oreja Abierta Bluetooth 5.4, Sonido Direccional, Micrófono con",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/mibro-openear-pro-auriculares-inalambricos-de-oreja-abierta-bluetooth-54-sonido-direccional-microfono-con-cancelacion-de-ruido-enc-2136765",
+   "precio_actual": 28.35,
+   "minimo": 28.35,
+   "maximo": 28.35,
+   "media": 28.35,
+   "muestras": 1,
+   "historial": [
+    28.35
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 15:17:02",
+   "slug": "mibro-openear-pro-auriculares-inalambricos-de-oreja-abierta-bluetooth-5-4-sonido"
+  },
+  {
+   "producto": "Playstation Ps5 Marsupilami 2-Salsa Palombia",
+   "tienda": "tradeinn",
+   "url": "https://www.chollometro.com/ofertas/playstation-ps5-marsupilami-2-salsa-palombia-2136762",
+   "precio_actual": 19.99,
+   "minimo": 19.99,
+   "maximo": 19.99,
+   "media": 19.99,
+   "muestras": 1,
+   "historial": [
+    19.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 15:17:02",
+   "slug": "playstation-ps5-marsupilami-2-salsa-palombia"
+  },
   {
    "producto": "Auriculares de Diadema con Cable NGS VOX805 USB-C Blanco (Micrófono Integrado)",
    "tienda": "PowerPlanetOnline",
