@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-29T23:17:02.597876+00:00",
+ "generado": "2026-12-30T00:17:02.688470+00:00",
  "productos": [
+  {
+   "producto": "Auriculares Xiaomi Buds 5 Pro",
+   "tienda": "Miravia",
+   "url": "https://www.chollometro.com/ofertas/auriculares-xiaomi-buds-5-pro-2135995",
+   "precio_actual": 62.99,
+   "minimo": 62.99,
+   "maximo": 62.99,
+   "media": 62.99,
+   "muestras": 1,
+   "historial": [
+    62.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 00:17:02",
+   "slug": "auriculares-xiaomi-buds-5-pro"
+  },
+  {
+   "producto": "EasySMX Mando Switch 2/Switch con Joystick",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/easysmx-mando-switch-2switch-con-joystick-2135987",
+   "precio_actual": 39.99,
+   "minimo": 39.99,
+   "maximo": 39.99,
+   "media": 39.99,
+   "muestras": 1,
+   "historial": [
+    39.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 00:17:02",
+   "slug": "easysmx-mando-switch-2-switch-con-joystick"
+  },
+  {
+   "producto": "Little Nightmares Enhanced Edition - Complete Edition - Nintendo Switch 2",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/little-nightmares-enhanced-edition-complete-edition-nintendo-switch-2-2135971",
+   "precio_actual": 7.49,
+   "minimo": 7.49,
+   "maximo": 7.49,
+   "media": 7.49,
+   "muestras": 1,
+   "historial": [
+    7.49
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 00:17:02",
+   "slug": "little-nightmares-enhanced-edition-complete-edition-nintendo-switch-2"
+  },
+  {
+   "producto": "ONE PIECE: PIRATE WARRIORS 4 - Nintendo Switch",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/one-piece-pirate-warriors-4-nintendo-switch-2135962",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 00:17:02",
+   "slug": "one-piece-pirate-warriors-4-nintendo-switch"
+  },
+  {
+   "producto": "The Witcher 3: Wild Hunt - SWITCH 1",
+   "tienda": "Miravia",
+   "url": "https://www.chollometro.com/ofertas/the-witcher-3-wild-hunt-switch-1-2135972",
+   "precio_actual": 28.99,
+   "minimo": 28.99,
+   "maximo": 28.99,
+   "media": 28.99,
+   "muestras": 1,
+   "historial": [
+    28.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 00:17:02",
+   "slug": "the-witcher-3-wild-hunt-switch-1"
+  },
   {
    "producto": "BioShock: Legacy Edition - Nintendo Switch",
    "tienda": "Nintendo eShop",
