@@ -1,6 +1,25 @@
 {
- "generado": "2026-12-30T18:17:02.574703+00:00",
+ "generado": "2026-12-30T19:17:02.824294+00:00",
  "productos": [
+  {
+   "producto": "Barra de sonido Sony HT-S2000 3.1, Dolby Atmos - Negro",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/barra-de-sonido-sony-ht-s2000-31-dolby-atmos-negro-2137058",
+   "precio_actual": 269.1,
+   "minimo": 269.1,
+   "maximo": 269.1,
+   "media": 269.1,
+   "muestras": 1,
+   "historial": [
+    269.1
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-30 19:17:02",
+   "slug": "barra-de-sonido-sony-ht-s2000-3-1-dolby-atmos-negro"
+  },
   {
    "producto": "Altavoz inalámbrico - Sonos Era 100, Sonos Voice Control, Trueplay, Bluetooth, Blanco o Negro",
    "tienda": "MediaMarkt",
