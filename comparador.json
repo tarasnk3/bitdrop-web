@@ -1,6 +1,82 @@
 {
- "generado": "2026-12-31T17:17:02.628896+00:00",
+ "generado": "2026-12-31T18:17:02.182677+00:00",
  "productos": [
+  {
+   "producto": "Born of Bread Playstation 5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/born-of-bread-playstation-5-2138165",
+   "precio_actual": 19.95,
+   "minimo": 19.95,
+   "maximo": 19.95,
+   "media": 19.95,
+   "muestras": 1,
+   "historial": [
+    19.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 18:17:01",
+   "slug": "born-of-bread-playstation-5"
+  },
+  {
+   "producto": "Dune: Awakening Edición Day 1",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/dune-awakening-edicion-day-1-2138160",
+   "precio_actual": 24.99,
+   "minimo": 24.99,
+   "maximo": 24.99,
+   "media": 24.99,
+   "muestras": 1,
+   "historial": [
+    24.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 18:17:01",
+   "slug": "dune-awakening-edicion-day-1"
+  },
+  {
+   "producto": "Teclado inalámbrico Cherry Stream Wireless (QWERTY ES)",
+   "tienda": "Electronica Barata",
+   "url": "https://www.chollometro.com/ofertas/teclado-inalambrico-cherry-stream-wireless-qwerty-es-2138171",
+   "precio_actual": 13.7,
+   "minimo": 13.7,
+   "maximo": 13.7,
+   "media": 13.7,
+   "muestras": 1,
+   "historial": [
+    13.7
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 18:17:01",
+   "slug": "teclado-inalambrico-cherry-stream-wireless-qwerty-es"
+  },
+  {
+   "producto": "Thrustmaster EVO Racing 31U - Add-On de Volante Cuero PS5/XBOX/PC",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/thrustmaster-evo-racing-31u-add-on-de-volante-cuero-ps5xboxpc-2138148",
+   "precio_actual": 189.04,
+   "minimo": 189.04,
+   "maximo": 189.04,
+   "media": 189.04,
+   "muestras": 1,
+   "historial": [
+    189.04
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 18:17:01",
+   "slug": "thrustmaster-evo-racing-31u-add-on-de-volante-cuero-ps5-xbox-pc"
+  },
   {
    "producto": "Barra de Sonido Samsung HW-B450F/ZF Bluetooth HDMI ARC 65W Subwoofer inalámbrico Dolby Audio",
    "tienda": "PcComponentes",
