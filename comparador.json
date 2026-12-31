@@ -1,6 +1,25 @@
 {
- "generado": "2026-12-31T01:17:02.837655+00:00",
+ "generado": "2026-12-31T04:17:02.402284+00:00",
  "productos": [
+  {
+   "producto": "The Witcher 3: Wild Hunt, Thronebreaker, Split Fiction, Unravel Two, Burnout, Need for Speed, Brotato",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/the-witcher-3-wild-hunt-thronebreaker-split-fiction-unravel-two-burnout-need-for-speed-brotato-steamworld-plants-vs-zombiesfc-27-2137369",
+   "precio_actual": 25.0,
+   "minimo": 25.0,
+   "maximo": 25.0,
+   "media": 25.0,
+   "muestras": 1,
+   "historial": [
+    25.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 04:17:02",
+   "slug": "the-witcher-3-wild-hunt-thronebreaker-split-fiction-unravel-two-burnout-need-for"
+  },
   {
    "producto": "Apple iPhone Air de 256 GB - Azul Cielo Pantalla de 6,5 Pulgadas con Promotion hasta 120 Hz",
    "tienda": "Amazon",
