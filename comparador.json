@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-31T21:17:02.932522+00:00",
+ "generado": "2026-12-31T22:17:02.929731+00:00",
  "productos": [
+  {
+   "producto": "007 First Light Legacy Edition para PC (juego base y DLC Edición Deluxe)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/007-first-light-legacy-edition-paquete-dlc-edicion-deluxe-2138326",
+   "precio_actual": 213.68,
+   "minimo": 213.68,
+   "maximo": 213.68,
+   "media": 213.68,
+   "muestras": 1,
+   "historial": [
+    213.68
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 22:17:02",
+   "slug": "007-first-light-legacy-edition-para-pc-juego-base-y-dlc-edicion-deluxe"
+  },
+  {
+   "producto": "EZVIZ HB8 Esférico Cámara de seguridad IP Exterior 2560 x 1440 Pixeles Techo/pared",
+   "tienda": "Game",
+   "url": "https://www.chollometro.com/ofertas/ezviz-hb8-esferico-camara-de-seguridad-ip-exterior-2560-x-1440-pixeles-techopared-2138324",
+   "precio_actual": 166.99,
+   "minimo": 166.99,
+   "maximo": 166.99,
+   "media": 166.99,
+   "muestras": 1,
+   "historial": [
+    166.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 22:17:02",
+   "slug": "ezviz-hb8-esferico-camara-de-seguridad-ip-exterior-2560-x-1440-pixeles-techo-par"
+  },
+  {
+   "producto": "MADO MONOGATARI: Fia and the Wondrous Academy - Limited Edition (Nintendo Switch)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/mado-monogatari-fia-and-the-wondrous-academy-limited-edition-nintendo-switch-2138329",
+   "precio_actual": 58.72,
+   "minimo": 58.72,
+   "maximo": 58.72,
+   "media": 58.72,
+   "muestras": 1,
+   "historial": [
+    58.72
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 22:17:02",
+   "slug": "mado-monogatari-fia-and-the-wondrous-academy-limited-edition-nintendo-switch"
+  },
+  {
+   "producto": "Reloj inteligente para mujer, 1.59 pulgadas, Full Touch, reloj inteligente para mujer con seguimiento de la",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/reloj-inteligente-para-mujer-159-pulgadas-full-touch-reloj-inteligente-para-mujer-con-seguimiento-de-la-salud-femenina-2138315",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 22:17:02",
+   "slug": "reloj-inteligente-para-mujer-1-59-pulgadas-full-touch-reloj-inteligente-para-muj"
+  },
+  {
+   "producto": "Turtle Beach VelocityOne Race Volante y pedal de conducción directa - XBOX. Pc.",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/turtle-beach-velocityone-race-volante-y-pedal-de-conduccion-directa-xbox-pc-2138322",
+   "precio_actual": 414.69,
+   "minimo": 414.69,
+   "maximo": 414.69,
+   "media": 414.69,
+   "muestras": 1,
+   "historial": [
+    414.69
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 22:17:02",
+   "slug": "turtle-beach-velocityone-race-volante-y-pedal-de-conduccion-directa-xbox-pc"
+  },
   {
    "producto": "Dragon Quest VII Reimagined - Nintendo Switch",
    "tienda": "Amazon",
