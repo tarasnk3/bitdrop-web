@@ -1,6 +1,102 @@
 {
- "generado": "2026-12-31T16:17:02.203254+00:00",
+ "generado": "2026-12-31T17:17:02.628896+00:00",
  "productos": [
+  {
+   "producto": "Barra de Sonido Samsung HW-B450F/ZF Bluetooth HDMI ARC 65W Subwoofer inalámbrico Dolby Audio",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/barra-de-sonido-samsung-hw-b450fzf-bluetooth-hdmi-arc-65w-subwoofer-inalambrico-dolby-audio-2138113",
+   "precio_actual": 109.0,
+   "minimo": 109.0,
+   "maximo": 109.0,
+   "media": 109.0,
+   "muestras": 1,
+   "historial": [
+    109.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 17:17:02",
+   "slug": "barra-de-sonido-samsung-hw-b450f-zf-bluetooth-hdmi-arc-65w-subwoofer-inalambrico"
+  },
+  {
+   "producto": "Memoria RAM Kingston FURY Beast RGB 64GB 4x16GB DDR4 3200MHz CL16",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/memoria-ram-kingston-fury-beast-rgb-64gb-4x16gb-ddr4-3200mhz-cl16-2138099",
+   "precio_actual": 303.13,
+   "minimo": 303.13,
+   "maximo": 303.13,
+   "media": 303.13,
+   "muestras": 1,
+   "historial": [
+    303.13
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 17:17:02",
+   "slug": "memoria-ram-kingston-fury-beast-rgb-64gb-4x16gb-ddr4-3200mhz-cl16"
+  },
+  {
+   "producto": "Mirilla digital WiFi EZVIZ DP2C 1080p",
+   "tienda": "PcComponentes",
+   "url": "https://www.awin1.com/cread.php?awinmid=20982&awinaffid=3168259&ued=https%3A%2F%2Fwww.pccomponentes.com%2Fezviz-dp2c-mirilla-digital-wifi-fullhd-dorado",
+   "precio_actual": 59.99,
+   "minimo": 59.99,
+   "maximo": 89.99,
+   "media": 74.99,
+   "muestras": 2,
+   "historial": [
+    89.99,
+    59.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 20.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 17:17:02",
+   "slug": "mirilla-digital-wifi-ezviz-dp2c-1080p"
+  },
+  {
+   "producto": "Mirilla digital WiFi EZVIZ DP2C dorada Full HD 1080p, pantalla 4,3\", 155°, visión nocturna y audio",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/mirilla-digital-wifi-ezviz-dp2c-dorada-full-hd-1080p-pantalla-43-155-vision-nocturna-y-audio-bidireccional-2138114",
+   "precio_actual": 59.99,
+   "minimo": 59.99,
+   "maximo": 59.99,
+   "media": 59.99,
+   "muestras": 1,
+   "historial": [
+    59.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 17:17:02",
+   "slug": "mirilla-digital-wifi-ezviz-dp2c-dorada-full-hd-1080p-pantalla-4-3-155-vision-noc"
+  },
+  {
+   "producto": "Motorola Edge 60 5G 6,67\" 256GB Fusion Slipstream",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/motorola-edge-60-5g-667-256gb-fusion-slipstream-2138110",
+   "precio_actual": 259.0,
+   "minimo": 259.0,
+   "maximo": 259.0,
+   "media": 259.0,
+   "muestras": 1,
+   "historial": [
+    259.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 17:17:02",
+   "slug": "motorola-edge-60-5g-6-67-256gb-fusion-slipstream"
+  },
   {
    "producto": "AI: THE SOMNIUM FILES",
    "tienda": "Nintendo eShop",
