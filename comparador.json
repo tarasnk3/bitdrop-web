@@ -1,6 +1,25 @@
 {
- "generado": "2026-12-31T11:17:02.658612+00:00",
+ "generado": "2026-12-31T12:17:02.406245+00:00",
  "productos": [
+  {
+   "producto": "Placa base ASUS TUF Gaming B760M-PLUS II, LGA1700, DDR5 7800+ MT/s, PCIe 5.0, 3x M.2, LAN 2.5G",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/placa-base-asus-tuf-gaming-b760m-plus-ii-lga1700-ddr5-7800-mts-pcie-50-3x-m2-lan-25g-2137805",
+   "precio_actual": 86.27,
+   "minimo": 86.27,
+   "maximo": 86.27,
+   "media": 86.27,
+   "muestras": 1,
+   "historial": [
+    86.27
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 12:17:02",
+   "slug": "placa-base-asus-tuf-gaming-b760m-plus-ii-lga1700-ddr5-7800-mt-s-pcie-5-0-3x-m-2"
+  },
   {
    "producto": "ASUS PRIME B760M-K",
    "tienda": "PcComponentes",
