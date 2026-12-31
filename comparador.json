@@ -1,6 +1,120 @@
 {
- "generado": "2026-12-30T23:17:02.375309+00:00",
+ "generado": "2026-12-31T00:17:02.305806+00:00",
  "productos": [
+  {
+   "producto": "Jurassic World Evolution: Complete Edition",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/jurassic-world-evolution-complete-edition-2137315",
+   "precio_actual": 5.99,
+   "minimo": 5.99,
+   "maximo": 5.99,
+   "media": 5.99,
+   "muestras": 1,
+   "historial": [
+    5.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 00:17:02",
+   "slug": "jurassic-world-evolution-complete-edition"
+  },
+  {
+   "producto": "Playstation Ratchet & Clank: Una Dimensión Aparte",
+   "tienda": "AliExpress",
+   "url": "https://www.chollometro.com/ofertas/playstation-ratchet-clank-una-dimension-aparte-2137292",
+   "precio_actual": 25.94,
+   "minimo": 25.94,
+   "maximo": 25.94,
+   "media": 25.94,
+   "muestras": 1,
+   "historial": [
+    25.94
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 00:17:02",
+   "slug": "playstation-ratchet-clank-una-dimension-aparte"
+  },
+  {
+   "producto": "PS5 Suicide Squad: Kill the Justice League",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/ps5-suicide-squad-kill-the-justice-league-2137321",
+   "precio_actual": 9.9,
+   "minimo": 9.9,
+   "maximo": 9.9,
+   "media": 9.9,
+   "muestras": 1,
+   "historial": [
+    9.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 00:17:02",
+   "slug": "ps5-suicide-squad-kill-the-justice-league"
+  },
+  {
+   "producto": "Ratón gaming Hoopond M1 ultraligero de 69 g, 7 botones y hasta 6.400 DPI",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/raton-gaming-hoopond-m1-ultraligero-de-69-g-7-botones-y-hasta-6400-dpi-2137322",
+   "precio_actual": 18.29,
+   "minimo": 18.29,
+   "maximo": 18.29,
+   "media": 18.29,
+   "muestras": 1,
+   "historial": [
+    18.29
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 00:17:02",
+   "slug": "raton-gaming-hoopond-m1-ultraligero-de-69-g-7-botones-y-hasta-6-400-dpi"
+  },
+  {
+   "producto": "Teclado gaming inalámbrico Bluetooth, 87 teclas y batería de 4.000 mAh",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/teclado-gaming-inalambrico-bluetooth-87-teclas-y-bateria-de-4000-mah-2137313",
+   "precio_actual": 26.39,
+   "minimo": 26.39,
+   "maximo": 26.39,
+   "media": 26.39,
+   "muestras": 1,
+   "historial": [
+    26.39
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 00:17:02",
+   "slug": "teclado-gaming-inalambrico-bluetooth-87-teclas-y-bateria-de-4-000-mah"
+  },
+  {
+   "producto": "Webcam Angetube 4K con enfoque automático PDAF y Full HD a 60 FPS para PC y streaming",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/webcam-angetube-4k-con-enfoque-automatico-pdaf-y-full-hd-a-60-fps-para-pc-y-streaming-2137317",
+   "precio_actual": 37.99,
+   "minimo": 37.99,
+   "maximo": 37.99,
+   "media": 37.99,
+   "muestras": 1,
+   "historial": [
+    37.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 00:17:02",
+   "slug": "webcam-angetube-4k-con-enfoque-automatico-pdaf-y-full-hd-a-60-fps-para-pc-y-stre"
+  },
   {
    "producto": "Corsair SF850 80 PLUS PLATINUM",
    "tienda": "PCBox",
