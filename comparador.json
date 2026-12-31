@@ -1,6 +1,101 @@
 {
- "generado": "2026-12-31T10:17:02.238951+00:00",
+ "generado": "2026-12-31T11:17:02.658612+00:00",
  "productos": [
+  {
+   "producto": "ASUS PRIME B760M-K",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/asus-prime-b760m-k-2137718",
+   "precio_actual": 67.36,
+   "minimo": 67.36,
+   "maximo": 67.36,
+   "media": 67.36,
+   "muestras": 1,
+   "historial": [
+    67.36
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 11:17:02",
+   "slug": "asus-prime-b760m-k"
+  },
+  {
+   "producto": "Auriculares Motorola Moto Buds Bass TWS Bluetooth 5.3, cancelación de ruido, 43 h de autonomía e IPX5",
+   "tienda": "Euronics",
+   "url": "https://www.chollometro.com/ofertas/auriculares-motorola-moto-buds-bass-tws-bluetooth-53-cancelacion-de-ruido-43-h-de-autonomia-e-ipx5-2137742",
+   "precio_actual": 24.9,
+   "minimo": 24.9,
+   "maximo": 24.9,
+   "media": 24.9,
+   "muestras": 1,
+   "historial": [
+    24.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 11:17:02",
+   "slug": "auriculares-motorola-moto-buds-bass-tws-bluetooth-5-3-cancelacion-de-ruido-43-h"
+  },
+  {
+   "producto": "Eufy Security SmartTrack Card no Compatible con Android Funciona con Buscar de Apple Solo iOS",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/eufy-security-smarttrack-card-no-compatible-con-android-funciona-con-buscar-de-apple-solo-ios-2137710",
+   "precio_actual": 9.09,
+   "minimo": 9.09,
+   "maximo": 9.09,
+   "media": 9.09,
+   "muestras": 1,
+   "historial": [
+    9.09
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 11:17:02",
+   "slug": "eufy-security-smarttrack-card-no-compatible-con-android-funciona-con-buscar-de-a"
+  },
+  {
+   "producto": "Micrófono SteelSeries Alias Pro USB condensador cardioide 24 bits/48 kHz, monitorización sin latencia y",
+   "tienda": "Appinformatica",
+   "url": "https://www.chollometro.com/ofertas/microfono-steelseries-alias-pro-usb-condensador-cardioide-24-bits48-khz-monitorizacion-sin-latencia-y-soporte-2137751",
+   "precio_actual": 151.88,
+   "minimo": 151.88,
+   "maximo": 151.88,
+   "media": 151.88,
+   "muestras": 1,
+   "historial": [
+    151.88
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 11:17:02",
+   "slug": "microfono-steelseries-alias-pro-usb-condensador-cardioide-24-bits-48-khz-monitor"
+  },
+  {
+   "producto": "Portátil MSI Prestige 13 AI+ Evo A2VMG-030ES U7-256V 16GB 512GB 13.3 OLED 3K W11H",
+   "tienda": "Coolmod",
+   "url": "https://www.chollometro.com/ofertas/portatil-msi-prestige-13-ai-evo-a2vmg-030es-u7-256v-16gb-512gb-133-oled-3k-w11h-2137731",
+   "precio_actual": 999.96,
+   "minimo": 999.96,
+   "maximo": 999.96,
+   "media": 999.96,
+   "muestras": 1,
+   "historial": [
+    999.96
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 11:17:02",
+   "slug": "portatil-msi-prestige-13-ai-evo-a2vmg-030es-u7-256v-16gb-512gb-13-3-oled-3k-w11h"
+  },
   {
    "producto": "Cecotec Bascula de Cocina 10kg Acero Inoxidable Cook Control 20000",
    "tienda": "Amazon",
