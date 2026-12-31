@@ -1,6 +1,235 @@
 {
- "generado": "2026-12-31T14:17:02.901456+00:00",
+ "generado": "2026-12-31T15:17:02.546305+00:00",
  "productos": [
+  {
+   "producto": "Dying light 2",
+   "tienda": "PlayStation Store",
+   "url": "https://www.chollometro.com/ofertas/dying-light-2-2137945",
+   "precio_actual": 6.99,
+   "minimo": 6.99,
+   "maximo": 6.99,
+   "media": 6.99,
+   "muestras": 1,
+   "historial": [
+    6.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 15:17:02",
+   "slug": "dying-light-2"
+  },
+  {
+   "producto": "eFootball KickOff! Nintendo Switch 2",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/efootball-kickoff-nintendo-switch-2-2137975",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 15:17:02",
+   "slug": "efootball-kickoff-nintendo-switch-2"
+  },
+  {
+   "producto": "Energy Sistem Pineapple MAX en varios colores",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/energy-sistem-pineapple-max-en-varios-colores-2137960",
+   "precio_actual": 39.9,
+   "minimo": 39.9,
+   "maximo": 39.9,
+   "media": 39.9,
+   "muestras": 1,
+   "historial": [
+    39.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 15:17:02",
+   "slug": "energy-sistem-pineapple-max-en-varios-colores"
+  },
+  {
+   "producto": "GIGABYTE B850M DS3H Placa Base - Procesadores AMD Ryzen Serie 9000, 16+2+2 Fases VRM Digitales, hasta 8200MHz",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/gigabyte-b850m-ds3h-placa-base-procesadores-amd-ryzen-serie-9000-1622-fases-vrm-digitales-hasta-8200mhz-ddr5-oc-2137950",
+   "precio_actual": 110.24,
+   "minimo": 110.24,
+   "maximo": 110.24,
+   "media": 110.24,
+   "muestras": 1,
+   "historial": [
+    110.24
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 15:17:02",
+   "slug": "gigabyte-b850m-ds3h-placa-base-procesadores-amd-ryzen-serie-9000-16-2-2-fases-vr"
+  },
+  {
+   "producto": "GIGABYTE H610M H V2 Placa Base - Compatible con procesadores Intel Core 14th CPUs, 4+1+1 Hybrid Digital VRM",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/gigabyte-h610m-h-v2-placa-base-compatible-con-procesadores-intel-core-14th-cpus-411-hybrid-digital-vrm-up-to-5600mhz-ddr5-2137953",
+   "precio_actual": 40.61,
+   "minimo": 40.61,
+   "maximo": 40.61,
+   "media": 40.61,
+   "muestras": 1,
+   "historial": [
+    40.61
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 15:17:02",
+   "slug": "gigabyte-h610m-h-v2-placa-base-compatible-con-procesadores-intel-core-14th-cpus"
+  },
+  {
+   "producto": "HUAWEI FreeBuds Neo Auriculares Inalámbricos",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/huawei-freebuds-neo-auriculares-inalambricos-2137962",
+   "precio_actual": 69.96,
+   "minimo": 69.96,
+   "maximo": 69.96,
+   "media": 69.96,
+   "muestras": 1,
+   "historial": [
+    69.96
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 15:17:02",
+   "slug": "huawei-freebuds-neo-auriculares-inalambricos"
+  },
+  {
+   "producto": "Lexar NS100 SSD Interno 2,5\" SATA III 256GB",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/lexar-ns100-ssd-interno-25-sata-iii-256gb-2137971",
+   "precio_actual": 28.65,
+   "minimo": 28.65,
+   "maximo": 28.65,
+   "media": 28.65,
+   "muestras": 1,
+   "historial": [
+    28.65
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 15:17:02",
+   "slug": "lexar-ns100-ssd-interno-2-5-sata-iii-256gb"
+  },
+  {
+   "producto": "MSI MPG Velox 100P Airflow Caja PC Mid-Tower - Capacidad para Placa Base, Puerta de Vidrio Templado",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/msi-mpg-velox-100p-airflow-caja-pc-mid-tower-capacidad-para-placa-base-puerta-de-vidrio-templado-optimizado-para-flujo-de-aire-2137947",
+   "precio_actual": 70.04,
+   "minimo": 70.04,
+   "maximo": 75.74,
+   "media": 72.89,
+   "muestras": 2,
+   "historial": [
+    75.74,
+    70.04
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 3.9,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 15:17:02",
+   "slug": "msi-mpg-velox-100p-airflow-caja-pc-mid-tower-capacidad-para-placa-base-puerta-de"
+  },
+  {
+   "producto": "ŌKAMI HD",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/okami-hd-2137968",
+   "precio_actual": 9.99,
+   "minimo": 9.99,
+   "maximo": 9.99,
+   "media": 9.99,
+   "muestras": 1,
+   "historial": [
+    9.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 15:17:02",
+   "slug": "okami-hd"
+  },
+  {
+   "producto": "Remnant II steam",
+   "tienda": "DIFMARK",
+   "url": "https://www.chollometro.com/ofertas/remnant-ii-steam-2137972",
+   "precio_actual": 2.56,
+   "minimo": 2.56,
+   "maximo": 2.56,
+   "media": 2.56,
+   "muestras": 1,
+   "historial": [
+    2.56
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 15:17:02",
+   "slug": "remnant-ii-steam"
+  },
+  {
+   "producto": "Sony WF-C510 Truly Wireless Earbuds",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/sony-wf-c510-truly-wireless-earbuds-2137954",
+   "precio_actual": 31.9,
+   "minimo": 31.9,
+   "maximo": 31.9,
+   "media": 31.9,
+   "muestras": 1,
+   "historial": [
+    31.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 15:17:02",
+   "slug": "sony-wf-c510-truly-wireless-earbuds"
+  },
+  {
+   "producto": "Unicorn Overlord",
+   "tienda": "Nintendo eShop",
+   "url": "https://www.chollometro.com/ofertas/unicorn-overlord-2137969",
+   "precio_actual": 14.99,
+   "minimo": 14.99,
+   "maximo": 14.99,
+   "media": 14.99,
+   "muestras": 1,
+   "historial": [
+    14.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 15:17:02",
+   "slug": "unicorn-overlord"
+  },
   {
    "producto": "Monitor HP INC. MNTR HP P34HC G4 WQHD USB-C LFD",
    "tienda": "Amazon",
@@ -4489,25 +4718,6 @@
    "veredicto": "pocos datos todavia",
    "actualizado": "2026-12-29 14:17:02",
    "slug": "monitor-asrock-pgo27qfv-27-qhd-2560x1440-360hz-1500-1-0-03ms-2hdmi-dp-wifi"
-  },
-  {
-   "producto": "MSI MPG Velox 100P Airflow Caja PC Mid-Tower - Capacidad para Placa Base, Puerta de Vidrio Templado",
-   "tienda": "Amazon",
-   "url": "https://www.chollometro.com/ofertas/msi-mpg-velox-100p-airflow-caja-pc-mid-tower-capacidad-para-placa-base-puerta-de-vidrio-templado-2135275",
-   "precio_actual": 75.74,
-   "minimo": 75.74,
-   "maximo": 75.74,
-   "media": 75.74,
-   "muestras": 1,
-   "historial": [
-    75.74
-   ],
-   "puntuacion": null,
-   "es_minimo_historico": false,
-   "ahorro_vs_media_pct": 0.0,
-   "veredicto": "pocos datos todavia",
-   "actualizado": "2026-12-29 14:17:02",
-   "slug": "msi-mpg-velox-100p-airflow-caja-pc-mid-tower-capacidad-para-placa-base-puerta-de"
   },
   {
    "producto": "Nintendo Switch Blueys Happy Snaps Edicion Deluxe",
