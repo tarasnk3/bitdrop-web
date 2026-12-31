@@ -1,6 +1,102 @@
 {
- "generado": "2026-12-31T18:17:02.182677+00:00",
+ "generado": "2026-12-31T19:17:02.845747+00:00",
  "productos": [
+  {
+   "producto": "Apple Watch Series 11 (42 mm, GPS + Cellular, titanio pizarra)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/apple-watch-series-11-gpscellular-2138221",
+   "precio_actual": 485.01,
+   "minimo": 485.01,
+   "maximo": 485.01,
+   "media": 485.01,
+   "muestras": 1,
+   "historial": [
+    485.01
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 19:17:02",
+   "slug": "apple-watch-series-11-42-mm-gps-cellular-titanio-pizarra"
+  },
+  {
+   "producto": "Auriculares Bluetooth Minions Lazerbuilt",
+   "tienda": "Amazon",
+   "url": "https://www.amazon.es/dp/B0H94C5P2D?tag=bitdrop-21",
+   "precio_actual": 19.49,
+   "minimo": 19.49,
+   "maximo": 32.64,
+   "media": 26.06,
+   "muestras": 2,
+   "historial": [
+    32.64,
+    19.49
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 25.2,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 19:17:02",
+   "slug": "auriculares-bluetooth-minions-lazerbuilt"
+  },
+  {
+   "producto": "FRTEC - Grips Tanooki Compatible con Mando PlayStation 5 y PlayStation 4",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/frtec-grips-tanooki-compatible-con-mando-playstation-5-y-playstation-4-2138210",
+   "precio_actual": 0.95,
+   "minimo": 0.95,
+   "maximo": 0.95,
+   "media": 0.95,
+   "muestras": 1,
+   "historial": [
+    0.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 19:17:02",
+   "slug": "frtec-grips-tanooki-compatible-con-mando-playstation-5-y-playstation-4"
+  },
+  {
+   "producto": "Legami MMAC0001 Mini Videojuego Arcade",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/legami-mmac0001-mini-videojuego-arcade-2138232",
+   "precio_actual": 13.56,
+   "minimo": 13.56,
+   "maximo": 13.56,
+   "media": 13.56,
+   "muestras": 1,
+   "historial": [
+    13.56
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 19:17:02",
+   "slug": "legami-mmac0001-mini-videojuego-arcade"
+  },
+  {
+   "producto": "Solarpunk - PS5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/solarpunk-ps5-2138220",
+   "precio_actual": 23.88,
+   "minimo": 23.88,
+   "maximo": 23.88,
+   "media": 23.88,
+   "muestras": 1,
+   "historial": [
+    23.88
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 19:17:02",
+   "slug": "solarpunk-ps5"
+  },
   {
    "producto": "Born of Bread Playstation 5",
    "tienda": "Amazon",
