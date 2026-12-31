@@ -1,6 +1,121 @@
 {
- "generado": "2026-12-31T19:17:02.845747+00:00",
+ "generado": "2026-12-31T20:17:02.959954+00:00",
  "productos": [
+  {
+   "producto": "CHERRY KW 7100 MINI BT, Teclado Compacto Multidispositivo con 3 Canales Bluetooth",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/cherry-kw-7100-mini-bt-teclado-compacto-multidispositivo-con-3-canales-bluetooth-2138249",
+   "precio_actual": 40.09,
+   "minimo": 40.09,
+   "maximo": 40.09,
+   "media": 40.09,
+   "muestras": 1,
+   "historial": [
+    40.09
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 20:17:02",
+   "slug": "cherry-kw-7100-mini-bt-teclado-compacto-multidispositivo-con-3-canales-bluetooth"
+  },
+  {
+   "producto": "Filtro de difusión PolarPro QuartzLine FX Mist 1/4 de 77 mm, cristal de cuarzo y montura de latón",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/filtro-de-difusion-polarpro-quartzline-fx-mist-14-de-77-mm-cristal-de-cuarzo-y-montura-de-laton-2138239",
+   "precio_actual": 40.43,
+   "minimo": 40.43,
+   "maximo": 40.43,
+   "media": 40.43,
+   "muestras": 1,
+   "historial": [
+    40.43
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 20:17:02",
+   "slug": "filtro-de-difusion-polarpro-quartzline-fx-mist-1-4-de-77-mm-cristal-de-cuarzo-y"
+  },
+  {
+   "producto": "Logitech Combo Touch iPad Pro 13\" (M4) Teclado Español",
+   "tienda": "PcComponentes",
+   "url": "https://www.awin1.com/cread.php?awinmid=20982&awinaffid=3168259&ued=https%3A%2F%2Fwww.pccomponentes.com%2Flogitech-combo-touch-funda-con-teclado-espanol-qwerty-grafito-para-ipad-pro-13-m4",
+   "precio_actual": 149.09,
+   "minimo": 149.09,
+   "maximo": 299.0,
+   "media": 224.05,
+   "muestras": 2,
+   "historial": [
+    299.0,
+    149.09
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 33.5,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 20:17:02",
+   "slug": "logitech-combo-touch-ipad-pro-13-m4-teclado-espanol"
+  },
+  {
+   "producto": "Maclean Soporte para Tableta, Bloqueo (Negro, 12,4\"-13\")",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/maclean-soporte-para-tableta-bloqueo-negro-124-13-2138248",
+   "precio_actual": 36.77,
+   "minimo": 36.77,
+   "maximo": 36.77,
+   "media": 36.77,
+   "muestras": 1,
+   "historial": [
+    36.77
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 20:17:02",
+   "slug": "maclean-soporte-para-tableta-bloqueo-negro-12-4-13"
+  },
+  {
+   "producto": "Motorola Moto G77 Negro 512 GB ( -10% usando la app)",
+   "tienda": "El Corte Inglés",
+   "url": "https://www.chollometro.com/ofertas/motorola-moto-g77-negro-512-gb-10-usando-la-app-2138254",
+   "precio_actual": 242.91,
+   "minimo": 242.91,
+   "maximo": 242.91,
+   "media": 242.91,
+   "muestras": 1,
+   "historial": [
+    242.91
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 20:17:02",
+   "slug": "motorola-moto-g77-negro-512-gb-10-usando-la-app"
+  },
+  {
+   "producto": "Samsung T9 Tarjeta microSD, 512 GB, Con Adaptador SD, UHS-I U3, FullHD, 4K UHD, Lectura 200MB/s, Escritura",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/samsung-t9-tarjeta-microsd-512-gb-con-adaptador-sd-uhs-i-u3-fullhd-4k-uhd-lectura-200mbs-escritura-130mbs-2138261",
+   "precio_actual": 102.71,
+   "minimo": 102.71,
+   "maximo": 102.71,
+   "media": 102.71,
+   "muestras": 1,
+   "historial": [
+    102.71
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 20:17:02",
+   "slug": "samsung-t9-tarjeta-microsd-512-gb-con-adaptador-sd-uhs-i-u3-fullhd-4k-uhd-lectur"
+  },
   {
    "producto": "Apple Watch Series 11 (42 mm, GPS + Cellular, titanio pizarra)",
    "tienda": "Amazon",
