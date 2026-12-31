@@ -1,6 +1,215 @@
 {
- "generado": "2026-12-31T00:17:02.305806+00:00",
+ "generado": "2026-12-31T01:17:02.837655+00:00",
  "productos": [
+  {
+   "producto": "Apple iPhone Air de 256 GB - Azul Cielo Pantalla de 6,5 Pulgadas con Promotion hasta 120 Hz",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/apple-iphone-air-de-256-gb-azul-cielo-pantalla-de-65-pulgadas-con-promotion-hasta-120-hz-2137348",
+   "precio_actual": 899.0,
+   "minimo": 899.0,
+   "maximo": 899.0,
+   "media": 899.0,
+   "muestras": 1,
+   "historial": [
+    899.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 01:17:02",
+   "slug": "apple-iphone-air-de-256-gb-azul-cielo-pantalla-de-6-5-pulgadas-con-promotion-has"
+  },
+  {
+   "producto": "Assassin's Creed Mirage para PS5",
+   "tienda": "Miravia",
+   "url": "https://www.chollometro.com/ofertas/assassins-creed-mirage-para-ps5-2137335",
+   "precio_actual": 24.9,
+   "minimo": 24.9,
+   "maximo": 24.9,
+   "media": 24.9,
+   "muestras": 1,
+   "historial": [
+    24.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 01:17:02",
+   "slug": "assassin-s-creed-mirage-para-ps5"
+  },
+  {
+   "producto": "Auriculares Logitech H151 con micrófono giratorio de 180°, sonido estéreo y control de volumen",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/auriculares-logitech-h151-con-microfono-giratorio-de-180-sonido-estereo-y-control-de-volumen-2137329",
+   "precio_actual": 14.16,
+   "minimo": 14.16,
+   "maximo": 14.16,
+   "media": 14.16,
+   "muestras": 1,
+   "historial": [
+    14.16
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 01:17:02",
+   "slug": "auriculares-logitech-h151-con-microfono-giratorio-de-180-sonido-estereo-y-contro"
+  },
+  {
+   "producto": "Dragon Ball Xenoverse 2 para PS5 (Edición española)",
+   "tienda": "Miravia",
+   "url": "https://www.chollometro.com/ofertas/dragon-ball-xenoverse-2-para-ps5-edicion-espanola-2137332",
+   "precio_actual": 23.95,
+   "minimo": 23.95,
+   "maximo": 23.95,
+   "media": 23.95,
+   "muestras": 1,
+   "historial": [
+    23.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 01:17:02",
+   "slug": "dragon-ball-xenoverse-2-para-ps5-edicion-espanola"
+  },
+  {
+   "producto": "Final Fantasy VII Rebirth Switch 2 PAL España (GAME-KEY CARD) - Juego nuevo, original precintado para",
+   "tienda": "Miravia",
+   "url": "https://www.chollometro.com/ofertas/final-fantasy-vii-rebirth-switch-2-pal-espana-game-key-card-juego-nuevo-original-precintado-para-nintendo-switch-2-2137337",
+   "precio_actual": 34.9,
+   "minimo": 34.9,
+   "maximo": 34.9,
+   "media": 34.9,
+   "muestras": 1,
+   "historial": [
+    34.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 01:17:02",
+   "slug": "final-fantasy-vii-rebirth-switch-2-pal-espana-game-key-card-juego-nuevo-original"
+  },
+  {
+   "producto": "Honor MAGIC 7 Pro (reaco)",
+   "tienda": "HONOR",
+   "url": "https://www.chollometro.com/ofertas/honor-magic-7-pro-reaco-2137340",
+   "precio_actual": 540.0,
+   "minimo": 540.0,
+   "maximo": 540.0,
+   "media": 540.0,
+   "muestras": 1,
+   "historial": [
+    540.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 01:17:02",
+   "slug": "honor-magic-7-pro-reaco"
+  },
+  {
+   "producto": "Mafia The Old Country PS5",
+   "tienda": "Miravia",
+   "url": "https://www.chollometro.com/ofertas/mafia-the-old-country-ps5-2137330",
+   "precio_actual": 24.99,
+   "minimo": 24.99,
+   "maximo": 24.99,
+   "media": 24.99,
+   "muestras": 1,
+   "historial": [
+    24.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 01:17:02",
+   "slug": "mafia-the-old-country-ps5"
+  },
+  {
+   "producto": "Mando gaming magnético Bluetooth para iPhone y Android con autonomía de hasta 12 horas",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/mando-gaming-magnetico-bluetooth-para-iphone-y-android-con-autonomia-de-hasta-12-horas-2137326",
+   "precio_actual": 34.67,
+   "minimo": 34.67,
+   "maximo": 34.67,
+   "media": 34.67,
+   "muestras": 1,
+   "historial": [
+    34.67
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 01:17:02",
+   "slug": "mando-gaming-magnetico-bluetooth-para-iphone-y-android-con-autonomia-de-hasta-12"
+  },
+  {
+   "producto": "Pack Teclado y Ratón Inalámbrico NGS Euphoria Kit",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/pack-teclado-y-raton-inalambrico-ngs-euphoria-kit-24-ghz-qwerty-espanol-compatible-con-pc-mac-y-portatil-plug-play-pilas-incluidas-2137343",
+   "precio_actual": 10.96,
+   "minimo": 10.96,
+   "maximo": 10.96,
+   "media": 10.96,
+   "muestras": 1,
+   "historial": [
+    10.96
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 01:17:02",
+   "slug": "pack-teclado-y-raton-inalambrico-ngs-euphoria-kit"
+  },
+  {
+   "producto": "PS5 Ratchet & Clank: Una Dimensión Aparte",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/ps5-ratchet-clank-una-dimension-aparte-2137327",
+   "precio_actual": 34.9,
+   "minimo": 34.9,
+   "maximo": 34.9,
+   "media": 34.9,
+   "muestras": 1,
+   "historial": [
+    34.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 01:17:02",
+   "slug": "ps5-ratchet-clank-una-dimension-aparte"
+  },
+  {
+   "producto": "Soporte Gaming para Cascos – Retroiluminación",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/soporte-gaming-para-cascos-retroiluminacion-2137334",
+   "precio_actual": 18.6,
+   "minimo": 18.6,
+   "maximo": 18.6,
+   "media": 18.6,
+   "muestras": 1,
+   "historial": [
+    18.6
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 01:17:02",
+   "slug": "soporte-gaming-para-cascos-retroiluminacion"
+  },
   {
    "producto": "Jurassic World Evolution: Complete Edition",
    "tienda": "Nintendo eShop",
