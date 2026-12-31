@@ -1,6 +1,63 @@
 {
- "generado": "2026-12-31T04:17:02.402284+00:00",
+ "generado": "2026-12-31T06:17:03.032203+00:00",
  "productos": [
+  {
+   "producto": "Atomfall para PS5 (físico)",
+   "tienda": "Carrefour",
+   "url": "https://www.chollometro.com/ofertas/atomfall-para-ps5-fisico-2137368",
+   "precio_actual": 26.99,
+   "minimo": 26.99,
+   "maximo": 26.99,
+   "media": 26.99,
+   "muestras": 1,
+   "historial": [
+    26.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 06:17:02",
+   "slug": "atomfall-para-ps5-fisico"
+  },
+  {
+   "producto": "FR-TEC Advanced Pro Gaming Controller Mando Compatible para Nintendo Switch/OLED",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/fr-tec-advanced-pro-gaming-controller-mando-compatible-para-nintendo-switcholed-2137382",
+   "precio_actual": 11.99,
+   "minimo": 11.99,
+   "maximo": 11.99,
+   "media": 11.99,
+   "muestras": 1,
+   "historial": [
+    11.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 06:17:02",
+   "slug": "fr-tec-advanced-pro-gaming-controller-mando-compatible-para-nintendo-switch-oled"
+  },
+  {
+   "producto": "Sniper Elite Resistance para PS5 (físico)",
+   "tienda": "Carrefour",
+   "url": "https://www.chollometro.com/ofertas/sniper-elite-resistance-para-ps5-2137367",
+   "precio_actual": 26.99,
+   "minimo": 26.99,
+   "maximo": 26.99,
+   "media": 26.99,
+   "muestras": 1,
+   "historial": [
+    26.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 06:17:02",
+   "slug": "sniper-elite-resistance-para-ps5-fisico"
+  },
   {
    "producto": "The Witcher 3: Wild Hunt, Thronebreaker, Split Fiction, Unravel Two, Burnout, Need for Speed, Brotato",
    "tienda": "Nintendo eShop",
