@@ -1,6 +1,25 @@
 {
- "generado": "2026-12-31T22:17:02.929731+00:00",
+ "generado": "2026-12-31T23:17:02.767675+00:00",
  "productos": [
+  {
+   "producto": "Grand Theft Auto VI Edición Estándar PS5 CIAB",
+   "tienda": "AliExpress",
+   "url": "https://www.chollometro.com/ofertas/grand-theft-auto-vi-edicion-estandar-ps5-ciab-2138342",
+   "precio_actual": 61.87,
+   "minimo": 61.87,
+   "maximo": 61.87,
+   "media": 61.87,
+   "muestras": 1,
+   "historial": [
+    61.87
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 23:17:02",
+   "slug": "grand-theft-auto-vi-edicion-estandar-ps5-ciab"
+  },
   {
    "producto": "007 First Light Legacy Edition para PC (juego base y DLC Edición Deluxe)",
    "tienda": "Amazon",
