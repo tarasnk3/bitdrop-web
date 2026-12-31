@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Logitech Combo Touch iPad Pro 13\" (M4) Teclado Español",
+    "precio": 149.09,
+    "precio_anterior": 299.0,
+    "descuento": 50.1,
+    "tienda": "PcComponentes",
+    "fecha": "31/12/2026",
+    "imagen": "https://static.chollometro.com/threads/raw/2Se7f/2138268_1/re/768x768/qt/60/2138268_1.jpg",
+    "enlace": "https://www.awin1.com/cread.php?awinmid=20982&awinaffid=3168259&ued=https%3A%2F%2Fwww.pccomponentes.com%2Flogitech-combo-touch-funda-con-teclado-espanol-qwerty-grafito-para-ipad-pro-13-m4"
+  },
+  {
     "titulo": "Auriculares Bluetooth Minions Lazerbuilt",
     "precio": 19.49,
     "precio_anterior": 32.64,
@@ -108,15 +118,5 @@
     "fecha": "19/12/2026",
     "imagen": "https://images-na.ssl-images-amazon.com/images/P/B0FT3KTYBW.01._SCLZZZZZZZ_.jpg",
     "enlace": "https://www.amazon.es/dp/B0FT3KTYBW?tag=bitdrop-21"
-  },
-  {
-    "titulo": "Anima Gate of Memories I&II Remaster PS5",
-    "precio": 19.99,
-    "precio_anterior": 34.99,
-    "descuento": 42.9,
-    "tienda": "Amazon",
-    "fecha": "17/12/2026",
-    "imagen": "https://images-na.ssl-images-amazon.com/images/P/B0FF9WL9TF.01._SCLZZZZZZZ_.jpg",
-    "enlace": "https://www.amazon.es/dp/B0FF9WL9TF?tag=bitdrop-21"
   }
 ]
