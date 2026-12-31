@@ -1,6 +1,139 @@
 {
- "generado": "2026-12-31T20:17:02.959954+00:00",
+ "generado": "2026-12-31T21:17:02.932522+00:00",
  "productos": [
+  {
+   "producto": "Dragon Quest VII Reimagined - Nintendo Switch",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/dragon-quest-vii-reimagined-nintendo-switch-2138304",
+   "precio_actual": 32.99,
+   "minimo": 32.99,
+   "maximo": 32.99,
+   "media": 32.99,
+   "muestras": 1,
+   "historial": [
+    32.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 21:17:02",
+   "slug": "dragon-quest-vii-reimagined-nintendo-switch"
+  },
+  {
+   "producto": "HUAWEI Watch GT 7 46mm",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/huawei-watch-gt-7-46mm-2138281",
+   "precio_actual": 239.0,
+   "minimo": 239.0,
+   "maximo": 239.0,
+   "media": 239.0,
+   "muestras": 1,
+   "historial": [
+    239.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 21:17:02",
+   "slug": "huawei-watch-gt-7-46mm"
+  },
+  {
+   "producto": "INIU Power Bank, Pequeño 20000mAh 45W Carga Rapida Travel Batería Externa",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/iniu-power-bank-pequeno-20000mah-45w-carga-rapida-travel-bateria-externa-2138298",
+   "precio_actual": 15.29,
+   "minimo": 15.29,
+   "maximo": 15.29,
+   "media": 15.29,
+   "muestras": 1,
+   "historial": [
+    15.29
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 21:17:02",
+   "slug": "iniu-power-bank-pequeno-20000mah-45w-carga-rapida-travel-bateria-externa"
+  },
+  {
+   "producto": "Joe and Mac Caveman Ninja T-Rex Edition limitada, Playstation 5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/joe-and-mac-caveman-ninja-t-rex-edition-limitada-playstation-5-2138290",
+   "precio_actual": 15.09,
+   "minimo": 15.09,
+   "maximo": 15.09,
+   "media": 15.09,
+   "muestras": 1,
+   "historial": [
+    15.09
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 21:17:02",
+   "slug": "joe-and-mac-caveman-ninja-t-rex-edition-limitada-playstation-5"
+  },
+  {
+   "producto": "Kensington Adaptador de USB-C a Ethernet, Thunderbolt 3, Gigabit 10/100/1000, Compatible con Windows",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/kensington-adaptador-de-usb-c-a-ethernet-thunderbolt-3-gigabit-101001000-compatible-con-windows-2138302",
+   "precio_actual": 27.15,
+   "minimo": 27.15,
+   "maximo": 27.15,
+   "media": 27.15,
+   "muestras": 1,
+   "historial": [
+    27.15
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 21:17:02",
+   "slug": "kensington-adaptador-de-usb-c-a-ethernet-thunderbolt-3-gigabit-10-100-1000-compa"
+  },
+  {
+   "producto": "Memoria USB-C Samsung 128 GB (MUF-128DA/APC, 400 MB/s lectura, azul)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/memoria-usb-c-samsung-128-gb-muf-128daapc-400-mbs-lectura-azul-2138282",
+   "precio_actual": 22.99,
+   "minimo": 22.99,
+   "maximo": 22.99,
+   "media": 22.99,
+   "muestras": 1,
+   "historial": [
+    22.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 21:17:02",
+   "slug": "memoria-usb-c-samsung-128-gb-muf-128da-apc-400-mb-s-lectura-azul"
+  },
+  {
+   "producto": "PHILIPS The Roller TAMS60Y Altavoz inalámbrico 120W",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/philips-the-roller-tams60y-altavoz-inalambrico-120w-2138306",
+   "precio_actual": 159.21,
+   "minimo": 159.21,
+   "maximo": 159.21,
+   "media": 159.21,
+   "muestras": 1,
+   "historial": [
+    159.21
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 21:17:02",
+   "slug": "philips-the-roller-tams60y-altavoz-inalambrico-120w"
+  },
   {
    "producto": "CHERRY KW 7100 MINI BT, Teclado Compacto Multidispositivo con 3 Canales Bluetooth",
    "tienda": "Amazon",
