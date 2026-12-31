@@ -1,6 +1,82 @@
 {
- "generado": "2026-12-31T12:17:02.406245+00:00",
+ "generado": "2026-12-31T13:17:02.765813+00:00",
  "productos": [
+  {
+   "producto": "CORSAIR Frame 5000D RS Caja Modular Mid-Tower para PC",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/corsair-frame-5000d-rs-caja-modular-mid-tower-para-pc-2137880",
+   "precio_actual": 77.97,
+   "minimo": 77.97,
+   "maximo": 77.97,
+   "media": 77.97,
+   "muestras": 1,
+   "historial": [
+    77.97
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 13:17:02",
+   "slug": "corsair-frame-5000d-rs-caja-modular-mid-tower-para-pc"
+  },
+  {
+   "producto": "Monitor MSI MAG 346CQDF E20 34\" UltraWide QHD 200Hz Rapid VA Curvo HDR Ready",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/monitor-msi-mag-346cqdf-e20-34-ultrawide-qhd-200hz-rapid-va-curvo-hdr-ready-2137872",
+   "precio_actual": 249.0,
+   "minimo": 249.0,
+   "maximo": 249.0,
+   "media": 249.0,
+   "muestras": 1,
+   "historial": [
+    249.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 13:17:02",
+   "slug": "monitor-msi-mag-346cqdf-e20-34-ultrawide-qhd-200hz-rapid-va-curvo-hdr-ready"
+  },
+  {
+   "producto": "Sony BRAVIA Theatre Bar 9 HT-A9000",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/sony-bravia-theatre-bar-9-ht-a9000-2137885",
+   "precio_actual": 719.0,
+   "minimo": 719.0,
+   "maximo": 719.0,
+   "media": 719.0,
+   "muestras": 1,
+   "historial": [
+    719.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 13:17:02",
+   "slug": "sony-bravia-theatre-bar-9-ht-a9000"
+  },
+  {
+   "producto": "Tales of Arise PS5",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/tales-of-arise-ps5-2137882",
+   "precio_actual": 10.99,
+   "minimo": 10.99,
+   "maximo": 10.99,
+   "media": 10.99,
+   "muestras": 1,
+   "historial": [
+    10.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 13:17:02",
+   "slug": "tales-of-arise-ps5"
+  },
   {
    "producto": "Placa base ASUS TUF Gaming B760M-PLUS II, LGA1700, DDR5 7800+ MT/s, PCIe 5.0, 3x M.2, LAN 2.5G",
    "tienda": "Amazon",
