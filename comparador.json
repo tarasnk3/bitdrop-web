@@ -1,6 +1,139 @@
 {
- "generado": "2026-12-31T09:17:02.424945+00:00",
+ "generado": "2026-12-31T10:17:02.238951+00:00",
  "productos": [
+  {
+   "producto": "Cecotec Bascula de Cocina 10kg Acero Inoxidable Cook Control 20000",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/cecotec-bascula-de-cocina-10kg-acero-inoxidable-cook-control-20000-2137674",
+   "precio_actual": 7.9,
+   "minimo": 7.9,
+   "maximo": 7.9,
+   "media": 7.9,
+   "muestras": 1,
+   "historial": [
+    7.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 10:17:02",
+   "slug": "cecotec-bascula-de-cocina-10kg-acero-inoxidable-cook-control-20000"
+  },
+  {
+   "producto": "Funda transporte FR-TEC Carry Bag Gris para Nintendo Switch / Switch Lite",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/funda-transporte-fr-tec-carry-bag-gris-para-nintendo-switch-switch-lite-2137657",
+   "precio_actual": 6.99,
+   "minimo": 6.99,
+   "maximo": 6.99,
+   "media": 6.99,
+   "muestras": 1,
+   "historial": [
+    6.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 10:17:02",
+   "slug": "funda-transporte-fr-tec-carry-bag-gris-para-nintendo-switch-switch-lite"
+  },
+  {
+   "producto": "Juego Bravely Default Flying Fairy HD Remaster Nintendo Switch 2",
+   "tienda": "Coolmod",
+   "url": "https://www.chollometro.com/ofertas/juego-bravely-default-flying-fairy-hd-remaster-nintendo-switch-2-2137660",
+   "precio_actual": 17.94,
+   "minimo": 17.94,
+   "maximo": 17.94,
+   "media": 17.94,
+   "muestras": 1,
+   "historial": [
+    17.94
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 10:17:02",
+   "slug": "juego-bravely-default-flying-fairy-hd-remaster-nintendo-switch-2"
+  },
+  {
+   "producto": "Mando FR-TEC Flash Silicona + Grips para Xbox Series",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/fr-tec-flash-silicona-grips-para-xbox-series-2137649",
+   "precio_actual": 6.59,
+   "minimo": 6.59,
+   "maximo": 6.59,
+   "media": 6.59,
+   "muestras": 1,
+   "historial": [
+    6.59
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 10:17:02",
+   "slug": "mando-fr-tec-flash-silicona-grips-para-xbox-series"
+  },
+  {
+   "producto": "Panel Táctil Logitech Tap Para MeetUp USB Grafito",
+   "tienda": "Coolmod",
+   "url": "https://www.chollometro.com/ofertas/panel-tactil-logitech-tap-para-meetup-usb-grafito-2137677",
+   "precio_actual": 599.95,
+   "minimo": 599.95,
+   "maximo": 599.95,
+   "media": 599.95,
+   "muestras": 1,
+   "historial": [
+    599.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 10:17:02",
+   "slug": "panel-tactil-logitech-tap-para-meetup-usb-grafito"
+  },
+  {
+   "producto": "Sistema Mesh Wi-Fi 7 Cudy M3600 (Pack de 2, BE3600, 3 Puertos Gigabit, 200 m²)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/sistema-mesh-wi-fi-7-cudy-m3600-pack-de-2-be3600-3-puertos-gigabit-200-m2-2137678",
+   "precio_actual": 96.92,
+   "minimo": 96.92,
+   "maximo": 96.92,
+   "media": 96.92,
+   "muestras": 1,
+   "historial": [
+    96.92
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 10:17:02",
+   "slug": "sistema-mesh-wi-fi-7-cudy-m3600-pack-de-2-be3600-3-puertos-gigabit-200-m"
+  },
+  {
+   "producto": "Wentronic AVK 195 - Adaptador euroconector (SCART, 3 x RCA), negro",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/wentronic-avk-195-adaptador-euroconector-scart-3-x-rca-negro-2137672",
+   "precio_actual": 3.33,
+   "minimo": 3.33,
+   "maximo": 3.33,
+   "media": 3.33,
+   "muestras": 1,
+   "historial": [
+    3.33
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2026-12-31 10:17:02",
+   "slug": "wentronic-avk-195-adaptador-euroconector-scart-3-x-rca-negro"
+  },
   {
    "producto": "Auriculares gaming Corsair HS55 Stereo (PC, PS5 y Xbox)",
    "tienda": "Carrefour",
