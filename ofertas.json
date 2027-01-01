@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Bissell CrossWave OmniFind 4006N Inalámbrica",
+    "precio": 139.28,
+    "precio_anterior": 215.0,
+    "descuento": 35.2,
+    "tienda": "Amazon",
+    "fecha": "01/01/2027",
+    "imagen": "https://static.chollometro.com/threads/raw/D4E8C/2139066_1/re/768x768/qt/60/2139066_1.jpg",
+    "enlace": "https://www.amazon.es/dp/B0D35MQ16X?tag=bitdrop-21"
+  },
+  {
     "titulo": "Silla gaming Forgeon Throne Spica V2",
     "precio": 229.99,
     "precio_anterior": 299.99,
@@ -108,15 +118,5 @@
     "fecha": "20/12/2026",
     "imagen": "https://images-na.ssl-images-amazon.com/images/P/B0FQFPM2JV.01._SCLZZZZZZZ_.jpg",
     "enlace": "https://www.amazon.es/dp/B0FQFPM2JV?tag=bitdrop-21"
-  },
-  {
-    "titulo": "HUAWEI FreeBuds SE (5 MAX) Auriculares ANC Azul",
-    "precio": 36.0,
-    "precio_anterior": 49.0,
-    "descuento": 26.5,
-    "tienda": "Amazon",
-    "fecha": "20/12/2026",
-    "imagen": "https://m.media-amazon.com/images/I/61ZnTWSix8L._AC_SY355_.jpg",
-    "enlace": "https://www.amazon.es/dp/B0HJWQ2627?tag=bitdrop-21"
   }
 ]
