@@ -1,6 +1,178 @@
 {
- "generado": "2027-01-01T10:17:02.042360+00:00",
+ "generado": "2027-01-01T11:17:02.145907+00:00",
  "productos": [
+  {
+   "producto": "Arctic P12 Pro LN (Pack 5 unidades) - Ventiladores PWM 120 mm, Negro",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/arctic-p12-pro-ln-pack-5-unidades-ventiladores-pwm-120-mm-negro-2138821",
+   "precio_actual": 20.99,
+   "minimo": 20.99,
+   "maximo": 20.99,
+   "media": 20.99,
+   "muestras": 1,
+   "historial": [
+    20.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 11:17:01",
+   "slug": "arctic-p12-pro-ln-pack-5-unidades-ventiladores-pwm-120-mm-negro"
+  },
+  {
+   "producto": "Auriculares Sennheiser ACCENTUM Open Wireless",
+   "tienda": "Amazon",
+   "url": "https://www.amazon.es/dp/B0F4F171C1?tag=bitdrop-21",
+   "precio_actual": 55.0,
+   "minimo": 55.0,
+   "maximo": 89.9,
+   "media": 72.45,
+   "muestras": 2,
+   "historial": [
+    89.9,
+    55.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 24.1,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 11:17:01",
+   "slug": "auriculares-sennheiser-accentum-open-wireless"
+  },
+  {
+   "producto": "Halo: Campaign Evolved – PS5",
+   "tienda": "PlayStation Store",
+   "url": "https://www.chollometro.com/ofertas/halo-campaign-evolved-ps5-2138812",
+   "precio_actual": 35.99,
+   "minimo": 35.99,
+   "maximo": 35.99,
+   "media": 35.99,
+   "muestras": 1,
+   "historial": [
+    35.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 11:17:01",
+   "slug": "halo-campaign-evolved-ps5"
+  },
+  {
+   "producto": "Hollow Knight: Silksong – PS5",
+   "tienda": "PlayStation Store",
+   "url": "https://www.chollometro.com/ofertas/hollow-knight-silksong-ps5-2138810",
+   "precio_actual": 14.99,
+   "minimo": 14.99,
+   "maximo": 14.99,
+   "media": 14.99,
+   "muestras": 1,
+   "historial": [
+    14.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 11:17:01",
+   "slug": "hollow-knight-silksong-ps5"
+  },
+  {
+   "producto": "Honor Magic 8 Pro 5G 12GB + 512GB 7100 mah carga rápida 100W Versión Global",
+   "tienda": "AliExpress",
+   "url": "https://www.chollometro.com/ofertas/honor-magic-8-pro-5g-12gb-512gb-7100-mah-carga-rapida-100w-version-global-2138830",
+   "precio_actual": 692.0,
+   "minimo": 692.0,
+   "maximo": 692.0,
+   "media": 692.0,
+   "muestras": 1,
+   "historial": [
+    692.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 11:17:01",
+   "slug": "honor-magic-8-pro-5g-12gb-512gb-7100-mah-carga-rapida-100w-version-global"
+  },
+  {
+   "producto": "Kena: Bridge Of Spirits - Deluxe Pack - PS4 & PS5",
+   "tienda": "Instant Gaming",
+   "url": "https://www.chollometro.com/ofertas/kena-bridge-of-spirits-deluxe-pack-ps4-ps5-2138815",
+   "precio_actual": 3.99,
+   "minimo": 3.99,
+   "maximo": 3.99,
+   "media": 3.99,
+   "muestras": 1,
+   "historial": [
+    3.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 11:17:01",
+   "slug": "kena-bridge-of-spirits-deluxe-pack-ps4-ps5"
+  },
+  {
+   "producto": "Ninkear N16 Pro AI Portátil 16 Pulgadas Pantalla 2.5K 120Hz Intel Core Ultra 5 115U 16GB RAM",
+   "tienda": "AliExpress",
+   "url": "https://www.chollometro.com/ofertas/ninkear-n16-pro-ai-portatil-16-pulgadas-pantalla-25k-120hz-intel-core-ultra-5-115u-16gb-ram-2138819",
+   "precio_actual": 466.0,
+   "minimo": 466.0,
+   "maximo": 466.0,
+   "media": 466.0,
+   "muestras": 1,
+   "historial": [
+    466.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 11:17:01",
+   "slug": "ninkear-n16-pro-ai-portatil-16-pulgadas-pantalla-2-5k-120hz-intel-core-ultra-5-1"
+  },
+  {
+   "producto": "Sigma 18-50mm F2.8 DC DN Contemporary para Sony E",
+   "tienda": "Photospecialist",
+   "url": "https://www.chollometro.com/ofertas/sigma-18-50mm-f28-dc-dn-contemporary-para-sony-e-2138840",
+   "precio_actual": 407.0,
+   "minimo": 407.0,
+   "maximo": 407.0,
+   "media": 407.0,
+   "muestras": 1,
+   "historial": [
+    407.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 11:17:01",
+   "slug": "sigma-18-50mm-f2-8-dc-dn-contemporary-para-sony-e"
+  },
+  {
+   "producto": "STAR WARS Jedi: Survivor – PS5",
+   "tienda": "PlayStation Store",
+   "url": "https://www.chollometro.com/ofertas/star-wars-jedi-survivor-ps5-2138806",
+   "precio_actual": 11.99,
+   "minimo": 11.99,
+   "maximo": 11.99,
+   "media": 11.99,
+   "muestras": 1,
+   "historial": [
+    11.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 11:17:01",
+   "slug": "star-wars-jedi-survivor-ps5"
+  },
   {
    "producto": "Corsair iCUE Link TITAN II 360 RX RGB - Refrigeración líquida 360mm, Incluye Corsair System Hub, Intel/AMD",
    "tienda": "Neobyte",
