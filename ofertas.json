@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Octopath Traveler y Final Fantasy VII Rebirth Switch",
+    "precio": 25.99,
+    "precio_anterior": 59.99,
+    "descuento": 56.7,
+    "tienda": "PcComponentes",
+    "fecha": "01/01/2027",
+    "imagen": "https://static.chollometro.com/threads/raw/Dpzw9/2138600_1/re/768x768/qt/60/2138600_1.jpg",
+    "enlace": "https://www.awin1.com/cread.php?awinmid=20982&awinaffid=3168259&ued=https%3A%2F%2Fwww.pccomponentes.com%2Foctopath-traveler-0-switch-2"
+  },
+  {
     "titulo": "Logitech Combo Touch iPad Pro 13\" (M4) Teclado Español",
     "precio": 149.09,
     "precio_anterior": 299.0,
@@ -108,15 +118,5 @@
     "fecha": "19/12/2026",
     "imagen": "https://m.media-amazon.com/images/I/71vL3bDjEQL._AC_SY355_.jpg",
     "enlace": "https://www.amazon.es/dp/B0BTPZCPYD?tag=bitdrop-21"
-  },
-  {
-    "titulo": "Yakuza Kiwami 3 & Dark Ties PS5 Edición Física",
-    "precio": 27.99,
-    "precio_anterior": 59.99,
-    "descuento": 53.3,
-    "tienda": "Amazon",
-    "fecha": "19/12/2026",
-    "imagen": "https://images-na.ssl-images-amazon.com/images/P/B0FT3KTYBW.01._SCLZZZZZZZ_.jpg",
-    "enlace": "https://www.amazon.es/dp/B0FT3KTYBW?tag=bitdrop-21"
   }
 ]
