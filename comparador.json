@@ -1,6 +1,158 @@
 {
- "generado": "2027-01-01T01:17:02.724944+00:00",
+ "generado": "2027-01-01T02:17:02.404140+00:00",
  "productos": [
+  {
+   "producto": "Cello Voyager C22TZR-VOY – Smart TV 22\" Full HD con router 5G integrado",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/cello-voyager-c22tzr-voy-smart-tv-22-full-hd-con-router-5g-integrado-2138513",
+   "precio_actual": 429.29,
+   "minimo": 429.29,
+   "maximo": 429.29,
+   "media": 429.29,
+   "muestras": 1,
+   "historial": [
+    429.29
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 02:17:02",
+   "slug": "cello-voyager-c22tzr-voy-smart-tv-22-full-hd-con-router-5g-integrado"
+  },
+  {
+   "producto": "Edifier P17 Altavoces Pasivos 2.0 20W",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/edifier-p17-altavoces-pasivos-20-20w-2138507",
+   "precio_actual": 20.33,
+   "minimo": 20.33,
+   "maximo": 20.33,
+   "media": 20.33,
+   "muestras": 1,
+   "historial": [
+    20.33
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 02:17:02",
+   "slug": "edifier-p17-altavoces-pasivos-2-0-20w"
+  },
+  {
+   "producto": "Google Fitbit Versa 4 azul menta con 3 meses de prueba de Google Health Premium",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/google-fitbit-versa-4-smartwatch-con-google-health-premium-2138516",
+   "precio_actual": 129.0,
+   "minimo": 129.0,
+   "maximo": 129.0,
+   "media": 129.0,
+   "muestras": 1,
+   "historial": [
+    129.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 02:17:02",
+   "slug": "google-fitbit-versa-4-azul-menta-con-3-meses-de-prueba-de-google-health-premium"
+  },
+  {
+   "producto": "Honor 600 Pro 6,57\" 512 GB 12 GB RAM Negro",
+   "tienda": "Briva Home",
+   "url": "https://www.chollometro.com/ofertas/honor-600-pro-657-512-gb-12-gb-ram-negro-2138492",
+   "precio_actual": 655.99,
+   "minimo": 655.99,
+   "maximo": 655.99,
+   "media": 655.99,
+   "muestras": 1,
+   "historial": [
+    655.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 02:17:02",
+   "slug": "honor-600-pro-6-57-512-gb-12-gb-ram-negro"
+  },
+  {
+   "producto": "Mando inalámbrico DualSense Galactic Purple ps5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/mando-inalambrico-dualsense-galactic-purple-ps5-2138494",
+   "precio_actual": 54.99,
+   "minimo": 54.99,
+   "maximo": 54.99,
+   "media": 54.99,
+   "muestras": 1,
+   "historial": [
+    54.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 02:17:02",
+   "slug": "mando-inalambrico-dualsense-galactic-purple-ps5"
+  },
+  {
+   "producto": "Mando inalámbrico DualSense Starlight Blue ps5/Cosmic Red ps5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/mando-inalambrico-dualsense-starlight-blue-ps5-2138496",
+   "precio_actual": 54.99,
+   "minimo": 54.99,
+   "maximo": 54.99,
+   "media": 54.99,
+   "muestras": 1,
+   "historial": [
+    54.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 02:17:02",
+   "slug": "mando-inalambrico-dualsense-starlight-blue-ps5-cosmic-red-ps5"
+  },
+  {
+   "producto": "RAM DDR4 KINGSTON FURY BEAST 64GB 4x16 CL16",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/ram-ddr4-kingston-fury-beast-64gb-4x16-cl16-2138498",
+   "precio_actual": 285.67,
+   "minimo": 285.67,
+   "maximo": 285.67,
+   "media": 285.67,
+   "muestras": 1,
+   "historial": [
+    285.67
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 02:17:02",
+   "slug": "ram-ddr4-kingston-fury-beast-64gb-4x16-cl16"
+  },
+  {
+   "producto": "Tales Of Eternia Remastered switch",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/tales-of-eternia-remastered-switch-2138517",
+   "precio_actual": 23.99,
+   "minimo": 23.99,
+   "maximo": 23.99,
+   "media": 23.99,
+   "muestras": 1,
+   "historial": [
+    23.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 02:17:02",
+   "slug": "tales-of-eternia-remastered-switch"
+  },
   {
    "producto": "ASUS LC 240 ARGB – Refrigeración líquida AIO de 240 mm para CPU",
    "tienda": "Amazon",
