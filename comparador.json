@@ -1,6 +1,140 @@
 {
- "generado": "2027-01-01T17:17:02.143579+00:00",
+ "generado": "2027-01-01T18:17:02.541461+00:00",
  "productos": [
+  {
+   "producto": "Ratón silencioso Dell MS355 Bluetooth",
+   "tienda": "Amazon",
+   "url": "https://www.amazon.es/dp/B0DH58SKYY?tag=bitdrop-21",
+   "precio_actual": 23.59,
+   "minimo": 23.59,
+   "maximo": 37.2,
+   "media": 30.4,
+   "muestras": 2,
+   "historial": [
+    37.2,
+    23.59
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 22.4,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 18:17:02",
+   "slug": "raton-silencioso-dell-ms355-bluetooth"
+  },
+  {
+   "producto": "BrosTrend AX1500 Repetidor WiFi 6 Largo Alcance con Puerto Ethernet Gigabit",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/brostrend-ax1500-repetidor-wifi-6-largo-alcance-con-puerto-ethernet-gigabit-2139331",
+   "precio_actual": 42.86,
+   "minimo": 42.86,
+   "maximo": 42.86,
+   "media": 42.86,
+   "muestras": 1,
+   "historial": [
+    42.86
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 18:17:02",
+   "slug": "brostrend-ax1500-repetidor-wifi-6-largo-alcance-con-puerto-ethernet-gigabit"
+  },
+  {
+   "producto": "Dustborn - Deluxe Edition - XBOX SERIES X/ONE",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/dustborn-deluxe-edition-xbox-series-xone-2139363",
+   "precio_actual": 14.99,
+   "minimo": 14.99,
+   "maximo": 14.99,
+   "media": 14.99,
+   "muestras": 1,
+   "historial": [
+    14.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 18:17:02",
+   "slug": "dustborn-deluxe-edition-xbox-series-x-one"
+  },
+  {
+   "producto": "eBook PEAQ Basic de 6\" con funda incluida, 4 GB ampliables y USB-C (solo hoy)",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/ebook-peaq-basic-de-6-con-funda-incluida-4-gb-ampliables-y-usb-c-solo-hoy-2139325",
+   "precio_actual": 49.0,
+   "minimo": 49.0,
+   "maximo": 49.0,
+   "media": 49.0,
+   "muestras": 1,
+   "historial": [
+    49.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 18:17:02",
+   "slug": "ebook-peaq-basic-de-6-con-funda-incluida-4-gb-ampliables-y-usb-c-solo-hoy"
+  },
+  {
+   "producto": "HONOR Pad X7b - 4/64GB, LCD 9,7\" 2K 90Hz, Snapdragon 685, Cámara 5MP, Batería 8000mAh, Android 16 - Tablet",
+   "tienda": "AliExpress",
+   "url": "https://www.chollometro.com/ofertas/honor-pad-x7b-464gb-lcd-97-2k-90hz-snapdragon-685-camara-5mp-bateria-8000mah-android-16-tablet-2139350",
+   "precio_actual": 133.0,
+   "minimo": 133.0,
+   "maximo": 133.0,
+   "media": 133.0,
+   "muestras": 1,
+   "historial": [
+    133.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 18:17:02",
+   "slug": "honor-pad-x7b-4-64gb-lcd-9-7-2k-90hz-snapdragon-685-camara-5mp-bateria-8000mah-a"
+  },
+  {
+   "producto": "Mando PS5 - Sony Dualsense V2, Para PlayStation 5, Bluetooth, Retroalimentación háptica, Galactic Purple",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/mando-ps5-sony-dualsense-v2-para-playstation-5-bluetooth-retroalimentacion-haptica-galactic-purple-2139327",
+   "precio_actual": 54.99,
+   "minimo": 54.99,
+   "maximo": 54.99,
+   "media": 54.99,
+   "muestras": 1,
+   "historial": [
+    54.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 18:17:02",
+   "slug": "mando-ps5-sony-dualsense-v2-para-playstation-5-bluetooth-retroalimentacion-hapti-fba31daa"
+  },
+  {
+   "producto": "Recopilación Mando - Sony Dualsense (MediaMarkt)",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/recopilacion-mando-sony-dualsense-mediamarkt-2139347",
+   "precio_actual": 54.99,
+   "minimo": 54.99,
+   "maximo": 54.99,
+   "media": 54.99,
+   "muestras": 1,
+   "historial": [
+    54.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 18:17:02",
+   "slug": "recopilacion-mando-sony-dualsense-mediamarkt"
+  },
   {
    "producto": "Auriculares Baseus Bass BH1 NC con cancelación de ruido, Bluetooth 6.0 y hasta 80 h",
    "tienda": "PcComponentes",
@@ -418,7 +552,7 @@
    "ahorro_vs_media_pct": 0.0,
    "veredicto": "pocos datos todavia",
    "actualizado": "2027-01-01 14:17:02",
-   "slug": "mando-ps5-sony-dualsense-v2-para-playstation-5-bluetooth-retroalimentacion-hapti"
+   "slug": "mando-ps5-sony-dualsense-v2-para-playstation-5-bluetooth-retroalimentacion-hapti-6fe8bd1b"
   },
   {
    "producto": "GeForce RTX 3060 Python II OC 12GB GDDR6 Ray Tracing OC",
