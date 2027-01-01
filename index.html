@@ -66,6 +66,13 @@ a{color:var(--accent2)}
 .guias-grid .ir{color:var(--accent2);font-weight:800;display:inline-block;margin-top:12px}
 .banner-reyes{display:block;background:linear-gradient(90deg,#3a2a05,#0f2e2a);border:1px solid var(--accent);border-radius:18px;padding:18px 20px;margin-top:22px;color:var(--text);text-decoration:none;font-weight:800;font-size:18px;line-height:1.4}
 .banner-reyes:hover{border-color:var(--accent2)}
+.numeros{margin-top:8px}
+.numeros-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:22px}
+.numeros .dato{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:20px}
+.numeros .cifra{display:block;font-size:34px;font-weight:800;line-height:1.1;color:var(--accent)}
+.numeros .etiqueta{display:block;margin-top:8px;font-weight:700;line-height:1.4}
+.numeros .detalle{display:block;margin-top:6px;color:var(--muted);line-height:1.5;font-size:14px}
+.numeros .actualizado{color:var(--muted);line-height:1.6;margin:16px 0 0;font-size:14px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebSite","name":"bitDrop | Chollos Tech","url":"https://tarasnk3.github.io/bitdrop-web/","inLanguage":"es-ES","sameAs":["https://t.me/bitdrop_es","https://bsky.app/profile/bitdrop.bsky.social"]}
@@ -99,6 +106,14 @@ a{color:var(--accent2)}
 <a class="card" href="https://bsky.app/profile/bitdrop.bsky.social"><span class="icono" aria-hidden="true">🦋</span><h3>Bluesky</h3><p>Los mismos chollos en Bluesky, por si es tu red. @bitdrop.bsky.social</p><span class="ir">Seguir en Bluesky →</span></a>
 <a class="card" href="feed.xml"><span class="icono" aria-hidden="true">📰</span><h3>Feed RSS</h3><p>Los precios recientes en tu lector RSS favorito, sin depender de ninguna red social.</p><span class="ir">Suscribirme al feed →</span></a>
 </div>
+</section>
+
+<section class="numeros" aria-labelledby="numeros-titulo">
+<h2 class="seccion-titulo" id="numeros-titulo">bitDrop en números</h2>
+<p class="seccion-sub">Transparencia sin humo: estas cifras salen en directo de los mismos datos públicos que alimentan esta web y el comparador. Si un dato no consta, no lo inventamos.</p>
+<div class="numeros-grid" id="numeros-datos" aria-live="polite"><p class="seccion-sub">Cargando los datos públicos…</p></div>
+<p class="actualizado" id="numeros-actualizado"></p>
+<noscript><p class="actualizado">Activa JavaScript para ver las cifras en directo, o entra en el <a href="comparador.html">comparador</a> para consultar el historial de precios.</p></noscript>
 </section>
 
 <section aria-labelledby="ofertas-titulo">
@@ -157,6 +172,53 @@ fetch('ofertas.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json(
     <p style="margin-top:14px"><a class="cta" href="${urlSegura(o.enlace)}" rel="nofollow sponsored noopener">Ver oferta</a></p>
   </article>`).join('');
 }).catch(()=>{document.getElementById('ofertas').innerHTML='<p>Únete al canal de Telegram para ver los últimos chollos.</p>';});
+</script>
+<script>
+(function(){
+  const caja=document.getElementById('numeros-datos');
+  const linea=document.getElementById('numeros-actualizado');
+  if(!caja)return;
+  const numero=n=>new Intl.NumberFormat('es-ES',{useGrouping:'always'}).format(n);
+  const tarjeta=(cifra,etiqueta,detalle)=>'<article class="dato"><span class="cifra">'+cifra+'</span><span class="etiqueta">'+etiqueta+'</span>'+(detalle?'<span class="detalle">'+detalle+'</span>':'')+'</article>';
+  const cargar=url=>fetch(url).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();});
+  const fechaOferta=s=>{
+    const m=String(s||'').match(/^(\d{2})\/(\d{2})\/(\d{4})$/);
+    if(m)return new Date(+m[3],+m[2]-1,+m[1]);
+    const d=new Date(s);return isNaN(d)?null:d;
+  };
+  Promise.allSettled([cargar('comparador.json'),cargar('ofertas.json')]).then(([comp,ofer])=>{
+    const tarjetas=[];
+    let actualizado='';
+    if(comp.status==='fulfilled'&&comp.value&&Array.isArray(comp.value.productos)){
+      const productos=comp.value.productos;
+      const conHistorial=productos.filter(p=>Number(p&&p.muestras)>=2).length;
+      tarjetas.push(tarjeta(numero(productos.length),'productos vigilados','En el comparador, con su precio guardado.'));
+      tarjetas.push(tarjeta(numero(conHistorial),'con 2 o más precios guardados','Su historial ya permite comparar el precio de hoy con el de antes.'));
+      if(productos.some(p=>p&&'es_minimo_historico' in p)){
+        const minimos=productos.filter(p=>p&&p.es_minimo_historico===true).length;
+        tarjetas.push(tarjeta(numero(minimos),minimos===1?'mínimo histórico actual':'mínimos históricos actuales','Productos hoy en el precio más bajo que hemos registrado.'));
+      }
+      const generado=comp.value.generado?new Date(comp.value.generado):null;
+      if(generado&&!isNaN(generado)){
+        actualizado='Comparador actualizado el '+new Intl.DateTimeFormat('es-ES',{timeZone:'Europe/Madrid',day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit'}).format(generado)+' (hora de España).';
+      }
+    }
+    if(ofer.status==='fulfilled'&&Array.isArray(ofer.value)){
+      const fechas=ofer.value.map(o=>fechaOferta(o&&o.fecha)).filter(Boolean);
+      const reciente=fechas.length?new Date(Math.max.apply(null,fechas)):null;
+      const detalle=reciente?'La más reciente es del '+new Intl.DateTimeFormat('es-ES',{day:'numeric',month:'long',year:'numeric'}).format(reciente)+'.':'';
+      tarjetas.push(tarjeta(numero(ofer.value.length),'ofertas en la lista reciente',detalle));
+    }
+    if(!tarjetas.length){
+      caja.innerHTML='<p class="seccion-sub">Ahora mismo no hemos podido cargar los datos públicos, así que preferimos no enseñar ninguna cifra. Puedes consultar el <a href="comparador.html">comparador</a> o ver los últimos chollos en el canal de Telegram.</p>';
+      return;
+    }
+    caja.innerHTML=tarjetas.join('');
+    if(linea)linea.textContent=actualizado;
+  }).catch(()=>{
+    caja.innerHTML='<p class="seccion-sub">Ahora mismo no hemos podido cargar los datos públicos, así que preferimos no enseñar ninguna cifra. Puedes consultar el <a href="comparador.html">comparador</a> o ver los últimos chollos en el canal de Telegram.</p>';
+  });
+})();
 </script>
 </body>
 </html>
