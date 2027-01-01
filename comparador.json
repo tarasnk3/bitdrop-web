@@ -1,6 +1,64 @@
 {
- "generado": "2027-01-01T13:17:02.066935+00:00",
+ "generado": "2027-01-01T14:17:02.940490+00:00",
  "productos": [
+  {
+   "producto": "Bissell CrossWave OmniFind 4006N Inalámbrica",
+   "tienda": "Amazon",
+   "url": "https://www.amazon.es/dp/B0D35MQ16X?tag=bitdrop-21",
+   "precio_actual": 139.28,
+   "minimo": 139.28,
+   "maximo": 215.0,
+   "media": 177.14,
+   "muestras": 2,
+   "historial": [
+    215.0,
+    139.28
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 21.4,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 14:17:02",
+   "slug": "bissell-crosswave-omnifind-4006n-inalambrica"
+  },
+  {
+   "producto": "Disipador CPU ITX de 118 mm PCCOOLER RZ620M X (ARGB, Intel/AMD)",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/disipador-cpu-itx-de-118-mm-pccooler-rz620m-x-argb-intelamd-2139055",
+   "precio_actual": 29.99,
+   "minimo": 29.99,
+   "maximo": 29.99,
+   "media": 29.99,
+   "muestras": 1,
+   "historial": [
+    29.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 14:17:02",
+   "slug": "disipador-cpu-itx-de-118-mm-pccooler-rz620m-x-argb-intel-amd"
+  },
+  {
+   "producto": "Mando PS5 - Sony Dualsense V2, Para PlayStation 5, Bluetooth, Retroalimentación háptica, Midnight Black",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/mando-ps5-sony-dualsense-v2-para-playstation-5-bluetooth-retroalimentacion-haptica-midnight-black-2139052",
+   "precio_actual": 54.99,
+   "minimo": 54.99,
+   "maximo": 54.99,
+   "media": 54.99,
+   "muestras": 1,
+   "historial": [
+    54.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 14:17:02",
+   "slug": "mando-ps5-sony-dualsense-v2-para-playstation-5-bluetooth-retroalimentacion-hapti"
+  },
   {
    "producto": "GeForce RTX 3060 Python II OC 12GB GDDR6 Ray Tracing OC",
    "tienda": "PcComponentes",
