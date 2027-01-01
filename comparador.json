@@ -1,6 +1,25 @@
 {
- "generado": "2027-01-01T02:17:02.404140+00:00",
+ "generado": "2027-01-01T07:17:02.865233+00:00",
  "productos": [
+  {
+   "producto": "Consola Switch 2 . versión europea - Nintendo",
+   "tienda": "AliExpress",
+   "url": "https://www.chollometro.com/ofertas/consola-switch-2-basic-version-europea-nintendo-2136388",
+   "precio_actual": 341.71,
+   "minimo": 341.71,
+   "maximo": 341.71,
+   "media": 341.71,
+   "muestras": 1,
+   "historial": [
+    341.71
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 07:17:02",
+   "slug": "consola-switch-2-version-europea-nintendo"
+  },
   {
    "producto": "Cello Voyager C22TZR-VOY – Smart TV 22\" Full HD con router 5G integrado",
    "tienda": "Amazon",
