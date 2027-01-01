@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Auriculares Sennheiser ACCENTUM Open Wireless",
+    "precio": 55.0,
+    "precio_anterior": 89.9,
+    "descuento": 38.8,
+    "tienda": "Amazon",
+    "fecha": "01/01/2027",
+    "imagen": "https://images-na.ssl-images-amazon.com/images/P/B0F4F171C1.01._SCLZZZZZZZ_.jpg",
+    "enlace": "https://www.amazon.es/dp/B0F4F171C1?tag=bitdrop-21"
+  },
+  {
     "titulo": "Octopath Traveler y Final Fantasy VII Rebirth Switch",
     "precio": 25.99,
     "precio_anterior": 59.99,
@@ -108,15 +118,5 @@
     "fecha": "19/12/2026",
     "imagen": "https://m.media-amazon.com/images/I/71TJUlwaEwL._AC_SY355_.jpg",
     "enlace": "https://www.amazon.es/dp/B0H4ZJZNX6?tag=bitdrop-21"
-  },
-  {
-    "titulo": "Beurer TL 85 Lámpara de luz diurna",
-    "precio": 88.69,
-    "precio_anterior": 153.8,
-    "descuento": 42.3,
-    "tienda": "Amazon",
-    "fecha": "19/12/2026",
-    "imagen": "https://m.media-amazon.com/images/I/71vL3bDjEQL._AC_SY355_.jpg",
-    "enlace": "https://www.amazon.es/dp/B0BTPZCPYD?tag=bitdrop-21"
   }
 ]
