@@ -1,6 +1,216 @@
 {
- "generado": "2027-01-01T07:17:02.865233+00:00",
+ "generado": "2027-01-01T09:17:02.614230+00:00",
  "productos": [
+  {
+   "producto": "Batería externa magnética Belkin BoostCharge Slim 5000 mAh con soporte abatible",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/bateria-externa-magnetica-belkin-boostcharge-slim-5000-mah-con-soporte-abatible-2138665",
+   "precio_actual": 39.99,
+   "minimo": 39.99,
+   "maximo": 39.99,
+   "media": 39.99,
+   "muestras": 1,
+   "historial": [
+    39.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 09:17:02",
+   "slug": "bateria-externa-magnetica-belkin-boostcharge-slim-5000-mah-con-soporte-abatible"
+  },
+  {
+   "producto": "BlazBlue Entropy Effect X Deluxe Edition - Juego SWITCH - Version ESPAÑA",
+   "tienda": "AliExpress",
+   "url": "https://www.chollometro.com/ofertas/blazblue-entropy-effect-x-deluxe-edition-juego-switch-version-espana-2138642",
+   "precio_actual": 20.7,
+   "minimo": 20.7,
+   "maximo": 20.7,
+   "media": 20.7,
+   "muestras": 1,
+   "historial": [
+    20.7
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 09:17:02",
+   "slug": "blazblue-entropy-effect-x-deluxe-edition-juego-switch-version-espana"
+  },
+  {
+   "producto": "HOGWARTS LEGACY STANDARD PS5",
+   "tienda": "AliExpress",
+   "url": "https://www.chollometro.com/ofertas/hogwarts-legacy-standard-ps5-2138641",
+   "precio_actual": 19.69,
+   "minimo": 19.69,
+   "maximo": 19.69,
+   "media": 19.69,
+   "muestras": 1,
+   "historial": [
+    19.69
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 09:17:02",
+   "slug": "hogwarts-legacy-standard-ps5"
+  },
+  {
+   "producto": "HyperX Cloud III S Wireless, Auriculares Gaming, PC, PS5 y Switch",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/hyperx-cloud-iii-s-wireless-auriculares-gaming-pc-ps5-y-switch-2138667",
+   "precio_actual": 99.99,
+   "minimo": 99.99,
+   "maximo": 99.99,
+   "media": 99.99,
+   "muestras": 1,
+   "historial": [
+    99.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 09:17:02",
+   "slug": "hyperx-cloud-iii-s-wireless-auriculares-gaming-pc-ps5-y-switch"
+  },
+  {
+   "producto": "Mando DualSense Inalámbrico Galactic Purple",
+   "tienda": "Xtralife",
+   "url": "https://www.chollometro.com/ofertas/mando-dualsense-inalambrico-galactic-purple-2138651",
+   "precio_actual": 54.95,
+   "minimo": 54.95,
+   "maximo": 54.95,
+   "media": 54.95,
+   "muestras": 1,
+   "historial": [
+    54.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 09:17:02",
+   "slug": "mando-dualsense-inalambrico-galactic-purple"
+  },
+  {
+   "producto": "Mando Inalámbrico PlayStation DualSense Edge para PS5 con estuche de viaje- Blanco",
+   "tienda": "Carrefour",
+   "url": "https://www.chollometro.com/ofertas/mando-inalambrico-playstation-dualsense-edge-para-ps5-con-estuche-de-viaje-blanco-2138640",
+   "precio_actual": 179.0,
+   "minimo": 179.0,
+   "maximo": 179.0,
+   "media": 179.0,
+   "muestras": 1,
+   "historial": [
+    179.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 09:17:02",
+   "slug": "mando-inalambrico-playstation-dualsense-edge-para-ps5-con-estuche-de-viaje-blanc"
+  },
+  {
+   "producto": "Mando Inalámbrico PlayStation DualSense Edición Limitada Marathon para PS5 - Blanco",
+   "tienda": "Carrefour",
+   "url": "https://www.chollometro.com/ofertas/mando-inalambrico-playstation-dualsense-edicion-limitada-marathon-para-ps5-blanco-2138643",
+   "precio_actual": 64.9,
+   "minimo": 64.9,
+   "maximo": 64.9,
+   "media": 64.9,
+   "muestras": 1,
+   "historial": [
+    64.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 09:17:02",
+   "slug": "mando-inalambrico-playstation-dualsense-edicion-limitada-marathon-para-ps5-blanc"
+  },
+  {
+   "producto": "Newskill Anuki Cascos Inalámbricos Bluetooth 5.0, Control Táctil, Cancelación de Ruido, Micrófono",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/newskill-anuki-cascos-inalambricos-bluetooth-50-control-tactil-cancelacion-de-ruido-microfono-resistencia-ipx4-2138628",
+   "precio_actual": 15.55,
+   "minimo": 15.55,
+   "maximo": 15.55,
+   "media": 15.55,
+   "muestras": 1,
+   "historial": [
+    15.55
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 09:17:02",
+   "slug": "newskill-anuki-cascos-inalambricos-bluetooth-5-0-control-tactil-cancelacion-de-r"
+  },
+  {
+   "producto": "Nuevo smartphone HONOR X9e Pro 5G, procesador Snapdragon 6 Gen 5, cámara de 108 MP con IA de ultra alta",
+   "tienda": "AliExpress",
+   "url": "https://www.chollometro.com/ofertas/nuevo-smartphone-honor-x9e-pro-5g-procesador-snapdragon-6-gen-5-camara-de-108-mp-con-ia-de-ultra-alta-resolucion-bateria-de-11-000-mah-2138633",
+   "precio_actual": 417.74,
+   "minimo": 417.74,
+   "maximo": 417.74,
+   "media": 417.74,
+   "muestras": 1,
+   "historial": [
+    417.74
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 09:17:02",
+   "slug": "nuevo-smartphone-honor-x9e-pro-5g-procesador-snapdragon-6-gen-5-camara-de-108-mp"
+  },
+  {
+   "producto": "Octopath Traveler y Final Fantasy VII Rebirth Switch",
+   "tienda": "PcComponentes",
+   "url": "https://www.awin1.com/cread.php?awinmid=20982&awinaffid=3168259&ued=https%3A%2F%2Fwww.pccomponentes.com%2Foctopath-traveler-0-switch-2",
+   "precio_actual": 25.99,
+   "minimo": 25.99,
+   "maximo": 59.99,
+   "media": 42.99,
+   "muestras": 2,
+   "historial": [
+    59.99,
+    25.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 39.5,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 09:17:02",
+   "slug": "octopath-traveler-y-final-fantasy-vii-rebirth-switch"
+  },
+  {
+   "producto": "Smartphone realme 16 5G 8GB/256GB, AMOLED 120Hz, Dimensity 6400 Turbo, cámara 50MP, batería 6550mAh y carga",
+   "tienda": "AliExpress",
+   "url": "https://www.chollometro.com/ofertas/smartphone-realme-16-5g-8gb256gb-amoled-120hz-dimensity-6400-turbo-camara-50mp-bateria-6550mah-y-carga-rapida-45w-2138647",
+   "precio_actual": 206.71,
+   "minimo": 206.71,
+   "maximo": 206.71,
+   "media": 206.71,
+   "muestras": 1,
+   "historial": [
+    206.71
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 09:17:02",
+   "slug": "smartphone-realme-16-5g-8gb-256gb-amoled-120hz-dimensity-6400-turbo-camara-50mp"
+  },
   {
    "producto": "Consola Switch 2 . versión europea - Nintendo",
    "tienda": "AliExpress",
