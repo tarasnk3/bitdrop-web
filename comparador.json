@@ -1,6 +1,177 @@
 {
- "generado": "2027-01-01T00:17:02.267963+00:00",
+ "generado": "2027-01-01T01:17:02.724944+00:00",
  "productos": [
+  {
+   "producto": "ASUS LC 240 ARGB – Refrigeración líquida AIO de 240 mm para CPU",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/asus-lc-240-argb-refrigeracion-liquida-aio-de-240-mm-para-cpu-2138486",
+   "precio_actual": 79.69,
+   "minimo": 79.69,
+   "maximo": 79.69,
+   "media": 79.69,
+   "muestras": 1,
+   "historial": [
+    79.69
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 01:17:02",
+   "slug": "asus-lc-240-argb-refrigeracion-liquida-aio-de-240-mm-para-cpu"
+  },
+  {
+   "producto": "Cable Belkin Thunderbolt 4, 1m - Negro",
+   "tienda": "Carrefour",
+   "url": "https://www.chollometro.com/ofertas/cable-belkin-thunderbolt-4-1m-negro-2138481",
+   "precio_actual": 29.99,
+   "minimo": 29.99,
+   "maximo": 29.99,
+   "media": 29.99,
+   "muestras": 1,
+   "historial": [
+    29.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 01:17:02",
+   "slug": "cable-belkin-thunderbolt-4-1m-negro"
+  },
+  {
+   "producto": "Dell 27 Plus Monitor - S2726HS, Full HD (1920x1080), 165Hz, IPS, 1ms MPRT AMD FreeSync",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/dell-27-plus-monitor-s2726hs-full-hd-1920x1080-165hz-ips-1ms-mprt-amd-freesync-2138460",
+   "precio_actual": 142.35,
+   "minimo": 142.35,
+   "maximo": 142.35,
+   "media": 142.35,
+   "muestras": 1,
+   "historial": [
+    142.35
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 01:17:02",
+   "slug": "dell-27-plus-monitor-s2726hs-full-hd-1920x1080-165hz-ips-1ms-mprt-amd-freesync"
+  },
+  {
+   "producto": "Mando inalámbrico DualSense white",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/mando-inalambrico-dualsense-white-2138488",
+   "precio_actual": 54.99,
+   "minimo": 54.99,
+   "maximo": 54.99,
+   "media": 54.99,
+   "muestras": 1,
+   "historial": [
+    54.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 01:17:02",
+   "slug": "mando-inalambrico-dualsense-white"
+  },
+  {
+   "producto": "Monitor Acer Vero CB242YP6bipr IPS Full HD de 23,8 pulgadas y 144 Hz · Precio y envío según vendedor",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/acer-vero-cb242yp6bipr-monitor-ips-full-hd-de-238-pulgadas-2138478",
+   "precio_actual": 102.92,
+   "minimo": 102.92,
+   "maximo": 102.92,
+   "media": 102.92,
+   "muestras": 1,
+   "historial": [
+    102.92
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 01:17:02",
+   "slug": "monitor-acer-vero-cb242yp6bipr-ips-full-hd-de-23-8-pulgadas-y-144-hz-precio-y-en"
+  },
+  {
+   "producto": "NETGEAR Nighthawk Repetidor WiFi 6 EAX12 hasta 80 m2 1,6 Gbit/s",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/netgear-nighthawk-repetidor-wifi-6-eax12-hasta-80-m2-16-gbits-2138487",
+   "precio_actual": 49.99,
+   "minimo": 49.99,
+   "maximo": 49.99,
+   "media": 49.99,
+   "muestras": 1,
+   "historial": [
+    49.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 01:17:02",
+   "slug": "netgear-nighthawk-repetidor-wifi-6-eax12-hasta-80-m2-1-6-gbit-s"
+  },
+  {
+   "producto": "Procesador AMD Ryzen 7 5700X, 8 núcleos y 16 hilos hasta 4,6 GHz (aparece como Ryzen 5 en la tienda)",
+   "tienda": "AliExpress",
+   "url": "https://www.chollometro.com/ofertas/cpu-amd-ryzen-5-5700x-8-nucleos-16-hilos-socket-am4-procesador-para-pc-de-escritorio-34-ghz-hasta-46-ghz-2138474",
+   "precio_actual": 119.89,
+   "minimo": 119.89,
+   "maximo": 119.89,
+   "media": 119.89,
+   "muestras": 1,
+   "historial": [
+    119.89
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 01:17:02",
+   "slug": "procesador-amd-ryzen-7-5700x-8-nucleos-y-16-hilos-hasta-4-6-ghz-aparece-como-ryz"
+  },
+  {
+   "producto": "Procesador Intel Core Ultra 5 225F de 10 núcleos hasta 4,9 GHz · Vendido y enviado por Amazon US",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/intel-core-ultra-5-procesador-para-equipos-de-sobremesa-225f-10-nucleos-6-p-cores-4-e-cores-hasta-49-ghz-2138466",
+   "precio_actual": 118.68,
+   "minimo": 118.68,
+   "maximo": 118.68,
+   "media": 118.68,
+   "muestras": 1,
+   "historial": [
+    118.68
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 01:17:02",
+   "slug": "procesador-intel-core-ultra-5-225f-de-10-nucleos-hasta-4-9-ghz-vendido-y-enviado"
+  },
+  {
+   "producto": "Reserva de PS5 Digital 825 GB blanca en Carrefour · Entrega a partir del 31 de enero",
+   "tienda": "Carrefour",
+   "url": "https://www.chollometro.com/ofertas/consola-playstation-5-digital-825gb-blanco-2138442",
+   "precio_actual": 599.0,
+   "minimo": 599.0,
+   "maximo": 599.0,
+   "media": 599.0,
+   "muestras": 1,
+   "historial": [
+    599.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 01:17:02",
+   "slug": "reserva-de-ps5-digital-825-gb-blanca-en-carrefour-entrega-a-partir-del-31-de-ene"
+  },
   {
    "producto": "Control Inalámbrico para Nintendo Switch 2 Pro,",
    "tienda": "AliExpress",
