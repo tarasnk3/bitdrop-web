@@ -1,6 +1,26 @@
 {
- "generado": "2027-01-01T19:17:02.572570+00:00",
+ "generado": "2027-01-01T20:17:02.631526+00:00",
  "productos": [
+  {
+   "producto": "Turtle Beach Afterglow Wave Cascos RGB con cable, Nintendo Switch 2 - 2 Colores ( Negro o Azul )",
+   "clave": "turtle beach afterglow wave cascos rgb con cable nintendo switch 2 2 colores negro o azul",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/turtle-beach-afterglow-wave-cascos-rgb-con-cable-nintendo-switch-2-2-colores-negro-o-azul-2139527",
+   "precio_actual": 20.99,
+   "minimo": 20.99,
+   "maximo": 20.99,
+   "media": 20.99,
+   "muestras": 1,
+   "historial": [
+    20.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 20:17:02",
+   "slug": "turtle-beach-afterglow-wave-cascos-rgb-con-cable-nintendo-switch-2-2-colores-neg"
+  },
   {
    "producto": "Apple AirPods Pro 3 | Cancelación activa de ruido 2x, sensor de frecuencia cardíaca, Live Translation, Chip",
    "clave": "apple airpods pro 3 cancelacion activa de ruido 2x sensor de frecuencia cardiaca live translation chip",
