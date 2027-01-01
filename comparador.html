@@ -65,6 +65,14 @@ footer{color:var(--muted);margin-top:42px;line-height:1.6;font-size:14px}
 a{color:var(--accent2)}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 .menu{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 22px;font-size:15px;font-weight:700}.menu a{color:var(--muted);text-decoration:none;padding:7px 12px;border:1px solid var(--border);border-radius:999px}.menu a:hover{color:var(--text);border-color:#35507a}
+.contador{color:var(--muted);margin:14px 0 0;font-weight:700}
+.aviso-alerta{color:var(--muted);line-height:1.6;margin:8px 0 0;max-width:720px}
+.limpiar{background:transparent;color:var(--accent2);border:1px solid #35507a;font-weight:700;padding:10px 16px;border-radius:999px;cursor:pointer;font-family:inherit;font-size:15px}
+.limpiar:hover{border-color:var(--accent2)}
+.limpiar:focus-visible,.mostrar-mas:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+.mostrar-mas-wrap{text-align:center;margin-top:24px}
+.mostrar-mas{border:1px solid #35507a;cursor:pointer;font-family:inherit;font-size:16px}
+.alerta{display:inline-block;text-decoration:none;margin-left:8px}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"Comparador bitDrop ¿Es buen precio?","url":"https://tarasnk3.github.io/bitdrop-web/comparador.html","inLanguage":"es-ES","applicationCategory":"ShoppingApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"isPartOf":{"@type":"WebSite","name":"bitDrop | Chollos Tech","url":"https://tarasnk3.github.io/bitdrop-web/"}}
@@ -118,8 +126,35 @@ a{color:var(--accent2)}
   <option value="precio">Precio más bajo</option>
 </select>
 <label><input type="checkbox" id="solo-minimos"> 🔥 Solo mínimos históricos</label>
+<label for="filtro-tienda">Tienda</label>
+<select id="filtro-tienda">
+  <option value="" selected>Todas las tiendas</option>
+</select>
+<label for="filtro-categoria">Categoría</label>
+<select id="filtro-categoria">
+  <option value="" selected>Todas las categorías</option>
+  <option value="Audio">Audio</option>
+  <option value="Gaming">Gaming</option>
+  <option value="Móviles">Móviles</option>
+  <option value="Informática">Informática</option>
+  <option value="Hogar inteligente">Hogar inteligente</option>
+  <option value="TV">TV</option>
+  <option value="Otros">Otros</option>
+</select>
+<label for="filtro-precio">Precio máximo</label>
+<select id="filtro-precio">
+  <option value="" selected>Sin límite</option>
+  <option value="50">Hasta 50 €</option>
+  <option value="100">Hasta 100 €</option>
+  <option value="200">Hasta 200 €</option>
+  <option value="500">Hasta 500 €</option>
+</select>
+<button id="limpiar-filtros" class="limpiar" type="button">Limpiar filtros</button>
 </div>
+<p id="contador-resultados" class="contador" aria-live="polite"></p>
+<p class="aviso-alerta">🔔 Con «Avísame si baja» puedes pedir en Telegram que te avisemos si un producto baja del precio que ves hoy.</p>
 <div class="grid" id="productos"><p>Cargando historial…</p></div>
+<div class="mostrar-mas-wrap"><button id="mostrar-mas" class="cta secondary mostrar-mas" type="button" hidden>Mostrar más</button></div>
 </section>
 
 <section class="faq" aria-labelledby="faq-titulo">
@@ -145,6 +180,10 @@ const eur=n=>Number(n).toFixed(2).replace('.',',')+' €';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const urlSegura=u=>/^https?:\/\//i.test(u||'')?esc(u):'https://t.me/bitdrop_es';
 let catalogo=[];
+const POR_PAGINA=60;
+const MAX_BUSQUEDA=24;
+let listaFiltrada=[];
+let mostrados=0;
 const norm=s=>(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
 /* Slug identico al de motor.py: clave sin acentos ni puntuacion, guiones,
    maximo 80 caracteres y hash FNV-1a si dos productos colisionan. */
@@ -170,6 +209,46 @@ function asignarSlugs(lista){
 const ahorro=p=>p.media>0?Math.round((1-p.precio_actual/p.media)*100):0;
 function asinDe(texto){const m=texto.match(/\/dp\/([A-Z0-9]{10})/i)||texto.match(/\/gp\/product\/([A-Z0-9]{10})/i);return m?m[1].toUpperCase():null;}
 function claseVeredicto(v){return v.startsWith('espera')?' wait':(v.startsWith('pocos')?' few':'');}
+/* Categoría derivada del título por palabras clave (sin acentos, vía norm). */
+function categoriaDe(p){
+  const t=norm(p&&p.producto);
+  if(/auricular|cascos|altavoz|barra de sonido|soundbar|earbuds|airpods|freebuds|\bbuds\b|microfono/.test(t))return 'Audio';
+  if(/televisor|smart tv|\btv\b|oled|qled/.test(t))return 'TV';
+  if(/ps5|ps4|playstation|xbox|nintendo|switch|videojuego|consola|\bmando\b|gaming|gamer|\bjuegos?\b/.test(t))return 'Gaming';
+  if(/iphone|smartphone|\bmovil\b|telefono|galaxy|\bpixel\b|redmi|\bpoco\b|realme|oneplus|\bhonor\b|motorola/.test(t))return 'Móviles';
+  if(/portatil|ordenador|\bmonitor\b|teclado|raton|\bssd\b|disco duro|memoria|procesador|tarjeta grafica|impresora|tablet|ipad|macbook|chromebook|router|webcam|pendrive|placa base/.test(t))return 'Informática';
+  if(/robot aspirador|aspirador robot|bombilla|enchufe inteligente|camara de (seguridad|vigilancia)|\btimbre\b|termostato|cerradura|domotica|hogar inteligente|\becho\b|google nest/.test(t))return 'Hogar inteligente';
+  return 'Otros';
+}
+/* Clave para el payload de alerta del bot: avisa_<clave>_<centimos>. */
+function claveAlerta(p){
+  const clave=String((p&&p.clave)||'');
+  const limpia=s=>String(s||'').replace(/[^A-Za-z0-9_-]+/g,'-').replace(/^-+|-+$/g,'');
+  if(/^asin:/i.test(clave)){
+    const asin=clave.slice(5).match(/[A-Z0-9]{10}/i);
+    if(asin)return 'amazon-'+asin[0].toUpperCase();
+  }
+  if(/^pcc:/i.test(clave)){
+    const resto=limpia(clave.slice(4));
+    if(resto)return 'pcc-'+resto;
+  }
+  const url=String((p&&p.url)||'');
+  const asin=asinDe(url);
+  if(asin)return 'amazon-'+asin;
+  if(/pccomponentes/i.test(url)){
+    const m=url.split(/[?#]/)[0].replace(/\/+$/,'').match(/-(\d+)$/);
+    if(m)return 'pcc-'+m[1];
+  }
+  return limpia((p&&(p.slug||p._slug))||slugBase(claveProducto(p&&p.producto)));
+}
+function enlaceAlerta(p){
+  const centimos=Math.round(Number(p&&p.precio_actual)*100);
+  const clave=claveAlerta(p);
+  if(!clave||!Number.isFinite(centimos)||centimos<=0)return 'https://t.me/bitDrop_es_bot';
+  const payload='avisa_'+clave+'_'+centimos;
+  if(payload.length>64||!/^[A-Za-z0-9_-]+$/.test(payload))return 'https://t.me/bitDrop_es_bot';
+  return 'https://t.me/bitDrop_es_bot?start='+payload;
+}
 function grafica(p){
   const h=(p.historial||[]).filter(x=>Number(x)>0);
   if(h.length<2)return '';
@@ -188,7 +267,8 @@ function tarjeta(p){
   <p>${p.muestras} precios guardados${a>0?` · <span class="saving">${a}% por debajo de su media</span>`:''}${p.puntuacion!=null?` · <strong>Puntuación bitDrop: ${p.puntuacion}/100</strong>`:' · <strong>Puntuación bitDrop: sin datos aún</strong>'}</p>
   <p style="margin-top:14px"><a class="cta" href="${urlSegura(p.url)}" rel="nofollow sponsored noopener">Ver oferta</a>
   <a class="cta secondary" href="producto/${esc(p.slug||p._slug)}.html">Precio e historial</a></p>
-  <button class="copy" type="button" data-copiar="${esc(p.producto)}" aria-label="Copiar enlace compartible de ${esc(p.producto)}">Copiar enlace</button></article>`;
+  <button class="copy" type="button" data-copiar="${esc(p.producto)}" aria-label="Copiar enlace compartible de ${esc(p.producto)}">Copiar enlace</button>
+  <a class="copy alerta" href="${esc(enlaceAlerta(p))}" aria-label="Avísame si baja de precio: ${esc(p.producto)}">🔔 Avísame si baja</a></article>`;
 }
 const TITULO_BASE=document.title;
 const DESC_BASE=document.getElementById('meta-descripcion').getAttribute('content');
@@ -241,7 +321,9 @@ function buscar(){
     }
   }
   if(encontrados.length){
-    box.innerHTML='<p><strong>Esto es lo que sabemos de ese producto:</strong></p><div class="grid" style="margin-top:12px">'+encontrados.map(tarjeta).join('')+'</div>';
+    const total=encontrados.length;
+    const visibles=encontrados.slice(0,MAX_BUSQUEDA);
+    box.innerHTML='<p><strong>Esto es lo que sabemos de ese producto:</strong></p>'+(total>visibles.length?'<p>Mostrando los '+visibles.length+' primeros de '+total+' resultados; afina la búsqueda para ver el tuyo.</p>':'')+'<div class="grid" style="margin-top:12px">'+visibles.map(tarjeta).join('')+'</div>';
   }else{
     const asunto=encodeURIComponent('Vigilar precio: '+q.slice(0,120));
     box.innerHTML=`<p>Todavía no tenemos historial de ese producto. Nuestro motor vigila precios cada hora; pide que lo añada y aparecerá aquí con su mínimo y su media en cuanto lo veamos en oferta.</p>
@@ -249,17 +331,63 @@ function buscar(){
     <a class="cta secondary" href="mailto:?subject=${asunto}">Guardar la petición</a></p>`;
   }
 }
+function poblarTiendas(){
+  const select=document.getElementById('filtro-tienda');
+  const elegida=select.value;
+  const tiendas=[...new Set(catalogo.map(p=>p&&p.tienda).filter(Boolean))].sort((a,b)=>String(a).localeCompare(String(b),'es'));
+  select.innerHTML='<option value="">Todas las tiendas</option>';
+  for(const tienda of tiendas){
+    const opcion=document.createElement('option');
+    opcion.value=tienda;opcion.textContent=tienda;
+    select.appendChild(opcion);
+  }
+  select.value=tiendas.includes(elegida)?elegida:'';
+}
+function actualizarContadorYBoton(){
+  const total=listaFiltrada.length;
+  document.getElementById('contador-resultados').textContent=
+    total===1?'1 producto':total+' productos'+(mostrados<total?' · mostrando '+mostrados+' de '+total:'');
+  document.getElementById('mostrar-mas').hidden=mostrados>=total;
+}
 function pintarCatalogo(){
   const box=document.getElementById('productos');
-  if(!catalogo.length){box.innerHTML='<p>El motor acaba de arrancar y está reuniendo historial. Vuelve en unos días.</p>';return;}
+  if(!catalogo.length){
+    listaFiltrada=[];mostrados=0;
+    box.innerHTML='<p>El motor acaba de arrancar y está reuniendo historial. Vuelve en unos días.</p>';
+    actualizarContadorYBoton();return;
+  }
   const orden=document.getElementById('orden').value;
   const soloMinimos=document.getElementById('solo-minimos').checked;
-  const lista=catalogo.filter(p=>!soloMinimos||p.es_minimo_historico).sort((a,b)=>
+  const tienda=document.getElementById('filtro-tienda').value;
+  const categoria=document.getElementById('filtro-categoria').value;
+  const precioMax=Number(document.getElementById('filtro-precio').value)||null;
+  listaFiltrada=catalogo.filter(p=>
+    (!soloMinimos||p.es_minimo_historico)&&
+    (!tienda||p.tienda===tienda)&&
+    (!categoria||categoriaDe(p)===categoria)&&
+    (precioMax==null||Number(p.precio_actual)<=precioMax)
+  ).sort((a,b)=>
     orden==='precio'?a.precio_actual-b.precio_actual:
     orden==='puntuacion'?((b.puntuacion??-1)-(a.puntuacion??-1)):
     orden==='reciente'?String(b.actualizado).localeCompare(String(a.actualizado)):
     ahorro(b)-ahorro(a));
-  box.innerHTML=lista.length?lista.map(tarjeta).join(''):'<p>Ahora mismo ningún producto está en su mínimo histórico. Vuelve pronto: el motor revisa precios cada hora.</p>';
+  mostrados=Math.min(POR_PAGINA,listaFiltrada.length);
+  box.innerHTML=listaFiltrada.length?listaFiltrada.slice(0,mostrados).map(tarjeta).join(''):'<p>Ningún producto cumple esos filtros. Prueba a limpiarlos o a ampliar el precio máximo.</p>';
+  actualizarContadorYBoton();
+}
+function mostrarMas(){
+  const siguientes=listaFiltrada.slice(mostrados,mostrados+POR_PAGINA);
+  if(!siguientes.length)return;
+  document.getElementById('productos').insertAdjacentHTML('beforeend',siguientes.map(tarjeta).join(''));
+  mostrados+=siguientes.length;
+  actualizarContadorYBoton();
+}
+function limpiarFiltros(){
+  document.getElementById('filtro-tienda').value='';
+  document.getElementById('filtro-categoria').value='';
+  document.getElementById('filtro-precio').value='';
+  document.getElementById('solo-minimos').checked=false;
+  pintarCatalogo();
 }
 let temporizador=null;
 document.getElementById('buscar').addEventListener('click',buscar);
@@ -269,6 +397,11 @@ document.getElementById('busqueda').addEventListener('input',()=>{
 document.getElementById('busqueda').addEventListener('keydown',e=>{if(e.key==='Enter')buscar();});
 document.getElementById('orden').addEventListener('change',pintarCatalogo);
 document.getElementById('solo-minimos').addEventListener('change',pintarCatalogo);
+document.getElementById('filtro-tienda').addEventListener('change',pintarCatalogo);
+document.getElementById('filtro-categoria').addEventListener('change',pintarCatalogo);
+document.getElementById('filtro-precio').addEventListener('change',pintarCatalogo);
+document.getElementById('limpiar-filtros').addEventListener('click',limpiarFiltros);
+document.getElementById('mostrar-mas').addEventListener('click',mostrarMas);
 const qInicial=new URLSearchParams(location.search).get('q');
 if(qInicial){document.getElementById('busqueda').value=qInicial;actualizarUrlYMeta(qInicial);}
 fetch('comparador.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(datos=>{
@@ -276,12 +409,15 @@ fetch('comparador.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.js
   asignarSlugs(catalogo);
   document.getElementById('stat-productos').textContent=catalogo.length;
   document.getElementById('stat-precios').textContent=catalogo.reduce((s,p)=>s+(p.muestras||0),0);
+  poblarTiendas();
   pintarCatalogo();
   if(document.getElementById('busqueda').value.trim())buscar();
 }).catch(()=>{
   document.getElementById('stat-productos').textContent='—';
   document.getElementById('stat-precios').textContent='—';
   document.getElementById('productos').innerHTML='<p>El motor acaba de arrancar y está reuniendo historial. Mientras tanto, únete al canal de Telegram.</p>';
+  document.getElementById('contador-resultados').textContent='';
+  document.getElementById('mostrar-mas').hidden=true;
 });
 </script>
 </body>

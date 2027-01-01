@@ -1,20 +1,26 @@
 #!/usr/bin/env python3
 """Listener «Avísame si baja» de bitDrop para la Raspberry Pi.
 
-Long polling de getUpdates atendiendo SOLO callback_query cuyo
-callback_data sea ``avisa:<clave>:<precio_centimos>`` (máx. 64 bytes, el
-límite de Telegram). El bot de GitHub emitirá ese botón solo cuando
-AVISAME_ACTIVO esté activo, cosa que se hará DESPUÉS de desplegar esto.
+Long polling de getUpdates atendiendo:
+  - callback_query cuyo callback_data sea
+    ``avisa:<clave>:<precio_centimos>`` (máx. 64 bytes, el límite de
+    Telegram), el botón de las ofertas del canal;
+  - mensajes privados ``/start avisa_<clave>_<precio_centimos>``, el
+    enlace profundo del botón «🔔 Avísame si baja» de la web. En el
+    payload la clave va con guiones en vez de dos puntos:
+    ``amazon-<ASIN>``, ``pcc-<id/slug>`` o el slug del producto.
+  - ``/start`` sin payload en privado: explica cómo crear una alerta.
 
-Al tocar el botón:
+Al tocar el botón (o abrir el enlace de la web y pulsar «Iniciar»):
   - se registra la suscripción en SQLite local (user_id, clave,
     precio_objetivo = precio en el momento de tocar, título si consta en
-    el caption del mensaje);
+    el caption del mensaje; desde la web no consta y queda vacío);
   - se confirma con answerCallbackQuery y, si el usuario ya ha abierto el
     bot alguna vez, también con un sendMessage privado. Si nunca ha
     pulsado «Iniciar» en el bot, Telegram no deja escribirle (403): en ese
     caso el aviso emergente le pide abrir el bot y pulsar Iniciar, y la
-    suscripción queda guardada igualmente.
+    suscripción queda guardada igualmente. Desde la web el usuario ya
+    está en el chat privado, así que la confirmación va por sendMessage.
 
 Cada hora se cruzan las suscripciones activas con el comparador público
 (comparador.json). Si el producto exacto (ver criterio en
@@ -52,7 +58,18 @@ from comun_bitdrop import (  # noqa: E402
 log = logging.getLogger("bitdrop-avisos")
 
 MAX_CALLBACK_BYTES = 64
+MAX_PAYLOAD_START = 64  # límite del parámetro start de Telegram
 PRECIO_CENTIMOS_MAX = 10_000_000  # 100.000 €: techo de cordura
+
+# Payload de /start: solo el charset que admite Telegram en enlaces
+# profundos (A-Za-z0-9_-). La clave codificada lleva guiones en vez de
+# dos puntos; el precio va tras el ÚLTIMO '_' (la clave puede llevar
+# guiones, pero nunca '_').
+_RE_PAYLOAD_START = re.compile(r"avisa_([A-Za-z0-9][A-Za-z0-9-]*)_(\d+)")
+_RE_ASIN = re.compile(r"[A-Za-z0-9]{10}")
+_RE_RESTO_PCC = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+_RE_SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+_RE_START = re.compile(r"/start(?:@[A-Za-z0-9_]+)?(?:\s+(\S+))?\s*")
 
 
 # ───────────────────────── Funciones puras ─────────────────────────
@@ -82,6 +99,60 @@ def parsear_callback_data(datos):
     if not (0 < centimos <= PRECIO_CENTIMOS_MAX):
         return None
     return clave, centimos
+
+
+def parsear_payload_start(payload):
+    """``avisa_<clave>_<centimos>`` -> (clave, centimos) o None.
+
+    La clave codificada usa guiones en vez de dos puntos y se reconstruye:
+      - ``amazon-<ASIN>``  -> ``amazon:<ASIN>`` (ASIN de 10 caracteres)
+      - ``pcc-<id/slug>``  -> ``pcc:<resto>``
+      - cualquier otra     -> el slug tal cual (match por slug)
+
+    Un slug que empiece por ``amazon-`` sin que lo siguiente sea un ASIN
+    exacto (p. ej. ``amazon-echo-dot``) se trata como slug, no como
+    Amazon. Validación estricta: payload de máximo 64 caracteres, charset
+    de enlace profundo de Telegram, clave razonable y céntimos entre 1 y
+    PRECIO_CENTIMOS_MAX. Si algo no encaja, None y no se guarda nada.
+    """
+    if not payload or not isinstance(payload, str):
+        return None
+    if len(payload) > MAX_PAYLOAD_START:
+        return None
+    m = _RE_PAYLOAD_START.fullmatch(payload)
+    if not m:
+        return None
+    codificada, precio_txt = m.group(1), m.group(2)
+    if len(precio_txt) > 8:  # 10_000_000 tiene 8 dígitos
+        return None
+    centimos = int(precio_txt)
+    if not (1 <= centimos <= PRECIO_CENTIMOS_MAX):
+        return None
+    if codificada.startswith("amazon-"):
+        resto = codificada[len("amazon-"):]
+        if _RE_ASIN.fullmatch(resto):
+            return "amazon:" + resto.upper(), centimos
+        # No es un ASIN: puede ser un slug tipo «amazon-echo-dot».
+    elif codificada.startswith("pcc-"):
+        resto = codificada[len("pcc-"):].lower()
+        if len(resto) >= 3 and _RE_RESTO_PCC.fullmatch(resto):
+            return "pcc:" + resto, centimos
+        return None
+    slug = codificada.lower()
+    if len(slug) >= 3 and _RE_SLUG.fullmatch(slug):
+        return slug, centimos
+    return None
+
+
+def extraer_payload_start(texto):
+    """Texto de un mensaje -> payload de /start, '' si no lleva, None si
+    no es un /start. Acepta la forma ``/start@bot payload``."""
+    if not texto or not isinstance(texto, str):
+        return None
+    m = _RE_START.fullmatch(texto.strip())
+    if not m:
+        return None
+    return m.group(1) or ""
 
 
 def debe_avisar(precio_actual, precio_objetivo_centimos):
@@ -180,6 +251,56 @@ class Almacen:
 
 # ───────────────────────── Revisión de bajadas ─────────────────────────
 
+def _clave_normalizada(clave):
+    """Clave comparable: el motor guarda ``asin:<ASIN>`` en el comparador
+    y las suscripciones ``amazon:<ASIN>``; se unifican a ``amazon:``."""
+    clave = (clave or "").strip().lower()
+    if clave.startswith("asin:"):
+        return "amazon:" + clave[len("asin:"):]
+    return clave
+
+
+def buscar_para_suscripcion(productos, clave, titulo=None):
+    """Producto exacto para una suscripción: (producto, metodo).
+
+    Primero la ``clave`` que el motor publica en comparador.json
+    (``asin:``/``pcc:<slug>``/título normalizado), que es lo que permite
+    que una alerta ``pcc:<slug>`` creada desde la web encuentre su
+    producto aunque la URL del comparador no lleve el id numérico que
+    extrae comun_bitdrop. Una suscripción ``pcc:<id numérico>`` (botón
+    del canal) también casa con la clave ``pcc:<slug>-<id>`` del motor.
+    Después, el slug (incluida la forma con guiones de la clave, por si
+    un slug empezara por ``pcc-``) y por último el criterio conservador
+    de comun_bitdrop (URL/título). Si un criterio da varios candidatos,
+    no se empareja: ante la duda, no se avisa.
+    """
+    buscada = _clave_normalizada(clave)
+    if buscada:
+        candidatos = [
+            p for p in productos
+            if _clave_normalizada(p.get("clave")) == buscada
+        ]
+        if not candidatos and re.fullmatch(r"pcc:\d+", buscada):
+            sufijo = "-" + buscada[len("pcc:"):]
+            candidatos = [
+                p for p in productos
+                if _clave_normalizada(p.get("clave")).startswith("pcc:")
+                and _clave_normalizada(p.get("clave")).endswith(sufijo)
+            ]
+        if len(candidatos) == 1:
+            return candidatos[0], "clave_comparador"
+        if len(candidatos) > 1:
+            return None, "clave_ambigua"
+        slugs = {buscada, buscada.replace(":", "-")}
+        candidatos = [p for p in productos
+                      if (p.get("slug") or "") in slugs]
+        if len(candidatos) == 1:
+            return candidatos[0], "slug"
+        if len(candidatos) > 1:
+            return None, "slug_ambiguo"
+    return buscar_producto_exacto(productos, clave=clave, titulo=titulo)
+
+
 def revisar_bajadas(almacen, cliente, comparador_url, web_base=WEB_BASE_DEFECTO,
                     dry_run=False):
     """Cruza suscripciones activas con el comparador. Devuelve nº de avisos."""
@@ -190,7 +311,7 @@ def revisar_bajadas(almacen, cliente, comparador_url, web_base=WEB_BASE_DEFECTO,
     productos = descargar_comparador(comparador_url)
     avisos = 0
     for sub in suscripciones:
-        producto, metodo = buscar_producto_exacto(
+        producto, metodo = buscar_para_suscripcion(
             productos, clave=sub["clave"], titulo=sub["titulo"])
         if producto is None:
             log.info("Sin coincidencia exacta para %s (%s); se espera.",
@@ -310,12 +431,80 @@ def atender_callback(cliente, almacen, callback, username_bot=None):
              user_id, clave, formatear_precio(centimos))
 
 
+TEXTO_START_SIN_PAYLOAD = (
+    "🔔 Para crear una alerta, toca «Avísame si baja» en una oferta del "
+    "canal o en la ficha de un producto de la web de bitDrop.\n"
+    "Al abrir este bot y pulsar «Iniciar», la alerta queda guardada y te "
+    "avisaré aquí si el precio baja."
+)
+TEXTO_START_INVALIDO = (
+    "No he podido crear esa alerta: el enlace no es válido.\n"
+    "Créala desde el botón «🔔 Avísame si baja» de una oferta del canal "
+    "o de la ficha del producto en la web."
+)
+
+
+def atender_start(cliente, almacen, mensaje, modo_prueba_start=False):
+    """Atiende /start en chat privado (producción).
+
+    - ``/start avisa_<clave>_<centimos>`` (botón de la web): guarda la
+      suscripción con título vacío y confirma por privado igual que el
+      callback del canal.
+    - ``/start`` sin payload: explica en dos líneas cómo crear la alerta
+      (en modo prueba, en su lugar manda el botón de prueba).
+    - Payload inválido: no guarda nada y lo dice.
+    Fuera de un chat privado, o si no es un /start, no hace nada.
+    """
+    chat = mensaje.get("chat") or {}
+    if chat.get("type") != "private" or not chat.get("id"):
+        return
+    payload = extraer_payload_start(mensaje.get("text"))
+    if payload is None:
+        return
+    chat_id = chat["id"]
+    if not payload:
+        if modo_prueba_start:
+            atender_start_prueba(cliente, mensaje)
+            return
+        cliente.llamar("sendMessage", {
+            "chat_id": chat_id,
+            "text": TEXTO_START_SIN_PAYLOAD,
+            "disable_web_page_preview": True,
+        })
+        return
+    datos = parsear_payload_start(payload)
+    if datos is None:
+        log.info("Payload /start inválido descartado (sin guardar).")
+        cliente.llamar("sendMessage", {
+            "chat_id": chat_id,
+            "text": TEXTO_START_INVALIDO,
+            "disable_web_page_preview": True,
+        })
+        return
+    clave, centimos = datos
+    user_id = (mensaje.get("from") or {}).get("id") or chat_id
+    almacen.guardar_suscripcion(
+        user_id, clave, None, centimos,
+        message_id=mensaje.get("message_id"), chat_id=chat_id)
+    cliente.llamar("sendMessage", {
+        "chat_id": chat_id,
+        "text": (
+            "✅ Te avisaré si baja de %s.\n"
+            "Reviso el comparador de bitDrop cada hora; el aviso puede "
+            "tardar un poco desde que baje en la tienda."
+            % formatear_precio(centimos)),
+        "disable_web_page_preview": True,
+    })
+    log.info("Suscripción guardada desde la web: user_id=%s clave=%s "
+             "objetivo=%s.", user_id, clave, formatear_precio(centimos))
+
+
 def atender_start_prueba(cliente, mensaje):
     """SOLO para la prueba de instalación (--modo-prueba-start).
 
-    Responde a /start en privado con un botón de prueba, para comprobar
-    el circuito completo sin publicar nada en el canal. En producción no
-    se usa: el listener atiende solo callback_query.
+    Responde a /start SIN payload en privado con un botón de prueba, para
+    comprobar el circuito completo sin publicar nada en el canal. Con
+    payload, /start se atiende como en producción también en modo prueba.
     """
     chat_id = (mensaje.get("chat") or {}).get("id")
     if not chat_id or (mensaje.get("chat") or {}).get("type") != "private":
@@ -337,9 +526,9 @@ def bucle(cliente, almacen, args, username_bot=None):
     offset = almacen.leer_offset()
     ultima_revision = 0.0
     espera = 5
-    tipos = ["callback_query"]
-    if args.modo_prueba_start:
-        tipos.append("message")
+    # message siempre: el /start con payload del botón de la web es de
+    # producción. Solo se atiende /start en privado; el resto se descarta.
+    tipos = ["callback_query", "message"]
     log.info("Listener en marcha (offset=%s, prueba_start=%s).",
              offset, args.modo_prueba_start)
     while True:
@@ -377,10 +566,9 @@ def bucle(cliente, almacen, args, username_bot=None):
                 if "callback_query" in update:
                     atender_callback(cliente, almacen,
                                      update["callback_query"], username_bot)
-                elif args.modo_prueba_start and "message" in update:
-                    texto = (update["message"].get("text") or "").strip()
-                    if texto.startswith("/start"):
-                        atender_start_prueba(cliente, update["message"])
+                elif "message" in update:
+                    atender_start(cliente, almacen, update["message"],
+                                  modo_prueba_start=args.modo_prueba_start)
             except Exception as e:
                 log.warning("Error atendiendo update %s: %s",
                             update.get("update_id"), e)
@@ -404,8 +592,9 @@ def main(argv=None):
     parser.add_argument("--dry-run", action="store_true",
                         help="Con --solo-revision: no envía avisos.")
     parser.add_argument("--modo-prueba-start", action="store_true",
-                        help="SOLO instalación: responde a /start con un "
-                             "botón de prueba. No usar en producción.")
+                        help="SOLO instalación: responde a /start sin "
+                             "payload con un botón de prueba en vez de la "
+                             "explicación. No usar en producción.")
     args = parser.parse_args(argv)
 
     logging.basicConfig(

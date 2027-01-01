@@ -64,8 +64,18 @@ a{color:var(--accent2)}
 .guias-grid .card{display:block;text-decoration:none;color:var(--text)}
 .guias-grid .card:hover{border-color:#35507a}
 .guias-grid .ir{color:var(--accent2);font-weight:800;display:inline-block;margin-top:12px}
-.banner-reyes{display:block;background:linear-gradient(90deg,#3a2a05,#0f2e2a);border:1px solid var(--accent);border-radius:18px;padding:18px 20px;margin-top:22px;color:var(--text);text-decoration:none;font-weight:800;font-size:18px;line-height:1.4}
-.banner-reyes:hover{border-color:var(--accent2)}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.buscador-hero{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px;max-width:680px}
+.buscador-hero input{flex:1 1 240px;min-width:0;padding:14px 16px;border-radius:999px;border:1px solid #35507a;background:#0b1220;color:var(--text);font-size:16px;font-family:inherit}
+.buscador-hero button{flex:0 1 auto;margin-top:0;border:0;cursor:pointer;font-size:16px;font-family:inherit}
+.buscador-hero input:focus-visible,.buscador-hero button:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+.deal{display:flex;flex-direction:column}
+.deal .ahorro{color:var(--accent2);font-weight:800}
+.deal .meta{margin-top:6px}
+.deal .ver-oferta{margin-top:auto;padding-top:16px}
+.deal .ver-oferta .cta{margin-top:0}
+.aviso-afiliado{color:var(--muted);line-height:1.6;margin:8px 0 0;max-width:680px;font-size:14px}
+@media (max-width:560px){.buscador-hero button{flex:1 1 100%}}
 .numeros{margin-top:8px}
 .numeros-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px;margin-top:22px}
 .numeros .dato{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:20px}
@@ -91,9 +101,12 @@ a{color:var(--accent2)}
 <a class="cta secondary" href="https://bsky.app/profile/bitdrop.bsky.social">Seguir en Bluesky</a>
 <a class="cta secondary" href="comparador.html">¿Es buen precio?</a>
 </nav>
+<form class="buscador-hero" action="comparador.html" method="get" role="search">
+<label class="visually-hidden" for="buscador-hero-q">Pega un enlace o busca un producto</label>
+<input id="buscador-hero-q" name="q" type="search" autocomplete="off" placeholder="Pega un enlace o busca un producto">
+<button class="cta" type="submit">Comprobar precio</button>
+</form>
 </header>
-<a class="banner-reyes" id="banner-reyes" href="guia/rebajas-enero.html">👑 Reyes a última hora → precios vistos hoy, semáforo de entrega y mesa de ayuda</a>
-<script>if(new Date()>new Date('2027-01-06T23:59:59')){var b=document.getElementById('banner-reyes');if(b)b.remove();}</script>
 
 <section class="hub" aria-labelledby="indice-titulo">
 <h2 id="indice-titulo">Todo bitDrop, en un vistazo</h2>
@@ -118,6 +131,7 @@ a{color:var(--accent2)}
 
 <section aria-labelledby="ofertas-titulo">
 <h2 id="ofertas-titulo">Últimos chollos publicados</h2>
+<p class="aviso-afiliado">Enlaces de afiliado: si compras a través de ellos, bitDrop puede recibir una comisión sin coste extra para ti. Comprueba siempre el precio final en la tienda.</p>
 <div class="grid" id="ofertas" aria-live="polite"><p>Cargando ofertas…</p></div>
 </section>
 
@@ -160,17 +174,24 @@ a{color:var(--accent2)}
 <script>
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const urlSegura=u=>/^https?:\/\//i.test(u||'')?esc(u):'https://t.me/bitdrop_es';
+const eur=n=>Number(n).toFixed(2).replace('.',',')+' €';
 fetch('ofertas.json').then(r=>{if(!r.ok)throw new Error(r.status);return r.json();}).then(ofertas=>{
   const box=document.getElementById('ofertas');
-  if(!ofertas.length){box.innerHTML='<p>Pronto publicaremos aquí los últimos chollos. Mientras tanto, únete al canal de Telegram.</p>';return;}
-  box.innerHTML=ofertas.map(o=>`<article class="card deal">
+  if(!Array.isArray(ofertas)||!ofertas.length){box.innerHTML='<p>Pronto publicaremos aquí los últimos chollos. Mientras tanto, únete al canal de Telegram.</p>';return;}
+  box.innerHTML=ofertas.slice(0,6).map(o=>{
+    const precio=Number(o.precio),anterior=Number(o.precio_anterior),descuento=Number(o.descuento);
+    const hayAnterior=Number.isFinite(anterior)&&anterior>0;
+    const ahorro=hayAnterior&&Number.isFinite(precio)&&anterior>precio?anterior-precio:null;
+    const meta=[o.tienda,o.fecha].filter(Boolean).map(esc).join(' · ');
+    return `<article class="card deal">
     ${o.imagen?`<img src="${urlSegura(o.imagen)}" alt="${esc(o.titulo)}" loading="lazy">`:''}
-    <p><span class="badge">-${Math.round(o.descuento)}%</span></p>
+    ${Number.isFinite(descuento)&&descuento>0?`<p><span class="badge">-${Math.round(descuento)}%</span></p>`:''}
     <h3>${esc(o.titulo)}</h3>
-    <p><span class="price">${Number(o.precio).toFixed(2).replace('.',',')} €</span><span class="old">${Number(o.precio_anterior).toFixed(2).replace('.',',')} €</span></p>
-    <p>${esc(o.tienda)} · ${esc(o.fecha)}</p>
-    <p style="margin-top:14px"><a class="cta" href="${urlSegura(o.enlace)}" rel="nofollow sponsored noopener">Ver oferta</a></p>
-  </article>`).join('');
+    <p><span class="price">${eur(precio)}</span>${hayAnterior?`<span class="old">${eur(anterior)}</span>`:''}</p>
+    ${ahorro!=null?`<p class="ahorro">Ahorras ${eur(ahorro)}</p>`:''}
+    ${meta?`<p class="meta">${meta}</p>`:''}
+    <p class="ver-oferta"><a class="cta" href="${urlSegura(o.enlace)}" rel="nofollow sponsored noopener">Ver oferta${o.tienda?' en '+esc(o.tienda):''}</a></p>
+  </article>`;}).join('');
 }).catch(()=>{document.getElementById('ofertas').innerHTML='<p>Únete al canal de Telegram para ver los últimos chollos.</p>';});
 </script>
 <script>

@@ -60,6 +60,9 @@ REINTENTOS = 3
 ESPERAS = (2, 5, 10)  # segundos entre reintentos
 SITIO = "https://tarasnk3.github.io/bitdrop-web/"
 TELEGRAM = "https://t.me/bitdrop_es"
+# Bot de alertas «Avísame si baja»: el boton de la ficha de producto
+# enlaza aqui con ?start=avisa_<clave>_<centimos> (ver enlace_avisa).
+BOT_TELEGRAM = "https://t.me/bitDrop_es_bot"
 # Enlaces de invitacion por fuente (medicion de suscriptores, 2026-12-29).
 TELEGRAM_COMPARADOR = "https://t.me/+W1N7kF4DdyQyYWQ0"
 TELEGRAM_GUIAS = "https://t.me/+ZzpTSQPT1sVjMGU0"
@@ -534,6 +537,45 @@ def _grafica_svg(historial):
     )
 
 
+def enlace_avisa(p):
+    """Enlace del boton «Avísame si baja»: (url, con_payload).
+
+    Codificacion del payload de /start (la misma que parsea el listener
+    de la Pi): ``avisa_<clave>_<centimos>`` con guiones en vez de dos
+    puntos: ``asin:<ASIN>`` -> ``amazon-<ASIN>``, ``pcc:<resto>`` ->
+    ``pcc-<resto>`` y, si la clave es el titulo normalizado, el slug.
+    Solo se incluye payload si cabe en los 64 caracteres de Telegram, el
+    charset es el de enlace profundo (A-Za-z0-9_-) y el precio entra en
+    el rango que acepta el listener (1..10_000_000 centimos); si no,
+    enlace al bot sin payload, que explica como crear la alerta.
+    """
+    clave = (p.get("clave") or "").strip()
+    if not clave:
+        # Productos construidos fuera de generar_comparador: se deriva la
+        # clave de la URL como haria clave_producto; sin id, slug.
+        clave = id_externo(p.get("url")) or ""
+    if clave.startswith("asin:") or clave.startswith("amazon:"):
+        resto = clave.split(":", 1)[1]
+        codificada = "amazon-" + resto
+        clave_valida = bool(re.fullmatch(r"[A-Za-z0-9]{10}", resto))
+    elif clave.startswith("pcc:"):
+        resto = clave[len("pcc:"):]
+        codificada = "pcc-" + resto
+        clave_valida = len(resto) >= 3 and bool(
+            re.fullmatch(r"[A-Za-z0-9]+(?:-[A-Za-z0-9]+)*", resto))
+    else:
+        codificada = p.get("slug") or ""
+        clave_valida = len(codificada) >= 3 and bool(
+            re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", codificada))
+    actual = p.get("precio_actual")
+    centimos = int(round(float(actual) * 100)) if _precio_valido(actual) else 0
+    payload = f"avisa_{codificada}_{centimos}"
+    if (clave_valida and 1 <= centimos <= 10_000_000 and len(payload) <= 64
+            and re.fullmatch(r"[A-Za-z0-9_-]+", payload)):
+        return f"{BOT_TELEGRAM}?start={payload}", True
+    return BOT_TELEGRAM, False
+
+
 def pagina_producto(p):
     """HTML estatico de un producto: precio hoy, minimo y veredicto."""
     nombre = titulo_visible(p.get("producto", "Producto"))
@@ -583,6 +625,21 @@ def pagina_producto(p):
         .replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
     )
 
+    url_avisa, avisa_con_payload = enlace_avisa(p)
+    boton_avisa = (
+        f'<a class="cta secondary" href="{esc(url_avisa, quote=True)}" '
+        'rel="noopener">🔔 Avísame si baja</a>'
+    )
+    if avisa_con_payload:
+        linea_avisa = (
+            "Al pulsar «Iniciar» en el bot queda creada la alerta: te "
+            f"avisaremos si baja de {formato_eur(actual)}."
+        )
+    else:
+        linea_avisa = (
+            "Abre el bot y pulsa «Iniciar»: te explicará cómo crear la "
+            "alerta de bajada de este producto."
+        )
     if enlace:
         rel = "nofollow sponsored noopener" if afiliado else "nofollow noopener"
         aviso = (
@@ -592,13 +649,17 @@ def pagina_producto(p):
         ) + "Precio sujeto a cambios; comprueba el precio final en la tienda."
         boton = (
             f'<p style="margin-top:18px"><a class="cta" href="{esc(enlace, quote=True)}" '
-            f'rel="{rel}">Ver oferta{(" en " + esc(tienda)) if tienda else ""}</a></p>'
+            f'rel="{rel}">Ver oferta{(" en " + esc(tienda)) if tienda else ""}</a> '
+            f"{boton_avisa}</p>"
+            f'<p class="aviso">{esc(linea_avisa)}</p>'
             f'<p class="aviso">{esc(aviso)}</p>'
         )
     else:
         boton = (
             '<p class="aviso">Precio sujeto a cambios. Ahora mismo no tenemos '
             "un enlace directo válido a la tienda.</p>"
+            f'<p style="margin-top:18px">{boton_avisa}</p>'
+            f'<p class="aviso">{esc(linea_avisa)}</p>'
         )
 
     minimo_html = (
@@ -1014,6 +1075,10 @@ def generar_comparador(con):
         media = round(statistics.mean(precios), 2)
         productos.append({
             "producto": titulo,
+            # Clave de agrupacion (asin:/pcc:/titulo normalizado): la usa
+            # el boton «Avísame si baja» de la ficha y el listener de la
+            # Pi para casar la suscripcion con este producto exacto.
+            "clave": clave,
             "tienda": tienda,
             "url": url,
             "precio_actual": actual,

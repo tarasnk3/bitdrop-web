@@ -79,6 +79,160 @@ class TestParseoCallback(unittest.TestCase):
                          (clave, 9999))
 
 
+class ClienteFalso:
+    """Registra las llamadas a la Bot API sin red."""
+
+    def __init__(self):
+        self.llamadas = []
+
+    def llamar(self, metodo, parametros=None, timeout=None):
+        self.llamadas.append((metodo, parametros or {}))
+        return {}
+
+    def textos(self):
+        return [p.get("text", "") for m, p in self.llamadas
+                if m == "sendMessage"]
+
+
+def mensaje_start(texto, tipo_chat="private", user_id=111):
+    return {
+        "message_id": 7,
+        "text": texto,
+        "from": {"id": user_id},
+        "chat": {"id": user_id, "type": tipo_chat},
+    }
+
+
+class TestPayloadStart(unittest.TestCase):
+    def setUp(self):
+        self.cliente = ClienteFalso()
+        self.almacen = listener_avisa.Almacen(":memory:")
+
+    def activas(self):
+        return self.almacen.activas()
+
+    def test_parseo_valido_amazon_pcc_y_slug(self):
+        self.assertEqual(
+            listener_avisa.parsear_payload_start(
+                "avisa_amazon-B0EJEMPLO1_9999"),
+            ("amazon:B0EJEMPLO1", 9999))
+        self.assertEqual(
+            listener_avisa.parsear_payload_start(
+                "avisa_pcc-auriculares-x200-123456_2599"),
+            ("pcc:auriculares-x200-123456", 2599))
+        self.assertEqual(
+            listener_avisa.parsear_payload_start(
+                "avisa_auriculares-ejemplo-x200_4999"),
+            ("auriculares-ejemplo-x200", 4999))
+        # Slug que empieza por amazon- sin ASIN detras: es slug.
+        self.assertEqual(
+            listener_avisa.parsear_payload_start("avisa_amazon-echo-dot_3999"),
+            ("amazon-echo-dot", 3999))
+
+    def test_start_valido_amazon_guarda_y_confirma(self):
+        listener_avisa.atender_start(
+            self.cliente, self.almacen,
+            mensaje_start("/start avisa_amazon-B0EJEMPLO1_9999"))
+        subs = self.activas()
+        self.assertEqual(len(subs), 1)
+        self.assertEqual(subs[0]["clave"], "amazon:B0EJEMPLO1")
+        self.assertEqual(subs[0]["precio_objetivo_centimos"], 9999)
+        self.assertIsNone(subs[0]["titulo"])
+        self.assertIn("✅ Te avisaré si baja de 99.99 €",
+                      self.cliente.textos()[0])
+
+    def test_start_valido_slug_guarda_por_slug(self):
+        listener_avisa.atender_start(
+            self.cliente, self.almacen,
+            mensaje_start("/start avisa_auriculares-ejemplo-x200_4999"))
+        subs = self.activas()
+        self.assertEqual(len(subs), 1)
+        self.assertEqual(subs[0]["clave"], "auriculares-ejemplo-x200")
+        self.assertEqual(subs[0]["precio_objetivo_centimos"], 4999)
+        self.assertIn("✅ Te avisaré si baja de 49.99 €",
+                      self.cliente.textos()[0])
+
+    def test_start_valido_pcc_guarda_clave_reconstruida(self):
+        listener_avisa.atender_start(
+            self.cliente, self.almacen,
+            mensaje_start("/start avisa_pcc-auriculares-x200-123456_2599"))
+        subs = self.activas()
+        self.assertEqual(len(subs), 1)
+        self.assertEqual(subs[0]["clave"], "pcc:auriculares-x200-123456")
+
+    def test_start_invalido_no_guarda_nada(self):
+        invalidos = (
+            "/start avisa_amazon-B0EJEMPLO1_0",          # centimos 0
+            "/start avisa_amazon-B0EJEMPLO1_10000001",   # sobre el techo
+            "/start avisa_amazon-B0EJEMPLO1_abc",        # no numerico
+            "/start avisa_amazon-B0EJEMPLO1",            # sin precio
+            "/start avisa__9999",                        # sin clave
+            "/start avisa_pcc-_9999",                    # pcc sin resto
+            "/start avisa_clave/con/barras_9999",        # charset
+            "/start avisa_clave.con.puntos_9999",        # charset
+            "/start otro_payload_9999",                  # otro prefijo
+            "/start avisa_" + "a" * 60 + "_9999",        # > 64 caracteres
+        )
+        for texto in invalidos:
+            listener_avisa.atender_start(
+                self.cliente, self.almacen, mensaje_start(texto))
+            self.assertEqual(len(self.activas()), 0, texto)
+
+    def test_start_sin_payload_responde_dos_lineas_y_no_guarda(self):
+        listener_avisa.atender_start(
+            self.cliente, self.almacen, mensaje_start("/start"))
+        self.assertEqual(len(self.activas()), 0)
+        textos = self.cliente.textos()
+        self.assertEqual(len(textos), 1)
+        self.assertEqual(textos[0].count("\n"), 1)  # dos lineas
+        self.assertIn("canal", textos[0])
+        self.assertIn("web", textos[0])
+
+    def test_start_fuera_de_privado_o_no_start_se_ignora(self):
+        listener_avisa.atender_start(
+            self.cliente, self.almacen,
+            mensaje_start("/start avisa_amazon-B0EJEMPLO1_9999",
+                          tipo_chat="group"))
+        listener_avisa.atender_start(
+            self.cliente, self.almacen, mensaje_start("hola"))
+        self.assertEqual(len(self.activas()), 0)
+        self.assertEqual(self.cliente.llamadas, [])
+
+    def test_modo_prueba_sin_payload_manda_boton_prueba(self):
+        listener_avisa.atender_start(
+            self.cliente, self.almacen, mensaje_start("/start"),
+            modo_prueba_start=True)
+        self.assertEqual(len(self.activas()), 0)
+        parametros = self.cliente.llamadas[0][1]
+        boton = parametros["reply_markup"]["inline_keyboard"][0][0]
+        self.assertEqual(boton["callback_data"],
+                         "avisa:amazon:PRUEBA0000:9999")
+
+    def test_buscar_para_suscripcion_por_clave_del_comparador(self):
+        # El motor publica clave asin:/pcc:<slug>; la suscripcion web es
+        # amazon:/pcc:<slug> y debe casar aunque la URL no lleve el id.
+        p_amazon = producto(clave="asin:B0EJEMPLO1",
+                            url="https://www.chollometro.com/o/1")
+        encontrado, metodo = listener_avisa.buscar_para_suscripcion(
+            [p_amazon], clave="amazon:B0EJEMPLO1")
+        self.assertIs(encontrado, p_amazon)
+        self.assertEqual(metodo, "clave_comparador")
+        p_pcc = producto(clave="pcc:auriculares-x200-123456",
+                         url="https://www.chollometro.com/o/2")
+        encontrado, _ = listener_avisa.buscar_para_suscripcion(
+            [p_pcc], clave="pcc:auriculares-x200-123456")
+        self.assertIs(encontrado, p_pcc)
+        # Suscripcion del canal pcc:<id> contra clave pcc:<slug>-<id>.
+        encontrado, _ = listener_avisa.buscar_para_suscripcion(
+            [p_pcc], clave="pcc:123456")
+        self.assertIs(encontrado, p_pcc)
+        # Slug tal cual.
+        encontrado, metodo = listener_avisa.buscar_para_suscripcion(
+            [producto()], clave="auriculares-ejemplo-x200")
+        self.assertIsNotNone(encontrado)
+        self.assertEqual(metodo, "slug")
+
+
 class TestDebeAvisar(unittest.TestCase):
     def test_bajada(self):
         self.assertTrue(listener_avisa.debe_avisar(89.99, 9999))
