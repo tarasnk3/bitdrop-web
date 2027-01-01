@@ -1,6 +1,66 @@
 {
- "generado": "2027-01-01T20:17:02.631526+00:00",
+ "generado": "2027-01-01T21:17:02.512952+00:00",
  "productos": [
+  {
+   "producto": "AKG N9 Hybrid Auriculares Over-Ear con Cancelación de Ruido",
+   "clave": "akg n9 hybrid auriculares over ear con cancelacion de ruido",
+   "tienda": "bixoto",
+   "url": "https://www.chollometro.com/ofertas/akg-n9-hybrid-auriculares-over-ear-con-cancelacion-de-ruido-2139583",
+   "precio_actual": 151.5,
+   "minimo": 151.5,
+   "maximo": 151.5,
+   "media": 151.5,
+   "muestras": 1,
+   "historial": [
+    151.5
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 21:17:02",
+   "slug": "akg-n9-hybrid-auriculares-over-ear-con-cancelacion-de-ruido"
+  },
+  {
+   "producto": "HP 6QN28AB19 Impresora Láser Blanco, Doble Cara, 43ppm, USB, Ethernet, Pantalla Color Caja Abierta",
+   "clave": "hp 6qn28ab19 impresora laser blanco doble cara 43ppm usb ethernet pantalla color caja abierta",
+   "tienda": "Outlet PC",
+   "url": "https://www.chollometro.com/ofertas/hp-6qn28ab19-impresora-laser-blanco-doble-cara-43ppm-usb-ethernet-pantalla-color-caja-abierta-2139587",
+   "precio_actual": 414.99,
+   "minimo": 414.99,
+   "maximo": 414.99,
+   "media": 414.99,
+   "muestras": 1,
+   "historial": [
+    414.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 21:17:02",
+   "slug": "hp-6qn28ab19-impresora-laser-blanco-doble-cara-43ppm-usb-ethernet-pantalla-color"
+  },
+  {
+   "producto": "Victory Heat Rally: Champion Edition (Nintendo Switch, Físico) | Descuento con Cupón",
+   "clave": "victory heat rally champion edition nintendo switch fisico descuento con cupon",
+   "tienda": "AliExpress",
+   "url": "https://www.chollometro.com/ofertas/victory-heat-rally-champion-edition-nintendo-switch-fisico-descuento-con-cupon-2139590",
+   "precio_actual": 16.04,
+   "minimo": 16.04,
+   "maximo": 16.04,
+   "media": 16.04,
+   "muestras": 1,
+   "historial": [
+    16.04
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 21:17:02",
+   "slug": "victory-heat-rally-champion-edition-nintendo-switch-fisico-descuento-con-cupon"
+  },
   {
    "producto": "Turtle Beach Afterglow Wave Cascos RGB con cable, Nintendo Switch 2 - 2 Colores ( Negro o Azul )",
    "clave": "turtle beach afterglow wave cascos rgb con cable nintendo switch 2 2 colores negro o azul",
