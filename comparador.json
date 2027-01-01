@@ -1,6 +1,126 @@
 {
- "generado": "2027-01-01T18:55:31.617887+00:00",
+ "generado": "2027-01-01T19:17:02.572570+00:00",
  "productos": [
+  {
+   "producto": "Apple AirPods Pro 3 | Cancelación activa de ruido 2x, sensor de frecuencia cardíaca, Live Translation, Chip",
+   "clave": "apple airpods pro 3 cancelacion activa de ruido 2x sensor de frecuencia cardiaca live translation chip",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/apple-airpods-pro-3-por-cancelacion-activa-de-ruido-2x-sensor-de-frecuencia-cardiaca-live-translation-chip-h2-e-ip57-2139431",
+   "precio_actual": 199.0,
+   "minimo": 199.0,
+   "maximo": 199.0,
+   "media": 199.0,
+   "muestras": 1,
+   "historial": [
+    199.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 19:17:02",
+   "slug": "apple-airpods-pro-3-cancelacion-activa-de-ruido-2x-sensor-de-frecuencia-cardiaca"
+  },
+  {
+   "producto": "JBL Cinema SB 550 Barra de Sonido de 3.1 canales con subwoofer de 130 cm incorporado para graves profundos y",
+   "clave": "jbl cinema sb 550 barra de sonido de 3 1 canales con subwoofer de 130 cm incorporado para graves profundos y",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/jbl-cinema-sb-550-barra-de-sonido-de-31-canales-con-subwoofer-de-130-cm-incorporado-para-graves-profundos-y-250-vatios-de-potente-dolby-2139435",
+   "precio_actual": 150.34,
+   "minimo": 150.34,
+   "maximo": 150.34,
+   "media": 150.34,
+   "muestras": 1,
+   "historial": [
+    150.34
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 19:17:02",
+   "slug": "jbl-cinema-sb-550-barra-de-sonido-de-3-1-canales-con-subwoofer-de-130-cm-incorpo"
+  },
+  {
+   "producto": "Micrófono Lavalier inalámbrico para iPhone, iPad, teléfono Android, Paquete de 2 Mini micrófonos con",
+   "clave": "microfono lavalier inalambrico para iphone ipad telefono android paquete de 2 mini microfonos con",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/microfono-lavalier-inalambrico-para-iphone-ipad-telefono-android-paquete-de-2-mini-microfonos-con-reduccion-de-ruido-2en1-2139440",
+   "precio_actual": 17.99,
+   "minimo": 17.99,
+   "maximo": 17.99,
+   "media": 17.99,
+   "muestras": 1,
+   "historial": [
+    17.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 19:17:02",
+   "slug": "microfono-lavalier-inalambrico-para-iphone-ipad-telefono-android-paquete-de-2-mi"
+  },
+  {
+   "producto": "Monster Hunter PS4 Combo Pack \"Icons\". Carcasa rígida",
+   "clave": "monster hunter ps4 combo pack icons carcasa rigida",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/monster-hunter-ps4-combo-pack-icons-carcasa-rigida-2139425",
+   "precio_actual": 6.99,
+   "minimo": 6.99,
+   "maximo": 6.99,
+   "media": 6.99,
+   "muestras": 1,
+   "historial": [
+    6.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 19:17:02",
+   "slug": "monster-hunter-ps4-combo-pack-icons-carcasa-rigida"
+  },
+  {
+   "producto": "Octopath Traveler II switch 2 (game key card)",
+   "clave": "octopath traveler ii switch 2 game key card",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/octopath-traveler-ii-switch-2-2139448",
+   "precio_actual": 29.99,
+   "minimo": 29.99,
+   "maximo": 29.99,
+   "media": 29.99,
+   "muestras": 1,
+   "historial": [
+    29.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 19:17:02",
+   "slug": "octopath-traveler-ii-switch-2-game-key-card"
+  },
+  {
+   "producto": "TV QLED 65\" - Hisense 65S7S, UHD 4K, Canvas TV, Quad Core MT9618, Hi-Matte Display,UltraSlim,Modo Juego,Modo",
+   "clave": "tv qled 65 hisense 65s7s uhd 4k canvas tv quad core mt9618 hi matte display ultraslim modo juego modo",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/tv-qled-65-hisense-65s7s-uhd-4k-canvas-tv-quad-core-mt9618-hi-matte-displayultraslimmodo-juegomodo-arte-anti-reflejogris-carbon-2139438",
+   "precio_actual": 999.0,
+   "minimo": 999.0,
+   "maximo": 999.0,
+   "media": 999.0,
+   "muestras": 1,
+   "historial": [
+    999.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 19:17:02",
+   "slug": "tv-qled-65-hisense-65s7s-uhd-4k-canvas-tv-quad-core-mt9618-hi-matte-display-ultr"
+  },
   {
    "producto": "Adaptador PLC - TP-Link AV600 Kit Nano Powerline, 500Mbps",
    "clave": "adaptador plc tp link av600 kit nano powerline 500mbps",
