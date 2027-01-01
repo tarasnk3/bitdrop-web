@@ -1,6 +1,82 @@
 {
- "generado": "2027-01-01T09:17:02.614230+00:00",
+ "generado": "2027-01-01T10:17:02.042360+00:00",
  "productos": [
+  {
+   "producto": "Corsair iCUE Link TITAN II 360 RX RGB - Refrigeración líquida 360mm, Incluye Corsair System Hub, Intel/AMD",
+   "tienda": "Neobyte",
+   "url": "https://www.chollometro.com/ofertas/corsair-icue-link-titan-ii-360-rx-rgb-refrigeracion-liquida-360mm-incluye-corsair-system-hub-intelamd-negro-2138740",
+   "precio_actual": 144.9,
+   "minimo": 144.9,
+   "maximo": 144.9,
+   "media": 144.9,
+   "muestras": 1,
+   "historial": [
+    144.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 10:17:01",
+   "slug": "corsair-icue-link-titan-ii-360-rx-rgb-refrigeracion-liquida-360mm-incluye-corsai"
+  },
+  {
+   "producto": "Figura Izuku Midoriya My Hero Academia – The Amazing Heroes – Plus 11cm",
+   "tienda": "",
+   "url": "https://www.chollometro.com/ofertas/figura-izuku-midoriya-my-hero-academia-the-amazing-heroes-plus-11cm-2138733",
+   "precio_actual": 24.43,
+   "minimo": 24.43,
+   "maximo": 24.43,
+   "media": 24.43,
+   "muestras": 1,
+   "historial": [
+    24.43
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 10:17:01",
+   "slug": "figura-izuku-midoriya-my-hero-academia-the-amazing-heroes-plus-11cm"
+  },
+  {
+   "producto": "Nilox 5 pro",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/nilox-5-pro-2138716",
+   "precio_actual": 479.4,
+   "minimo": 479.4,
+   "maximo": 479.4,
+   "media": 479.4,
+   "muestras": 1,
+   "historial": [
+    479.4
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 10:17:01",
+   "slug": "nilox-5-pro"
+  },
+  {
+   "producto": "Xiaomi Mesh System AC1200 Pack 2: Wi-Fi de malla doble banda 1200 Mbps, cobertura hasta 260 m², puertos",
+   "tienda": "AliExpress",
+   "url": "https://www.chollometro.com/ofertas/xiaomi-mesh-system-ac1200-pack-2-wi-fi-de-malla-doble-banda-1200-mbps-cobertura-hasta-260-m2-puertos-gigabit-y-red-unificada-para-casa-2138731",
+   "precio_actual": 31.28,
+   "minimo": 31.28,
+   "maximo": 31.28,
+   "media": 31.28,
+   "muestras": 1,
+   "historial": [
+    31.28
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 10:17:01",
+   "slug": "xiaomi-mesh-system-ac1200-pack-2-wi-fi-de-malla-doble-banda-1200-mbps-cobertura"
+  },
   {
    "producto": "Batería externa magnética Belkin BoostCharge Slim 5000 mAh con soporte abatible",
    "tienda": "Amazon",
