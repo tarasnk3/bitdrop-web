@@ -1,6 +1,46 @@
 {
- "generado": "2027-01-01T21:17:02.512952+00:00",
+ "generado": "2027-01-01T22:17:02.248454+00:00",
  "productos": [
+  {
+   "producto": "Maletín para portátil Subblim Select Pack SUB-LB-2SP0001 hasta 15,6\" con ratón USB y correa para trolley",
+   "clave": "maletin para portatil subblim select pack sub lb 2sp0001 hasta 15 6 con raton usb y correa para trolley",
+   "tienda": "Tien21",
+   "url": "https://www.chollometro.com/ofertas/maletin-para-portatil-subblim-select-pack-sub-lb-2sp0001-hasta-156-con-raton-usb-y-correa-para-trolley-recogida-en-tienda-gratuita-2139671",
+   "precio_actual": 6.9,
+   "minimo": 6.9,
+   "maximo": 6.9,
+   "media": 6.9,
+   "muestras": 1,
+   "historial": [
+    6.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 22:17:01",
+   "slug": "maletin-para-portatil-subblim-select-pack-sub-lb-2sp0001-hasta-15-6-con-raton-us"
+  },
+  {
+   "producto": "Mando Nacon Pro Compact Blanco Para Xbox Series | COOLMOD",
+   "clave": "mando nacon pro compact blanco para xbox series coolmod",
+   "tienda": "Coolmod",
+   "url": "https://www.chollometro.com/ofertas/mando-nacon-pro-compact-blanco-para-xbox-series-coolmod-2139632",
+   "precio_actual": 16.95,
+   "minimo": 16.95,
+   "maximo": 16.95,
+   "media": 16.95,
+   "muestras": 1,
+   "historial": [
+    16.95
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-01 22:17:01",
+   "slug": "mando-nacon-pro-compact-blanco-para-xbox-series-coolmod"
+  },
   {
    "producto": "AKG N9 Hybrid Auriculares Over-Ear con Cancelación de Ruido",
    "clave": "akg n9 hybrid auriculares over ear con cancelacion de ruido",
