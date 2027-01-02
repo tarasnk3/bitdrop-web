@@ -1,6 +1,87 @@
 {
- "generado": "2027-01-02T10:17:03.007185+00:00",
+ "generado": "2027-01-02T11:17:02.963751+00:00",
  "productos": [
+  {
+   "producto": "Carcasa Dockable y Funda Protectora JEMDO para Nintendo Switch 2",
+   "clave": "asin:B0FPCLFRWQ",
+   "tienda": "Amazon",
+   "url": "https://www.amazon.es/dp/B0FPCLFRWQ?tag=bitdrop-21",
+   "precio_actual": 16.99,
+   "minimo": 16.99,
+   "maximo": 26.99,
+   "media": 21.99,
+   "muestras": 2,
+   "historial": [
+    26.99,
+    16.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 22.7,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 11:17:02",
+   "slug": "carcasa-dockable-y-funda-protectora-jemdo-para-nintendo-switch-2"
+  },
+  {
+   "producto": "Carcasa dockable y funda protectora JEMDO para Nintendo Switch 2 (PC+TPU, 6 tapas joysticks)",
+   "clave": "carcasa dockable y funda protectora jemdo para nintendo switch 2 pc tpu 6 tapas joysticks",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/carcasa-dockable-y-funda-protectora-jemdo-para-nintendo-switch-2-pctpu-6-tapas-joysticks-2140149",
+   "precio_actual": 16.99,
+   "minimo": 16.99,
+   "maximo": 16.99,
+   "media": 16.99,
+   "muestras": 1,
+   "historial": [
+    16.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 11:17:02",
+   "slug": "carcasa-dockable-y-funda-protectora-jemdo-para-nintendo-switch-2-pc-tpu-6-tapas"
+  },
+  {
+   "producto": "Google Pixel 11 PRO - 256gb (Verde Oliva)",
+   "clave": "google pixel 11 pro 256gb verde oliva",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/google-pixel-11-pro-256gb-verde-oliva-2140163",
+   "precio_actual": 687.65,
+   "minimo": 687.65,
+   "maximo": 687.65,
+   "media": 687.65,
+   "muestras": 1,
+   "historial": [
+    687.65
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 11:17:02",
+   "slug": "google-pixel-11-pro-256gb-verde-oliva"
+  },
+  {
+   "producto": "Teclado Gaming Mecánico Redragon K617 Fizz 60% (62 Teclas, QWERTY ES, Switches Rojos Hot-Swap, USB-C)",
+   "clave": "teclado gaming mecanico redragon k617 fizz 60 62 teclas qwerty es switches rojos hot swap usb c",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/teclado-gaming-mecanico-redragon-k617-fizz-60-62-teclas-qwerty-es-switches-rojos-hot-swap-usb-c-gris-y-blanco-2140142",
+   "precio_actual": 37.99,
+   "minimo": 37.99,
+   "maximo": 37.99,
+   "media": 37.99,
+   "muestras": 1,
+   "historial": [
+    37.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 11:17:02",
+   "slug": "teclado-gaming-mecanico-redragon-k617-fizz-60-62-teclas-qwerty-es-switches-rojos"
+  },
   {
    "producto": "Kensington SlimBlade Pro Trackball inalámbrico",
    "clave": "asin:B0BLRQ4116",
