@@ -1,6 +1,326 @@
 {
- "generado": "2027-01-02T00:17:02.970898+00:00",
+ "generado": "2027-01-02T01:17:02.542714+00:00",
  "productos": [
+  {
+   "producto": "Acer Aspire Lite 15 AL15-54P-56UT – Intel Core Ultra 5 115U, 16 GB RAM, 512 GB SSD y pantalla Full HD de 15,6",
+   "clave": "acer aspire lite 15 al15 54p 56ut intel core ultra 5 115u 16 gb ram 512 gb ssd y pantalla full hd de 15 6",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/acer-aspire-lite-15-al15-54p-56ut-intel-core-ultra-5-115u-16-gb-ram-512-gb-ssd-y-pantalla-full-hd-de-156-pulgadas-2139762",
+   "precio_actual": 629.0,
+   "minimo": 629.0,
+   "maximo": 629.0,
+   "media": 629.0,
+   "muestras": 1,
+   "historial": [
+    629.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "acer-aspire-lite-15-al15-54p-56ut-intel-core-ultra-5-115u-16-gb-ram-512-gb-ssd-y"
+  },
+  {
+   "producto": "Assassin's Creed Shadows PS5 (precio en cesta)",
+   "clave": "assassin s creed shadows ps5 precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/assassins-creed-shadows-ps5-precio-en-cesta-2139747",
+   "precio_actual": 25.64,
+   "minimo": 25.64,
+   "maximo": 25.64,
+   "media": 25.64,
+   "muestras": 1,
+   "historial": [
+    25.64
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "assassin-s-creed-shadows-ps5-precio-en-cesta"
+  },
+  {
+   "producto": "Asus Vivobook 15 F1504MA-BQ358W, Intel Core 5-320, 8GB RAM, 512GB SSD, Intel Graphics, Windows 11 Home, 15.6\"",
+   "clave": "asus vivobook 15 f1504ma bq358w intel core 5 320 8gb ram 512gb ssd intel graphics windows 11 home 15 6",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/asus-vivobook-15-f1504ma-bq358w-intel-core-5-320-8gb-ram-512gb-ssd-intel-graphics-windows-11-home-156-full-hd-plata-fria-2139769",
+   "precio_actual": 512.0,
+   "minimo": 512.0,
+   "maximo": 512.0,
+   "media": 512.0,
+   "muestras": 1,
+   "historial": [
+    512.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "asus-vivobook-15-f1504ma-bq358w-intel-core-5-320-8gb-ram-512gb-ssd-intel-graphic"
+  },
+  {
+   "producto": "Battlefield 6 PS5 (precio en cesta)",
+   "clave": "battlefield 6 ps5 precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/battlefield-6-ps5-precio-en-cesta-2139755",
+   "precio_actual": 17.09,
+   "minimo": 17.09,
+   "maximo": 17.09,
+   "media": 17.09,
+   "muestras": 1,
+   "historial": [
+    17.09
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "battlefield-6-ps5-precio-en-cesta"
+  },
+  {
+   "producto": "Death Stranding Director’s Cut PS5 (precio en cesta)",
+   "clave": "death stranding director s cut ps5 precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/death-stranding-directors-cut-ps5-precio-en-cesta-2139757",
+   "precio_actual": 17.09,
+   "minimo": 17.09,
+   "maximo": 17.09,
+   "media": 17.09,
+   "muestras": 1,
+   "historial": [
+    17.09
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "death-stranding-director-s-cut-ps5-precio-en-cesta"
+  },
+  {
+   "producto": "Final Fantasy VII Remake Intergrade Nintendo Switch 2 (precio en cesta)",
+   "clave": "final fantasy vii remake intergrade nintendo switch 2 precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/final-fantasy-vii-remake-intergrade-nintendo-switch-2-precio-en-cesta-2139751",
+   "precio_actual": 21.37,
+   "minimo": 21.37,
+   "maximo": 21.37,
+   "media": 21.37,
+   "muestras": 1,
+   "historial": [
+    21.37
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "final-fantasy-vii-remake-intergrade-nintendo-switch-2-precio-en-cesta"
+  },
+  {
+   "producto": "Hollow Knight Nintendo Switch 2 (precio en cesta)",
+   "clave": "hollow knight nintendo switch 2 precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/hollow-knight-nintendo-switch-2-precio-en-cesta-2139744",
+   "precio_actual": 34.11,
+   "minimo": 34.11,
+   "maximo": 34.11,
+   "media": 34.11,
+   "muestras": 1,
+   "historial": [
+    34.11
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "hollow-knight-nintendo-switch-2-precio-en-cesta"
+  },
+  {
+   "producto": "HP OmniBook 5 AI de 14 pulgadas – Intel Core 5, 16 GB RAM, 512 GB SSD y pantalla OLED 2K táctil",
+   "clave": "hp omnibook 5 ai de 14 pulgadas intel core 5 16 gb ram 512 gb ssd y pantalla oled 2k tactil",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/hp-omnibook-5-ai-de-14-pulgadas-intel-core-5-16-gb-ram-512-gb-ssd-y-pantalla-oled-2k-tactil-2139760",
+   "precio_actual": 809.0,
+   "minimo": 809.0,
+   "maximo": 809.0,
+   "media": 809.0,
+   "muestras": 1,
+   "historial": [
+    809.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "hp-omnibook-5-ai-de-14-pulgadas-intel-core-5-16-gb-ram-512-gb-ssd-y-pantalla-ole"
+  },
+  {
+   "producto": "Mando inalámbrico DualSense Sony Hyperpop Collection Rhythm",
+   "clave": "mando inalambrico dualsense sony hyperpop collection rhythm",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/mando-inalambrico-dualsense-sony-hyperpop-collection-rhythm-2139758",
+   "precio_actual": 58.49,
+   "minimo": 58.49,
+   "maximo": 58.49,
+   "media": 58.49,
+   "muestras": 1,
+   "historial": [
+    58.49
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "mando-inalambrico-dualsense-sony-hyperpop-collection-rhythm"
+  },
+  {
+   "producto": "Mando inalámbrico DualSense Sony Pulse Blanco para PS5 /Mando inalámbrico DualSense Sony Negro PS5 (precio en",
+   "clave": "mando inalambrico dualsense sony pulse blanco para ps5 mando inalambrico dualsense sony negro ps5 precio en",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/mando-inalambrico-dualsense-sony-pulse-blanco-para-ps5-mando-inalambrico-dualsense-sony-negro-ps5-precio-en-cesta-2139745",
+   "precio_actual": 49.49,
+   "minimo": 49.49,
+   "maximo": 49.49,
+   "media": 49.49,
+   "muestras": 1,
+   "historial": [
+    49.49
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "mando-inalambrico-dualsense-sony-pulse-blanco-para-ps5-mando-inalambrico-dualsen"
+  },
+  {
+   "producto": "Mando inalámbrico DualSense Sony Pulse Morado PS5",
+   "clave": "mando inalambrico dualsense sony pulse morado ps5",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/mando-inalambrico-dualsense-sony-pulse-morado-ps5-2139752",
+   "precio_actual": 49.49,
+   "minimo": 49.49,
+   "maximo": 49.49,
+   "media": 49.49,
+   "muestras": 1,
+   "historial": [
+    49.49
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "mando-inalambrico-dualsense-sony-pulse-morado-ps5"
+  },
+  {
+   "producto": "Mario + Rabbids Kingdom Battle para Nintendo Switch (Código De Descarga)",
+   "clave": "mario rabbids kingdom battle para nintendo switch codigo de descarga",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/mario-rabbids-kingdom-battle-para-nintendo-switch-por-1240-eur-2139737",
+   "precio_actual": 12.4,
+   "minimo": 12.4,
+   "maximo": 12.4,
+   "media": 12.4,
+   "muestras": 1,
+   "historial": [
+    12.4
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "mario-rabbids-kingdom-battle-para-nintendo-switch-codigo-de-descarga"
+  },
+  {
+   "producto": "Marvel's Spider-Man 2 PS5 (precio en cesta)",
+   "clave": "marvel s spider man 2 ps5 precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/marvels-spider-man-2-ps5-precio-en-cesta-2139765",
+   "precio_actual": 34.19,
+   "minimo": 34.19,
+   "maximo": 34.19,
+   "media": 34.19,
+   "muestras": 1,
+   "historial": [
+    34.19
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "marvel-s-spider-man-2-ps5-precio-en-cesta"
+  },
+  {
+   "producto": "Sea of Stars - Nintendo Switch (precio en cesta)",
+   "clave": "sea of stars nintendo switch precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/sea-of-stars-nintendo-switch-precio-en-cesta-2139759",
+   "precio_actual": 21.37,
+   "minimo": 21.37,
+   "maximo": 21.37,
+   "media": 21.37,
+   "muestras": 1,
+   "historial": [
+    21.37
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "sea-of-stars-nintendo-switch-precio-en-cesta"
+  },
+  {
+   "producto": "Star Wars Outlaws PS5 (precio en cesta)",
+   "clave": "star wars outlaws ps5 precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/star-wars-outlaws-ps5-precio-en-cesta-2139748",
+   "precio_actual": 13.67,
+   "minimo": 13.67,
+   "maximo": 13.67,
+   "media": 13.67,
+   "muestras": 1,
+   "historial": [
+    13.67
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "star-wars-outlaws-ps5-precio-en-cesta"
+  },
+  {
+   "producto": "Stellar Blade PS5 (precio en cesta)",
+   "clave": "stellar blade ps5 precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/stellar-blade-ps5-precio-en-cesta-2139761",
+   "precio_actual": 34.19,
+   "minimo": 34.19,
+   "maximo": 34.19,
+   "media": 34.19,
+   "muestras": 1,
+   "historial": [
+    34.19
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 01:17:02",
+   "slug": "stellar-blade-ps5-precio-en-cesta"
+  },
   {
    "producto": "Animal Hospital for Nintendo Switch",
    "clave": "animal hospital for nintendo switch",
