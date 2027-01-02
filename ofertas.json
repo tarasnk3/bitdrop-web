@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Kensington SlimBlade Pro Trackball inalámbrico",
+    "precio": 77.31,
+    "precio_anterior": 116.66,
+    "descuento": 33.7,
+    "tienda": "Amazon",
+    "fecha": "02/01/2027",
+    "imagen": "https://images-na.ssl-images-amazon.com/images/P/B0BLRQ4116.01._SCLZZZZZZZ_.jpg",
+    "enlace": "https://www.amazon.es/dp/B0BLRQ4116?tag=bitdrop-21"
+  },
+  {
     "titulo": "Cherry KC 200 MX Teclado Mecánico de Oficina QWERTZ",
     "precio": 40.0,
     "precio_anterior": 77.92,
@@ -108,15 +118,5 @@
     "fecha": "25/12/2026",
     "imagen": "https://images-na.ssl-images-amazon.com/images/P/B07W5JKWTF.01._SCLZZZZZZZ_.jpg",
     "enlace": "https://www.amazon.es/dp/B07W5JKWTF?tag=bitdrop-21"
-  },
-  {
-    "titulo": "Báscula de baño digital inteligente Posture FG220LB",
-    "precio": 23.26,
-    "precio_anterior": 36.99,
-    "descuento": 37.1,
-    "tienda": "Amazon",
-    "fecha": "24/12/2026",
-    "imagen": "https://images-na.ssl-images-amazon.com/images/P/B08839L43J.01._SCLZZZZZZZ_.jpg",
-    "enlace": "https://www.amazon.es/dp/B08839L43J?tag=bitdrop-21"
   }
 ]
