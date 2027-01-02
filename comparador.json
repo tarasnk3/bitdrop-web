@@ -1,6 +1,206 @@
 {
- "generado": "2027-01-01T23:17:02.989570+00:00",
+ "generado": "2027-01-02T00:17:02.970898+00:00",
  "productos": [
+  {
+   "producto": "Animal Hospital for Nintendo Switch",
+   "clave": "animal hospital for nintendo switch",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/animal-hospital-for-nintendo-switch-2139707",
+   "precio_actual": 39.8,
+   "minimo": 39.8,
+   "maximo": 39.8,
+   "media": 39.8,
+   "muestras": 1,
+   "historial": [
+    39.8
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 00:17:02",
+   "slug": "animal-hospital-for-nintendo-switch"
+  },
+  {
+   "producto": "Cyberpunk 2077 Ultimate Edition (PS5) [precio en cesta]",
+   "clave": "cyberpunk 2077 ultimate edition ps5 precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/cyberpunk-2077-ultimate-edition-ps5-precio-en-cesta-2139734",
+   "precio_actual": 29.92,
+   "minimo": 29.92,
+   "maximo": 29.92,
+   "media": 29.92,
+   "muestras": 1,
+   "historial": [
+    29.92
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 00:17:02",
+   "slug": "cyberpunk-2077-ultimate-edition-ps5-precio-en-cesta"
+  },
+  {
+   "producto": "God of War 3 - Ed Hits Remasterizado - PS4 (precio en cesta)",
+   "clave": "god of war 3 ed hits remasterizado ps4 precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/god-of-war-3-ed-hits-remasterizado-ps4-precio-en-cesta-2139738",
+   "precio_actual": 8.54,
+   "minimo": 8.54,
+   "maximo": 8.54,
+   "media": 8.54,
+   "muestras": 1,
+   "historial": [
+    8.54
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 00:17:02",
+   "slug": "god-of-war-3-ed-hits-remasterizado-ps4-precio-en-cesta"
+  },
+  {
+   "producto": "God of War Hits PS4 (precio en cesta)",
+   "clave": "god of war hits ps4 precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/god-of-war-hits-ps4-precio-en-cesta-2139730",
+   "precio_actual": 8.54,
+   "minimo": 8.54,
+   "maximo": 8.54,
+   "media": 8.54,
+   "muestras": 1,
+   "historial": [
+    8.54
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 00:17:02",
+   "slug": "god-of-war-hits-ps4-precio-en-cesta"
+  },
+  {
+   "producto": "Kingdom Hearts Collection I-III (Nintendo Switch 2) [En carrito]",
+   "clave": "kingdom hearts collection i iii nintendo switch 2 en carrito",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/kingdom-hearts-collection-i-iii-nintendo-switch-2-2139731",
+   "precio_actual": 46.16,
+   "minimo": 46.16,
+   "maximo": 46.16,
+   "media": 46.16,
+   "muestras": 1,
+   "historial": [
+    46.16
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 00:17:02",
+   "slug": "kingdom-hearts-collection-i-iii-nintendo-switch-2-en-carrito"
+  },
+  {
+   "producto": "LISEN 240W Cable USB C Carga Rapida, 2M Cable USB C a Tipo C PD3.2 SPR AVS",
+   "clave": "lisen 240w cable usb c carga rapida 2m cable usb c a tipo c pd3 2 spr avs",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/lisen-240w-cable-usb-c-carga-rapida-2m-cable-usb-c-a-tipo-c-pd32-spr-avs-2139708",
+   "precio_actual": 5.3,
+   "minimo": 5.3,
+   "maximo": 5.3,
+   "media": 5.3,
+   "muestras": 1,
+   "historial": [
+    5.3
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 00:17:02",
+   "slug": "lisen-240w-cable-usb-c-carga-rapida-2m-cable-usb-c-a-tipo-c-pd3-2-spr-avs"
+  },
+  {
+   "producto": "Marsupilami: Hoobadventure (PS5/Steam)",
+   "clave": "marsupilami hoobadventure ps5 steam",
+   "tienda": "PlayStation Store",
+   "url": "https://www.chollometro.com/ofertas/marsupilami-hoobadventure-ps5steam-2139703",
+   "precio_actual": 3.99,
+   "minimo": 3.99,
+   "maximo": 3.99,
+   "media": 3.99,
+   "muestras": 1,
+   "historial": [
+    3.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 00:17:02",
+   "slug": "marsupilami-hoobadventure-ps5-steam"
+  },
+  {
+   "producto": "Metaphor Refantazio (Nintendo Switch 2) - Tarjeta llave de juego [precio en cesta]",
+   "clave": "metaphor refantazio nintendo switch 2 tarjeta llave de juego precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/metaphor-refantazio-nintendo-switch-2-tarjeta-llave-de-juego-precio-en-cesta-2139736",
+   "precio_actual": 29.92,
+   "minimo": 29.92,
+   "maximo": 29.92,
+   "media": 29.92,
+   "muestras": 1,
+   "historial": [
+    29.92
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 00:17:02",
+   "slug": "metaphor-refantazio-nintendo-switch-2-tarjeta-llave-de-juego-precio-en-cesta"
+  },
+  {
+   "producto": "Placa Base ATX AMD AM5 ASUS TUF GAMING B650-PLUS WIFI DDR5 WiFi 6 2.5GbE M.2 RGB",
+   "clave": "placa base atx amd am5 asus tuf gaming b650 plus wifi ddr5 wifi 6 2 5gbe m 2 rgb",
+   "tienda": "Amazon.de",
+   "url": "https://www.chollometro.com/ofertas/placa-base-asus-tuf-gaming-b650-plus-wifi-b650-am5-ddr5-atx-wifi-6-25gbe-m2-rgb-2139704",
+   "precio_actual": 123.71,
+   "minimo": 123.71,
+   "maximo": 123.71,
+   "media": 123.71,
+   "muestras": 1,
+   "historial": [
+    123.71
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 00:17:02",
+   "slug": "placa-base-atx-amd-am5-asus-tuf-gaming-b650-plus-wifi-ddr5-wifi-6-2-5gbe-m-2-rgb"
+  },
+  {
+   "producto": "Stellar Blade Complete Edition Nintendo Switch 2 (precio en cesta)",
+   "clave": "stellar blade complete edition nintendo switch 2 precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/stellar-blade-complete-edition-nintendo-switch-2-precio-en-cesta-2139742",
+   "precio_actual": 38.47,
+   "minimo": 38.47,
+   "maximo": 38.47,
+   "media": 38.47,
+   "muestras": 1,
+   "historial": [
+    38.47
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 00:17:02",
+   "slug": "stellar-blade-complete-edition-nintendo-switch-2-precio-en-cesta"
+  },
   {
    "producto": "Hisense 65S7S - Hi-QLED 65 Pulgadas Smart TV 4K, Lifestyle TV, Modo Arte",
    "clave": "hisense 65s7s hi qled 65 pulgadas smart tv 4k lifestyle tv modo arte",
