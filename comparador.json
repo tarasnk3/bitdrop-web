@@ -1,6 +1,147 @@
 {
- "generado": "2027-01-02T11:17:02.963751+00:00",
+ "generado": "2027-01-02T12:17:02.900053+00:00",
  "productos": [
+  {
+   "producto": "Teclado Gaming Mecánico Redragon K617 Fizz 60%",
+   "clave": "asin:B0FCM5K1KC",
+   "tienda": "Amazon",
+   "url": "https://www.amazon.es/dp/B0FCM5K1KC?tag=bitdrop-21",
+   "precio_actual": 37.99,
+   "minimo": 37.99,
+   "maximo": 49.99,
+   "media": 43.99,
+   "muestras": 2,
+   "historial": [
+    49.99,
+    37.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 13.6,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 12:17:02",
+   "slug": "teclado-gaming-mecanico-redragon-k617-fizz-60"
+  },
+  {
+   "producto": "Carcasa negra mate ElitePlay para PS5 Slim Edición Disco (placas de repuesto ABS)",
+   "clave": "carcasa negra mate eliteplay para ps5 slim edicion disco placas de repuesto abs",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/carcasa-negra-mate-eliteplay-para-ps5-slim-edicion-disco-placas-de-repuesto-abs-2140259",
+   "precio_actual": 35.99,
+   "minimo": 35.99,
+   "maximo": 35.99,
+   "media": 35.99,
+   "muestras": 1,
+   "historial": [
+    35.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 12:17:02",
+   "slug": "carcasa-negra-mate-eliteplay-para-ps5-slim-edicion-disco-placas-de-repuesto-abs"
+  },
+  {
+   "producto": "Funda antipolvo PlayVital para PS5 consola vertical (nylon resistente al agua, Transparente)",
+   "clave": "funda antipolvo playvital para ps5 consola vertical nylon resistente al agua transparente",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/funda-antipolvo-playvital-para-ps5-consola-vertical-nylon-resistente-al-agua-transparente-2140267",
+   "precio_actual": 17.84,
+   "minimo": 17.84,
+   "maximo": 17.84,
+   "media": 17.84,
+   "muestras": 1,
+   "historial": [
+    17.84
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 12:17:02",
+   "slug": "funda-antipolvo-playvital-para-ps5-consola-vertical-nylon-resistente-al-agua-tra"
+  },
+  {
+   "producto": "Google Pixel 11 Pro XL, Obsidiana, 256GB, 12GB RAM, 6.8\" OLED, Google Tensor G6, 5115 mAh",
+   "clave": "google pixel 11 pro xl obsidiana 256gb 12gb ram 6 8 oled google tensor g6 5115 mah",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/google-pixel-11-pro-xl-obsidiana-256gb-12gb-ram-68-oled-google-tensor-g6-5115-mah-2140249",
+   "precio_actual": 764.15,
+   "minimo": 764.15,
+   "maximo": 764.15,
+   "media": 764.15,
+   "muestras": 1,
+   "historial": [
+    764.15
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 12:17:02",
+   "slug": "google-pixel-11-pro-xl-obsidiana-256gb-12gb-ram-6-8-oled-google-tensor-g6-5115-m"
+  },
+  {
+   "producto": "Lisen bateria externa magsafe 30% adicional",
+   "clave": "lisen bateria externa magsafe 30 adicional",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/lisen-bateria-externa-magsafe-30-adicional-2140245",
+   "precio_actual": 16.62,
+   "minimo": 16.62,
+   "maximo": 16.62,
+   "media": 16.62,
+   "muestras": 1,
+   "historial": [
+    16.62
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 12:17:02",
+   "slug": "lisen-bateria-externa-magsafe-30-adicional"
+  },
+  {
+   "producto": "Soporte de pared Aceshop para PS5 / Slim / Pro con gancho para mando y auriculares (Negro o Blanco)",
+   "clave": "soporte de pared aceshop para ps5 slim pro con gancho para mando y auriculares negro o blanco",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/soporte-de-pared-aceshop-para-ps5-slim-pro-con-gancho-para-mando-y-auriculares-negro-o-blanco-2140264",
+   "precio_actual": 16.73,
+   "minimo": 16.73,
+   "maximo": 16.73,
+   "media": 16.73,
+   "muestras": 1,
+   "historial": [
+    16.73
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 12:17:02",
+   "slug": "soporte-de-pared-aceshop-para-ps5-slim-pro-con-gancho-para-mando-y-auriculares-n"
+  },
+  {
+   "producto": "Vinilo / Adhesivo completo PlayVital para PS5 Slim Digital (diseño Clown Hahaha)",
+   "clave": "vinilo adhesivo completo playvital para ps5 slim digital diseno clown hahaha",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/vinilo-adhesivo-completo-playvital-para-ps5-slim-digital-diseno-clown-hahaha-2140266",
+   "precio_actual": 16.79,
+   "minimo": 16.79,
+   "maximo": 16.79,
+   "media": 16.79,
+   "muestras": 1,
+   "historial": [
+    16.79
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 12:17:02",
+   "slug": "vinilo-adhesivo-completo-playvital-para-ps5-slim-digital-diseno-clown-hahaha"
+  },
   {
    "producto": "Carcasa Dockable y Funda Protectora JEMDO para Nintendo Switch 2",
    "clave": "asin:B0FPCLFRWQ",
