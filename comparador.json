@@ -1,6 +1,167 @@
 {
- "generado": "2027-01-02T06:17:02.495825+00:00",
+ "generado": "2027-01-02T07:17:02.220141+00:00",
  "productos": [
+  {
+   "producto": "AISENS DT80F-305 Soporte de Mesa para Monitor/TV, Negro, 32-80\"",
+   "clave": "aisens dt80f 305 soporte de mesa para monitor tv negro 32 80",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/aisens-dt80f-305-soporte-de-mesa-para-monitortv-negro-32-80-2139802",
+   "precio_actual": 12.23,
+   "minimo": 12.23,
+   "maximo": 12.23,
+   "media": 12.23,
+   "muestras": 1,
+   "historial": [
+    12.23
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 07:17:01",
+   "slug": "aisens-dt80f-305-soporte-de-mesa-para-monitor-tv-negro-32-80"
+  },
+  {
+   "producto": "Alan Wake 2 Deluxe Edition - PS5",
+   "clave": "alan wake 2 deluxe edition ps5",
+   "tienda": "MediaMarkt",
+   "url": "https://www.chollometro.com/ofertas/alan-wake-2-deluxe-edition-ps5-2139803",
+   "precio_actual": 19.99,
+   "minimo": 19.99,
+   "maximo": 19.99,
+   "media": 19.99,
+   "muestras": 1,
+   "historial": [
+    19.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 07:17:01",
+   "slug": "alan-wake-2-deluxe-edition-ps5"
+  },
+  {
+   "producto": "Cherry KC 200 MX Teclado Mecánico de Oficina QWERTZ",
+   "clave": "asin:B0CLV2F9NT",
+   "tienda": "Amazon",
+   "url": "https://www.amazon.es/dp/B0CLV2F9NT?tag=bitdrop-21",
+   "precio_actual": 40.0,
+   "minimo": 40.0,
+   "maximo": 77.92,
+   "media": 58.96,
+   "muestras": 2,
+   "historial": [
+    77.92,
+    40.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 32.2,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 07:17:01",
+   "slug": "cherry-kc-200-mx-teclado-mecanico-de-oficina-qwertz"
+  },
+  {
+   "producto": "Blade Last Lap - Soporte para volante y caja de cambios",
+   "clave": "blade last lap soporte para volante y caja de cambios",
+   "tienda": "Neobyte",
+   "url": "https://www.chollometro.com/ofertas/blade-last-lap-soporte-para-volante-y-caja-de-cambios-2139813",
+   "precio_actual": 48.9,
+   "minimo": 48.9,
+   "maximo": 48.9,
+   "media": 48.9,
+   "muestras": 1,
+   "historial": [
+    48.9
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 07:17:01",
+   "slug": "blade-last-lap-soporte-para-volante-y-caja-de-cambios"
+  },
+  {
+   "producto": "Cherry KC 200 MX, Teclado Mecánico de Oficina con Placa de Metal Anodizado, Distribución de Teclado Alemán",
+   "clave": "cherry kc 200 mx teclado mecanico de oficina con placa de metal anodizado distribucion de teclado aleman",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/cherry-kc-200-mx-teclado-mecanico-de-oficina-con-placa-de-metal-anodizado-distribucion-de-teclado-aleman-qwertz-con-cable-2139792",
+   "precio_actual": 40.0,
+   "minimo": 40.0,
+   "maximo": 40.0,
+   "media": 40.0,
+   "muestras": 1,
+   "historial": [
+    40.0
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 07:17:01",
+   "slug": "cherry-kc-200-mx-teclado-mecanico-de-oficina-con-placa-de-metal-anodizado-distri"
+  },
+  {
+   "producto": "Like a Dragon Pirate Yakuza in Hawaii PS5",
+   "clave": "like a dragon pirate yakuza in hawaii ps5",
+   "tienda": "PcComponentes",
+   "url": "https://www.chollometro.com/ofertas/like-a-dragon-pirate-yakuza-in-hawaii-ps5-2139794",
+   "precio_actual": 16.18,
+   "minimo": 16.18,
+   "maximo": 16.18,
+   "media": 16.18,
+   "muestras": 1,
+   "historial": [
+    16.18
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 07:17:01",
+   "slug": "like-a-dragon-pirate-yakuza-in-hawaii-ps5"
+  },
+  {
+   "producto": "Nacon El señor de los Anillos: Gollum (PS5)",
+   "clave": "nacon el senor de los anillos gollum ps5",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/nacon-el-senor-de-los-anillos-gollum-ps5-2139796",
+   "precio_actual": 27.14,
+   "minimo": 27.14,
+   "maximo": 27.14,
+   "media": 27.14,
+   "muestras": 1,
+   "historial": [
+    27.14
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 07:17:01",
+   "slug": "nacon-el-senor-de-los-anillos-gollum-ps5"
+  },
+  {
+   "producto": "PS5 Final Fantasy VII Rebirth | Envío gratis a domicilio",
+   "clave": "ps5 final fantasy vii rebirth envio gratis a domicilio",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/ps5-final-fantasy-vii-rebirth-envio-gratis-a-domicilio-2139793",
+   "precio_actual": 17.99,
+   "minimo": 17.99,
+   "maximo": 17.99,
+   "media": 17.99,
+   "muestras": 1,
+   "historial": [
+    17.99
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 07:17:01",
+   "slug": "ps5-final-fantasy-vii-rebirth-envio-gratis-a-domicilio"
+  },
   {
    "producto": "5 m x 25 mm Steel Tape Measure",
    "clave": "5 m x 25 mm steel tape measure",
