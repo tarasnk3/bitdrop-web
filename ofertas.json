@@ -1,5 +1,15 @@
 [
   {
+    "titulo": "Teclado Gaming Mecánico Redragon K617 Fizz 60%",
+    "precio": 37.99,
+    "precio_anterior": 49.99,
+    "descuento": 24.0,
+    "tienda": "Amazon",
+    "fecha": "02/01/2027",
+    "imagen": "https://static.chollometro.com/threads/raw/qxLd4/2140142_1/re/768x768/qt/60/2140142_1.jpg",
+    "enlace": "https://www.amazon.es/dp/B0FCM5K1KC?tag=bitdrop-21"
+  },
+  {
     "titulo": "Carcasa Dockable y Funda Protectora JEMDO para Nintendo Switch 2",
     "precio": 16.99,
     "precio_anterior": 26.99,
@@ -108,15 +118,5 @@
     "fecha": "31/12/2026",
     "imagen": "https://static.chollometro.com/threads/raw/ohbSG/2138114_1/re/768x768/qt/60/2138114_1.jpg",
     "enlace": "https://www.awin1.com/cread.php?awinmid=20982&awinaffid=3168259&ued=https%3A%2F%2Fwww.pccomponentes.com%2Fezviz-dp2c-mirilla-digital-wifi-fullhd-dorado"
-  },
-  {
-    "titulo": "Shark StainStriker PX200EUT Limpiatapicerías portátil 450W",
-    "precio": 90.04,
-    "precio_anterior": 129.0,
-    "descuento": 30.2,
-    "tienda": "Amazon",
-    "fecha": "25/12/2026",
-    "imagen": "https://images-na.ssl-images-amazon.com/images/P/B0CXMC73YV.01._SCLZZZZZZZ_.jpg",
-    "enlace": "https://www.amazon.es/dp/B0CXMC73YV?tag=bitdrop-21"
   }
 ]
