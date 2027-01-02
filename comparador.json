@@ -1,6 +1,26 @@
 {
- "generado": "2027-01-02T01:17:02.542714+00:00",
+ "generado": "2027-01-02T06:17:02.495825+00:00",
  "productos": [
+  {
+   "producto": "5 m x 25 mm Steel Tape Measure",
+   "clave": "5 m x 25 mm steel tape measure",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/5-m-x-25-mm-steel-tape-measure-2139800",
+   "precio_actual": 4.02,
+   "minimo": 4.02,
+   "maximo": 4.02,
+   "media": 4.02,
+   "muestras": 1,
+   "historial": [
+    4.02
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 06:17:02",
+   "slug": "5-m-x-25-mm-steel-tape-measure"
+  },
   {
    "producto": "Acer Aspire Lite 15 AL15-54P-56UT – Intel Core Ultra 5 115U, 16 GB RAM, 512 GB SSD y pantalla Full HD de 15,6",
    "clave": "acer aspire lite 15 al15 54p 56ut intel core ultra 5 115u 16 gb ram 512 gb ssd y pantalla full hd de 15 6",
