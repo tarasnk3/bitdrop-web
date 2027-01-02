@@ -1,6 +1,106 @@
 {
- "generado": "2027-01-02T07:17:02.220141+00:00",
+ "generado": "2027-01-02T08:17:02.038793+00:00",
  "productos": [
+  {
+   "producto": "Music Sound - Auriculares Bluetooth TWS Fantasy - Diseño In-Ear - Inalámbricos - Estuche de Carga",
+   "clave": "music sound auriculares bluetooth tws fantasy diseno in ear inalambricos estuche de carga",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/music-sound-auriculares-bluetooth-tws-fantasy-diseno-in-ear-inalambricos-estuche-de-carga-2139868",
+   "precio_actual": 23.43,
+   "minimo": 23.43,
+   "maximo": 23.43,
+   "media": 23.43,
+   "muestras": 1,
+   "historial": [
+    23.43
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 08:17:01",
+   "slug": "music-sound-auriculares-bluetooth-tws-fantasy-diseno-in-ear-inalambricos-estuche"
+  },
+  {
+   "producto": "Rayman: 30th Anniversary Edition (Nintendo Switch; mismo precio en PS5) [precio en cesta]",
+   "clave": "rayman 30th anniversary edition nintendo switch mismo precio en ps5 precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/rayman-30th-anniversary-edition-nintendo-switch-mismo-precio-en-ps5-precio-en-cesta-2139885",
+   "precio_actual": 19.66,
+   "minimo": 19.66,
+   "maximo": 19.66,
+   "media": 19.66,
+   "muestras": 1,
+   "historial": [
+    19.66
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 08:17:01",
+   "slug": "rayman-30th-anniversary-edition-nintendo-switch-mismo-precio-en-ps5-precio-en-ce"
+  },
+  {
+   "producto": "Red Dead Redemption 2 PS4 (precio en cesta)",
+   "clave": "red dead redemption 2 ps4 precio en cesta",
+   "tienda": "Fnac",
+   "url": "https://www.chollometro.com/ofertas/red-dead-redemption-2-ps4-precio-en-cesta-2139876",
+   "precio_actual": 17.09,
+   "minimo": 17.09,
+   "maximo": 17.09,
+   "media": 17.09,
+   "muestras": 1,
+   "historial": [
+    17.09
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 08:17:01",
+   "slug": "red-dead-redemption-2-ps4-precio-en-cesta"
+  },
+  {
+   "producto": "Turtle Beach Afterglow Wave Mando RGB inalámbrico, Nintendo Switch 2",
+   "clave": "turtle beach afterglow wave mando rgb inalambrico nintendo switch 2",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/turtle-beach-afterglow-wave-mando-rgb-inalambrico-nintendo-switch-2-2139857",
+   "precio_actual": 39.45,
+   "minimo": 39.45,
+   "maximo": 39.45,
+   "media": 39.45,
+   "muestras": 1,
+   "historial": [
+    39.45
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 08:17:01",
+   "slug": "turtle-beach-afterglow-wave-mando-rgb-inalambrico-nintendo-switch-2"
+  },
+  {
+   "producto": "Turtle Beach Vulcan II Mini - Teclado óptico para Juegos 65% con iluminación RGB Personalizable",
+   "clave": "turtle beach vulcan ii mini teclado optico para juegos 65 con iluminacion rgb personalizable",
+   "tienda": "Amazon",
+   "url": "https://www.chollometro.com/ofertas/turtle-beach-vulcan-ii-mini-teclado-optico-para-juegos-65-con-iluminacion-rgb-personalizable-2139882",
+   "precio_actual": 104.71,
+   "minimo": 104.71,
+   "maximo": 104.71,
+   "media": 104.71,
+   "muestras": 1,
+   "historial": [
+    104.71
+   ],
+   "puntuacion": null,
+   "es_minimo_historico": false,
+   "ahorro_vs_media_pct": 0.0,
+   "veredicto": "pocos datos todavia",
+   "actualizado": "2027-01-02 08:17:01",
+   "slug": "turtle-beach-vulcan-ii-mini-teclado-optico-para-juegos-65-con-iluminacion-rgb-pe"
+  },
   {
    "producto": "AISENS DT80F-305 Soporte de Mesa para Monitor/TV, Negro, 32-80\"",
    "clave": "aisens dt80f 305 soporte de mesa para monitor tv negro 32 80",
